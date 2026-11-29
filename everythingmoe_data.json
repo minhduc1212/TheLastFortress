@@ -2410,6 +2410,35 @@
           }
         },
         {
+          "id": "anidream",
+          "title": "AniDream",
+          "link": "https://anidream.to/",
+          "icon": "https://static.everythingmoe.com/icons/anidream.png",
+          "tags": [
+            "Scraper",
+            "Modern interface",
+            "Soft-sub",
+            "re"
+          ],
+          "rank": 61,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Nice interface",
+              "Large library",
+              "Reliable stream server"
+            ],
+            "negatives": [
+              "Relatively new site"
+            ],
+            "info": "note: Same content & server with Re:Anime. Previously known as Shiroko."
+          }
+        },
+        {
           "id": "anikura",
           "title": "Anikura",
           "link": "https://anikura.club/",
@@ -2419,7 +2448,7 @@
             "Self-host",
             "Soft-sub"
           ],
-          "rank": 61,
+          "rank": 62,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2448,7 +2477,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 62,
+          "rank": 63,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2489,7 +2518,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 63,
+          "rank": 64,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2523,7 +2552,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 64,
+          "rank": 65,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2551,7 +2580,7 @@
             "Modern interface",
             "mult"
           ],
-          "rank": 65,
+          "rank": 66,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2577,7 +2606,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 66,
+          "rank": 67,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2613,7 +2642,7 @@
             "Easy download",
             "mult"
           ],
-          "rank": 67,
+          "rank": 68,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2658,7 +2687,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 68,
+          "rank": 69,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2685,7 +2714,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 69,
+          "rank": 70,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2719,7 +2748,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 70,
+          "rank": 71,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2736,96 +2765,6 @@
           }
         },
         {
-          "id": "9ime",
-          "title": "9ime",
-          "link": "https://9ime.live/home",
-          "icon": "https://static.everythingmoe.com/icons/9ime.png",
-          "tags": [
-            "Scraper",
-            "Soft-sub",
-            "mult"
-          ],
-          "rank": 71,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Multiple sources options"
-            ],
-            "negatives": [
-              "Content depends on the websites it scrapes"
-            ]
-          }
-        },
-        {
-          "id": "anidream",
-          "title": "AniDream",
-          "link": "https://anidream.to/",
-          "icon": "https://static.everythingmoe.com/icons/anidream.png",
-          "tags": [
-            "Scraper",
-            "Modern interface",
-            "Soft-sub",
-            "re"
-          ],
-          "rank": 72,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Nice interface",
-              "Large library",
-              "Reliable stream server"
-            ],
-            "negatives": [
-              "Relatively new site"
-            ],
-            "info": "note: Same content & server with Re:Anime. Previously known as Shiroko."
-          }
-        },
-        {
-          "id": "anixo",
-          "title": "AniXo",
-          "link": "https://anixo.live/home",
-          "icon": "https://static.everythingmoe.com/icons/anixo.png",
-          "tags": [
-            "Scraper",
-            "Soft-sub"
-          ],
-          "rank": 73,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Multiple source options"
-            ],
-            "negatives": [
-              "Most content depends on the websites it scrapes"
-            ],
-            "info": "note: Scraper but also self-host on some server",
-            "altlinks": [
-              {
-                "name": ".cfd",
-                "url": "https://anixo.cfd/home"
-              },
-              {
-                "name": ".online",
-                "url": "https://anixo.online/home"
-              }
-            ],
-            "domains": "anixo.buzz, vidcloud.sbs"
-          }
-        },
-        {
           "id": "kooanime",
           "title": "KooAnime",
           "link": "https://kooanime.lol/home",
@@ -2833,7 +2772,7 @@
           "tags": [
             "re"
           ],
-          "rank": 74,
+          "rank": 72,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2851,9 +2790,75 @@
               {
                 "name": "Anirex",
                 "url": "https://anirex.to/home"
+              },
+              {
+                "name": "FlixNeox",
+                "url": "https://flixneox.ch"
               }
             ],
             "info": "note: Each sites made by different people."
+          }
+        },
+        {
+          "id": "9ime",
+          "title": "9ime",
+          "link": "https://9ime.live/home",
+          "icon": "https://static.everythingmoe.com/icons/9ime.png",
+          "tags": [
+            "Scraper",
+            "Soft-sub",
+            "mult"
+          ],
+          "rank": 73,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Multiple sources options"
+            ],
+            "negatives": [
+              "Content depends on the websites it scrapes"
+            ]
+          }
+        },
+        {
+          "id": "anixo",
+          "title": "AniXo",
+          "link": "https://anixo.live/home",
+          "icon": "https://static.everythingmoe.com/icons/anixo.png",
+          "tags": [
+            "Scraper",
+            "Soft-sub",
+            "mult"
+          ],
+          "rank": 74,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Multiple source options"
+            ],
+            "negatives": [
+              "Most content depends on the websites it scrapes"
+            ],
+            "ex-info": "note: Scraper but also self-host on some server",
+            "altlinks": [
+              {
+                "name": ".cfd",
+                "url": "https://anixo.cfd/home"
+              },
+              {
+                "name": ".online",
+                "url": "https://anixo.online/home"
+              }
+            ],
+            "domains": "anixo.buzz, vidcloud.sbs"
           }
         },
         {
@@ -3617,6 +3622,32 @@
           }
         },
         {
+          "id": "animevyre",
+          "title": "AnimeVyre",
+          "link": "https://animevyre.net/",
+          "icon": "https://static.everythingmoe.com/icons/animevyre.png",
+          "tags": [
+            "Scraper",
+            "Soft-sub",
+            "mult"
+          ],
+          "rank": 95,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Multiple source options",
+              "Nice interface"
+            ],
+            "negatives": [
+              "Content depends on the websites it scrapes"
+            ]
+          }
+        },
+        {
           "id": "nestzone",
           "title": "NestZone",
           "link": "https://nestzone.site/",
@@ -3626,7 +3657,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 95,
+          "rank": 96,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3653,7 +3684,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 96,
+          "rank": 97,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3685,7 +3716,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 97,
+          "rank": 98,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3711,7 +3742,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 98,
+          "rank": 99,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3752,7 +3783,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 99,
+          "rank": 100,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3797,7 +3828,7 @@
             "Hard-sub",
             "koto"
           ],
-          "rank": 100,
+          "rank": 101,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3853,7 +3884,7 @@
             "Soft-sub",
             "licensed"
           ],
-          "rank": 101,
+          "rank": 102,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -3879,7 +3910,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 102,
+          "rank": 103,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3906,7 +3937,7 @@
             "Hard-sub",
             "mult"
           ],
-          "rank": 103,
+          "rank": 104,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3940,7 +3971,7 @@
             "Soft-sub",
             "koto"
           ],
-          "rank": 104,
+          "rank": 105,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3981,7 +4012,7 @@
             "Soft-sub",
             "koto"
           ],
-          "rank": 105,
+          "rank": 106,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4019,7 +4050,7 @@
             "Self-host",
             "Soft-sub"
           ],
-          "rank": 106,
+          "rank": 107,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4047,7 +4078,7 @@
             "Scraper",
             "Hard-sub"
           ],
-          "rank": 107,
+          "rank": 108,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4081,7 +4112,7 @@
           "link": "https://watchanimeworld.one/",
           "icon": "https://static.everythingmoe.com/icons/animeworldin.png",
           "tags": [],
-          "rank": 108,
+          "rank": 109,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4158,7 +4189,7 @@
           "link": "https://animedekho.tv/home",
           "icon": "https://static.everythingmoe.com/icons/animedekho.png",
           "tags": [],
-          "rank": 109,
+          "rank": 110,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4229,7 +4260,7 @@
             "Third-party",
             "Soft-sub"
           ],
-          "rank": 110,
+          "rank": 111,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -8513,8 +8544,8 @@
                 "url": "https://mangabuddy1.co.uk/home"
               },
               {
-                "name": "katamanga",
-                "url": "https://www.katamanga.com/"
+                "name": "SaiyanManga",
+                "url": "https://saiyanmanga.com/"
               }
             ],
             "ex-altlinks": [
@@ -8565,6 +8596,14 @@
               {
                 "name": "kakamanga",
                 "url": "https://www.kakamanga.com/"
+              },
+              {
+                "name": "katamanga",
+                "url": "https://www.katamanga.com/"
+              },
+              {
+                "name": "MangaGoku",
+                "url": "https://mangagoku.com/"
               }
             ],
             "info": "note: This is not the original <a href=\"/s/originalmanganato\">Manganato</a> (already shutdown). This site run by different people from <a href=\"/s/zinmanga\">Zinmanga</a>, this site also clones comick, bato, and many other sites.",
@@ -24543,7 +24582,7 @@
         {
           "id": "shuttletv",
           "title": "ShuttleTV",
-          "link": "https://shuttletv.su/",
+          "link": "https://shuttletv.pk/",
           "icon": "https://static.everythingmoe.com/icons/shuttletv.png",
           "tags": [
             "WESTERN"
@@ -24558,8 +24597,18 @@
             "info": "note : not otaku related site.",
             "altlinks": [
               {
-                "name": ".pk",
-                "url": "https://shuttletv.pk/"
+                "name": ".ga",
+                "url": "https://shuttletv.ga/"
+              },
+              {
+                "name": ".cr",
+                "url": "https://shuttletv.cr/"
+              }
+            ],
+            "ex-altlinks": [
+              {
+                "name": ".su",
+                "url": "https://shuttletv.su/"
               }
             ]
           }
@@ -42860,6 +42909,35 @@
         ]
       }
     },
+    "anidream": {
+      "id": "anidream",
+      "title": "AniDream",
+      "link": "https://anidream.to/",
+      "icon": "https://static.everythingmoe.com/icons/anidream.png",
+      "tags": [
+        "Scraper",
+        "Modern interface",
+        "Soft-sub",
+        "re"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Nice interface",
+          "Large library",
+          "Reliable stream server"
+        ],
+        "negatives": [
+          "Relatively new site"
+        ],
+        "info": "note: Same content & server with Re:Anime. Previously known as Shiroko."
+      }
+    },
     "anikura": {
       "id": "anikura",
       "title": "Anikura",
@@ -43186,96 +43264,6 @@
         ]
       }
     },
-    "9ime": {
-      "id": "9ime",
-      "title": "9ime",
-      "link": "https://9ime.live/home",
-      "icon": "https://static.everythingmoe.com/icons/9ime.png",
-      "tags": [
-        "Scraper",
-        "Soft-sub",
-        "mult"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Multiple sources options"
-        ],
-        "negatives": [
-          "Content depends on the websites it scrapes"
-        ]
-      }
-    },
-    "anidream": {
-      "id": "anidream",
-      "title": "AniDream",
-      "link": "https://anidream.to/",
-      "icon": "https://static.everythingmoe.com/icons/anidream.png",
-      "tags": [
-        "Scraper",
-        "Modern interface",
-        "Soft-sub",
-        "re"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Nice interface",
-          "Large library",
-          "Reliable stream server"
-        ],
-        "negatives": [
-          "Relatively new site"
-        ],
-        "info": "note: Same content & server with Re:Anime. Previously known as Shiroko."
-      }
-    },
-    "anixo": {
-      "id": "anixo",
-      "title": "AniXo",
-      "link": "https://anixo.live/home",
-      "icon": "https://static.everythingmoe.com/icons/anixo.png",
-      "tags": [
-        "Scraper",
-        "Soft-sub"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Multiple source options"
-        ],
-        "negatives": [
-          "Most content depends on the websites it scrapes"
-        ],
-        "info": "note: Scraper but also self-host on some server",
-        "altlinks": [
-          {
-            "name": ".cfd",
-            "url": "https://anixo.cfd/home"
-          },
-          {
-            "name": ".online",
-            "url": "https://anixo.online/home"
-          }
-        ],
-        "domains": "anixo.buzz, vidcloud.sbs"
-      }
-    },
     "kooanime": {
       "id": "kooanime",
       "title": "KooAnime",
@@ -43302,9 +43290,75 @@
           {
             "name": "Anirex",
             "url": "https://anirex.to/home"
+          },
+          {
+            "name": "FlixNeox",
+            "url": "https://flixneox.ch"
           }
         ],
         "info": "note: Each sites made by different people."
+      }
+    },
+    "9ime": {
+      "id": "9ime",
+      "title": "9ime",
+      "link": "https://9ime.live/home",
+      "icon": "https://static.everythingmoe.com/icons/9ime.png",
+      "tags": [
+        "Scraper",
+        "Soft-sub",
+        "mult"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Multiple sources options"
+        ],
+        "negatives": [
+          "Content depends on the websites it scrapes"
+        ]
+      }
+    },
+    "anixo": {
+      "id": "anixo",
+      "title": "AniXo",
+      "link": "https://anixo.live/home",
+      "icon": "https://static.everythingmoe.com/icons/anixo.png",
+      "tags": [
+        "Scraper",
+        "Soft-sub",
+        "mult"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Multiple source options"
+        ],
+        "negatives": [
+          "Most content depends on the websites it scrapes"
+        ],
+        "ex-info": "note: Scraper but also self-host on some server",
+        "altlinks": [
+          {
+            "name": ".cfd",
+            "url": "https://anixo.cfd/home"
+          },
+          {
+            "name": ".online",
+            "url": "https://anixo.online/home"
+          }
+        ],
+        "domains": "anixo.buzz, vidcloud.sbs"
       }
     },
     "last1234": {
@@ -44061,6 +44115,32 @@
       "details": {
         "positives": [
           "Multiple source options"
+        ],
+        "negatives": [
+          "Content depends on the websites it scrapes"
+        ]
+      }
+    },
+    "animevyre": {
+      "id": "animevyre",
+      "title": "AnimeVyre",
+      "link": "https://animevyre.net/",
+      "icon": "https://static.everythingmoe.com/icons/animevyre.png",
+      "tags": [
+        "Scraper",
+        "Soft-sub",
+        "mult"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Multiple source options",
+          "Nice interface"
         ],
         "negatives": [
           "Content depends on the websites it scrapes"
@@ -48928,8 +49008,8 @@
             "url": "https://mangabuddy1.co.uk/home"
           },
           {
-            "name": "katamanga",
-            "url": "https://www.katamanga.com/"
+            "name": "SaiyanManga",
+            "url": "https://saiyanmanga.com/"
           }
         ],
         "ex-altlinks": [
@@ -48980,6 +49060,14 @@
           {
             "name": "kakamanga",
             "url": "https://www.kakamanga.com/"
+          },
+          {
+            "name": "katamanga",
+            "url": "https://www.katamanga.com/"
+          },
+          {
+            "name": "MangaGoku",
+            "url": "https://mangagoku.com/"
           }
         ],
         "info": "note: This is not the original <a href=\"/s/originalmanganato\">Manganato</a> (already shutdown). This site run by different people from <a href=\"/s/zinmanga\">Zinmanga</a>, this site also clones comick, bato, and many other sites.",
@@ -64868,7 +64956,7 @@
     "shuttletv": {
       "id": "shuttletv",
       "title": "ShuttleTV",
-      "link": "https://shuttletv.su/",
+      "link": "https://shuttletv.pk/",
       "icon": "https://static.everythingmoe.com/icons/shuttletv.png",
       "tags": [
         "WESTERN"
@@ -64883,8 +64971,18 @@
         "info": "note : not otaku related site.",
         "altlinks": [
           {
-            "name": ".pk",
-            "url": "https://shuttletv.pk/"
+            "name": ".ga",
+            "url": "https://shuttletv.ga/"
+          },
+          {
+            "name": ".cr",
+            "url": "https://shuttletv.cr/"
+          }
+        ],
+        "ex-altlinks": [
+          {
+            "name": ".su",
+            "url": "https://shuttletv.su/"
           }
         ]
       }
