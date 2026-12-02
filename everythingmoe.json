@@ -1745,6 +1745,41 @@
           }
         },
         {
+          "id": "anicore",
+          "title": "Anikage",
+          "link": "https://anikage.cc/home",
+          "icon": "https://static.everythingmoe.com/icons/anicore.png",
+          "tags": [
+            "Scraper",
+            "Modern interface",
+            "Soft-sub",
+            "mult"
+          ],
+          "rank": 42,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Multiple source options",
+              "Modern interface"
+            ],
+            "negatives": [
+              "Some content depends on the websites it scrapes",
+              "Bad ads"
+            ],
+            "info": "note: Formerly known as AniPlay and AniCore.",
+            "ex-altlinks": [
+              {
+                "name": "anicore",
+                "url": "https://anicore.tv/home"
+              }
+            ]
+          }
+        },
+        {
           "id": "hidive",
           "title": "HIDIVE",
           "link": "https://www.hidive.com/",
@@ -1754,7 +1789,7 @@
             "Soft-sub",
             "licensed"
           ],
-          "rank": 42,
+          "rank": 43,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -1783,7 +1818,7 @@
             "Soft-sub",
             "licensed"
           ],
-          "rank": 43,
+          "rank": 44,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -1811,7 +1846,7 @@
             "Self-host",
             "Hard-sub"
           ],
-          "rank": 44,
+          "rank": 45,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1846,7 +1881,7 @@
             "Soft-sub",
             "Hard-sub"
           ],
-          "rank": 45,
+          "rank": 46,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1887,7 +1922,7 @@
             "Self-host",
             "Hard-sub"
           ],
-          "rank": 46,
+          "rank": 47,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1913,7 +1948,7 @@
             "Self-host",
             "Hard-sub"
           ],
-          "rank": 47,
+          "rank": 48,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1940,7 +1975,7 @@
           "tags": [
             "Self-host"
           ],
-          "rank": 48,
+          "rank": 49,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1982,7 +2017,7 @@
           "tags": [
             "Self-host"
           ],
-          "rank": 49,
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2023,7 +2058,7 @@
             "Hard-sub",
             "Easy download"
           ],
-          "rank": 50,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2051,7 +2086,7 @@
             "Dub friendly",
             "Hard-sub"
           ],
-          "rank": 51,
+          "rank": 52,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2117,7 +2152,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 52,
+          "rank": 53,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2147,7 +2182,7 @@
             "Easy download",
             "Hard-sub"
           ],
-          "rank": 53,
+          "rank": 54,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2176,7 +2211,7 @@
             "Hard-sub",
             "login"
           ],
-          "rank": 54,
+          "rank": 55,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2221,7 +2256,7 @@
             "Easy download",
             "Soft-sub"
           ],
-          "rank": 55,
+          "rank": 56,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2266,7 +2301,7 @@
             "Soft-sub",
             "Hard-sub"
           ],
-          "rank": 56,
+          "rank": 57,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2305,7 +2340,7 @@
             "Soft-sub",
             "new"
           ],
-          "rank": 57,
+          "rank": 58,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2338,7 +2373,7 @@
             "Self-host",
             "Soft-sub"
           ],
-          "rank": 58,
+          "rank": 59,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2366,7 +2401,7 @@
             "Soft-sub",
             "re"
           ],
-          "rank": 59,
+          "rank": 60,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2393,7 +2428,7 @@
             "Self-host",
             "Soft-sub"
           ],
-          "rank": 60,
+          "rank": 61,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2415,7 +2450,7 @@
             "Self-host",
             "Hard-sub"
           ],
-          "rank": 61,
+          "rank": 62,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2455,7 +2490,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 62,
+          "rank": 63,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2489,7 +2524,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 63,
+          "rank": 64,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2530,7 +2565,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 64,
+          "rank": 65,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2564,7 +2599,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 65,
+          "rank": 66,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2592,7 +2627,7 @@
             "Modern interface",
             "mult"
           ],
-          "rank": 66,
+          "rank": 67,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2604,41 +2639,6 @@
             ],
             "negatives": [
               "Content depends on the websites it scrapes"
-            ]
-          }
-        },
-        {
-          "id": "anicore",
-          "title": "Anikage",
-          "link": "https://anikage.cc/home",
-          "icon": "https://static.everythingmoe.com/icons/anicore.png",
-          "tags": [
-            "Scraper",
-            "Modern interface",
-            "Soft-sub",
-            "mult"
-          ],
-          "rank": 67,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Multiple source options",
-              "Modern interface"
-            ],
-            "negatives": [
-              "Content depends on the websites it scrapes",
-              "Sometimes slow stream"
-            ],
-            "info": "note: Formerly known as AniPlay and AniCore.",
-            "ex-altlinks": [
-              {
-                "name": "anicore",
-                "url": "https://anicore.tv/home"
-              }
             ]
           }
         },
@@ -3403,7 +3403,7 @@
         {
           "id": "anikotoclones",
           "title": "Aniverse",
-          "link": "https://www.aniverse.sbs/home",
+          "link": "https://www.aniversehd.sbs/",
           "icon": "https://static.everythingmoe.com/icons/animesilo.png",
           "tags": [
             "Scraper",
@@ -4772,8 +4772,8 @@
         },
         {
           "id": "hentaidb",
-          "title": "WFH",
-          "link": "https://watchfreehentai.org/",
+          "title": "HentaiDB",
+          "link": "https://hentaidb.xyz/",
           "icon": "https://static.everythingmoe.com/icons/hentaidb.png",
           "tags": [
             "NEW"
@@ -4796,8 +4796,8 @@
             ],
             "altlinks": [
               {
-                "name": "HentaiDB",
-                "url": "https://hentaidb.xyz/"
+                "name": "WFH",
+                "url": "https://watchfreehentai.org/"
               }
             ]
           }
@@ -7507,6 +7507,39 @@
           }
         },
         {
+          "id": "mangafire",
+          "title": "MangaFire",
+          "link": "https://mangafire.to/home",
+          "icon": "https://static.everythingmoe.com/icons/mangaf.png",
+          "tags": [
+            "Official Rips",
+            "Multi Language",
+            "Modern interface",
+            "Raws"
+          ],
+          "rank": 3,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "manga",
+          "details": {
+            "positives": [
+              "Large library",
+              "Modern interface",
+              "Multi language selection"
+            ],
+            "ex-altlinks": [
+              {
+                "name": "mangahaven",
+                "url": "https://mangahaven.net/"
+              }
+            ],
+            "ex-info": "mangahaven is mirror site managed by different people",
+            "info": "note: The library are curated / managed by site admin, some taken from scanlator, some from official TL."
+          }
+        },
+        {
           "id": "atsumoe",
           "title": "Atsumaru",
           "link": "https://atsu.moe/",
@@ -7515,7 +7548,7 @@
             "Official Rips",
             "Modern interface"
           ],
-          "rank": 3,
+          "rank": 4,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -7541,7 +7574,7 @@
             "Multi Language",
             "Scanlator Hub"
           ],
-          "rank": 4,
+          "rank": 5,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -7563,39 +7596,6 @@
               }
             ],
             "info": "note: Scanlators can directly upload here, this site also reupload manga from multiple websites. Probably this site have the largest manga & manhwa library."
-          }
-        },
-        {
-          "id": "mangafire",
-          "title": "MangaFire",
-          "link": "https://mangafire.to/home",
-          "icon": "https://static.everythingmoe.com/icons/mangaf.png",
-          "tags": [
-            "Official Rips",
-            "Multi Language",
-            "Modern interface",
-            "Raws"
-          ],
-          "rank": 5,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "manga",
-          "details": {
-            "positives": [
-              "Large library",
-              "Modern interface",
-              "Multi language selection"
-            ],
-            "ex-altlinks": [
-              {
-                "name": "mangahaven",
-                "url": "https://mangahaven.net/"
-              }
-            ],
-            "ex-info": "mangahaven is mirror site managed by different people",
-            "info": "note: The library are curated / managed by site admin, some taken from scanlator, some from official TL."
           }
         },
         {
@@ -14400,6 +14400,28 @@
           }
         },
         {
+          "id": "wetriedtls",
+          "title": "We Tried TLs",
+          "link": "https://wetriedtls.com/",
+          "icon": "https://static.everythingmoe.com/icons/wetriedtls.png",
+          "tags": [],
+          "rank": 58,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "novel",
+          "details": {
+            "positives": [
+              "Own translation"
+            ],
+            "negatives": [
+              "Recent TL locked behind paywall",
+              "Small library"
+            ]
+          }
+        },
+        {
           "id": "9kafe",
           "title": "9Kafe",
           "link": "https://9kafe.com/",
@@ -14407,7 +14429,7 @@
           "tags": [
             "DDL"
           ],
-          "rank": 58,
+          "rank": 59,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14431,7 +14453,7 @@
           "tags": [
             "Official Rips"
           ],
-          "rank": 59,
+          "rank": 60,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14459,7 +14481,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 60,
+          "rank": 61,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14483,7 +14505,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 61,
+          "rank": 62,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14510,7 +14532,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 62,
+          "rank": 63,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14535,7 +14557,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 63,
+          "rank": 64,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14556,7 +14578,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 64,
+          "rank": 65,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14580,7 +14602,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 65,
+          "rank": 66,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -17234,7 +17256,8 @@
             ],
             "negatives": [
               "Closed source",
-              "Some features locked behind paywall"
+              "Some features locked behind paywall",
+              "Ads on free version"
             ],
             "info": "note: This app behave like web browser hybrid. Formerly known as MangaPin",
             "altlinks": [
@@ -24580,7 +24603,13 @@
               "Dub anime tracker + DB",
               "Dub release schedule"
             ],
-            "info": "note: only display anime with dub. Data taken from various other places."
+            "info": "note: only display anime with dub. Data taken from various other places. anidub is unrelated site with similar function",
+            "altlinks": [
+              {
+                "name": "anidub",
+                "url": "https://www.anidub.moe/"
+              }
+            ]
           }
         },
         {
@@ -42438,6 +42467,41 @@
         "info": "note: Similar with <a href=\"/s/bettermelon\">bettermelon</a> and <a href=\"/s/Animelon\">Animelon</a>"
       }
     },
+    "anicore": {
+      "id": "anicore",
+      "title": "Anikage",
+      "link": "https://anikage.cc/home",
+      "icon": "https://static.everythingmoe.com/icons/anicore.png",
+      "tags": [
+        "Scraper",
+        "Modern interface",
+        "Soft-sub",
+        "mult"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Multiple source options",
+          "Modern interface"
+        ],
+        "negatives": [
+          "Some content depends on the websites it scrapes",
+          "Bad ads"
+        ],
+        "info": "note: Formerly known as AniPlay and AniCore.",
+        "ex-altlinks": [
+          {
+            "name": "anicore",
+            "url": "https://anicore.tv/home"
+          }
+        ]
+      }
+    },
     "hidive": {
       "id": "hidive",
       "title": "HIDIVE",
@@ -43301,41 +43365,6 @@
         ]
       }
     },
-    "anicore": {
-      "id": "anicore",
-      "title": "Anikage",
-      "link": "https://anikage.cc/home",
-      "icon": "https://static.everythingmoe.com/icons/anicore.png",
-      "tags": [
-        "Scraper",
-        "Modern interface",
-        "Soft-sub",
-        "mult"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Multiple source options",
-          "Modern interface"
-        ],
-        "negatives": [
-          "Content depends on the websites it scrapes",
-          "Sometimes slow stream"
-        ],
-        "info": "note: Formerly known as AniPlay and AniCore.",
-        "ex-altlinks": [
-          {
-            "name": "anicore",
-            "url": "https://anicore.tv/home"
-          }
-        ]
-      }
-    },
     "nekowatch": {
       "id": "nekowatch",
       "title": "NekoWatch",
@@ -44097,7 +44126,7 @@
     "anikotoclones": {
       "id": "anikotoclones",
       "title": "Aniverse",
-      "link": "https://www.aniverse.sbs/home",
+      "link": "https://www.aniversehd.sbs/",
       "icon": "https://static.everythingmoe.com/icons/animesilo.png",
       "tags": [
         "Scraper",
@@ -45448,8 +45477,8 @@
     },
     "hentaidb": {
       "id": "hentaidb",
-      "title": "WFH",
-      "link": "https://watchfreehentai.org/",
+      "title": "HentaiDB",
+      "link": "https://hentaidb.xyz/",
       "icon": "https://static.everythingmoe.com/icons/hentaidb.png",
       "tags": [
         "NEW"
@@ -45472,8 +45501,8 @@
         ],
         "altlinks": [
           {
-            "name": "HentaiDB",
-            "url": "https://hentaidb.xyz/"
+            "name": "WFH",
+            "url": "https://watchfreehentai.org/"
           }
         ]
       }
@@ -48164,6 +48193,39 @@
         "info": "note: Users can directly upload here"
       }
     },
+    "mangafire": {
+      "id": "mangafire",
+      "title": "MangaFire",
+      "link": "https://mangafire.to/home",
+      "icon": "https://static.everythingmoe.com/icons/mangaf.png",
+      "tags": [
+        "Official Rips",
+        "Multi Language",
+        "Modern interface",
+        "Raws"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "manga"
+      ],
+      "details": {
+        "positives": [
+          "Large library",
+          "Modern interface",
+          "Multi language selection"
+        ],
+        "ex-altlinks": [
+          {
+            "name": "mangahaven",
+            "url": "https://mangahaven.net/"
+          }
+        ],
+        "ex-info": "mangahaven is mirror site managed by different people",
+        "info": "note: The library are curated / managed by site admin, some taken from scanlator, some from official TL."
+      }
+    },
     "atsumoe": {
       "id": "atsumoe",
       "title": "Atsumaru",
@@ -48221,39 +48283,6 @@
           }
         ],
         "info": "note: Scanlators can directly upload here, this site also reupload manga from multiple websites. Probably this site have the largest manga & manhwa library."
-      }
-    },
-    "mangafire": {
-      "id": "mangafire",
-      "title": "MangaFire",
-      "link": "https://mangafire.to/home",
-      "icon": "https://static.everythingmoe.com/icons/mangaf.png",
-      "tags": [
-        "Official Rips",
-        "Multi Language",
-        "Modern interface",
-        "Raws"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "manga"
-      ],
-      "details": {
-        "positives": [
-          "Large library",
-          "Modern interface",
-          "Multi language selection"
-        ],
-        "ex-altlinks": [
-          {
-            "name": "mangahaven",
-            "url": "https://mangahaven.net/"
-          }
-        ],
-        "ex-info": "mangahaven is mirror site managed by different people",
-        "info": "note: The library are curated / managed by site admin, some taken from scanlator, some from official TL."
       }
     },
     "toonkotsu": {
@@ -55039,6 +55068,28 @@
         "info": "note: Most are MTL translations with some edited / with some translations bought from previous fan translations"
       }
     },
+    "wetriedtls": {
+      "id": "wetriedtls",
+      "title": "We Tried TLs",
+      "link": "https://wetriedtls.com/",
+      "icon": "https://static.everythingmoe.com/icons/wetriedtls.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "novel"
+      ],
+      "details": {
+        "positives": [
+          "Own translation"
+        ],
+        "negatives": [
+          "Recent TL locked behind paywall",
+          "Small library"
+        ]
+      }
+    },
     "9kafe": {
       "id": "9kafe",
       "title": "9Kafe",
@@ -57847,7 +57898,8 @@
         ],
         "negatives": [
           "Closed source",
-          "Some features locked behind paywall"
+          "Some features locked behind paywall",
+          "Ads on free version"
         ],
         "info": "note: This app behave like web browser hybrid. Formerly known as MangaPin",
         "altlinks": [
@@ -65157,7 +65209,13 @@
           "Dub anime tracker + DB",
           "Dub release schedule"
         ],
-        "info": "note: only display anime with dub. Data taken from various other places."
+        "info": "note: only display anime with dub. Data taken from various other places. anidub is unrelated site with similar function",
+        "altlinks": [
+          {
+            "name": "anidub",
+            "url": "https://www.anidub.moe/"
+          }
+        ]
       }
     },
     "anisonpreviews": {
