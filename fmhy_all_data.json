@@ -1268,7 +1268,8 @@
                     "level": "h3",
                     "text_explanations": [
                         "TIP",
-                        "Always check extra uBO filters in settings before trying third-party filter lists."
+                        "Always check extra uBO filters in settings before trying third-party filter lists.",
+                        "It's a good idea to check (and enable) additional filter lists present in your Adblocking system before trying third-party custom filters."
                     ],
                     "resource_items": [
                         {
@@ -3117,8 +3118,8 @@
                     "heading": "Browser Privacy",
                     "level": "h3",
                     "text_explanations": [
-                        "Make sure you know what you're doing before you apply these tweaks. Always research first, never just \"Apply All\" without knowing what will happen.",
-                        "Make sure you know what you're doing before you apply these tweaks. Always research first, never just \"Apply All\" without knowing what will happen."
+                        "Do not blindly follow any tutorials or guides that focus on manipulating the browser's internal settings. Changing user preference settings (with custom user.js files) can and most probably will cause issues during your browsing session (some changes conflicting with each other, some refusing to work at all, and more). Always research thoroughly before applying any changes to your browser config.",
+                        "Do not blindly follow any tutorials or guides that focus on manipulating the browser's internal settings. Changing user preference settings (with custom user.js files) can and most probably will cause issues during your browsing session (some changes conflicting with each other, some refusing to work at all, and more). Always research thoroughly before applying any changes to your browser config."
                     ],
                     "resource_items": [
                         {
@@ -3250,7 +3251,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Phoenix - Firefox Privacy Tweak / / Make sure you know what you're doing before you apply these tweaks. Always research first, never just \"Apply All\" without knowing what will happen. Source",
+                            "full_text": "⁠Phoenix - Firefox Privacy Tweak / / Do not blindly follow any tutorials or guides that focus on manipulating the browser's internal settings. Changing user preference settings (with custom user.js files) can and most probably will cause issues during your browsing session (some changes conflicting with each other, some refusing to work at all, and more). Always research thoroughly before applying any changes to your browser config. Source",
                             "links": [
                                 {
                                     "name": "⁠Phoenix",
@@ -3267,7 +3268,7 @@
                             ]
                         },
                         {
-                            "full_text": "arkenfox - Firefox Privacy Tweak / Video / GUI / Make sure you know what you're doing before you apply these tweaks. Always research first, never just \"Apply All\" without knowing what will happen. Source",
+                            "full_text": "arkenfox - Firefox Privacy Tweak / Video / GUI / Do not blindly follow any tutorials or guides that focus on manipulating the browser's internal settings. Changing user preference settings (with custom user.js files) can and most probably will cause issues during your browsing session (some changes conflicting with each other, some refusing to work at all, and more). Always research thoroughly before applying any changes to your browser config. Source",
                             "links": [
                                 {
                                     "name": "arkenfox",
@@ -4967,7 +4968,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠tailcat New - Tailscale P2P WireGuard Tunnel / y",
+                            "full_text": "⁠tailcat New - Tailscale P2P WireGuard Tunnel /",
                             "links": [
                                 {
                                     "name": "⁠tailcat",
@@ -7800,10 +7801,14 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Amuse - Desktop App / Local Models /",
+                            "full_text": "⁠Amuse - Desktop App / Local Models / /",
                             "links": [
                                 {
                                     "name": "⁠Amuse",
+                                    "url": "https://www.amuse-ai.com/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/saddam213/AmuseAI"
                                 },
                                 {
@@ -10534,23 +10539,6 @@
                     ],
                     "resource_items": [
                         {
-                            "full_text": "SweetFox , 2 or 111flix New - 4K / Dual Audio / External Subs / Ad-Toggle",
-                            "links": [
-                                {
-                                    "name": "SweetFox",
-                                    "url": "https://sweetfox.st/"
-                                },
-                                {
-                                    "name": "2",
-                                    "url": "http://sweetfox.app/"
-                                },
-                                {
-                                    "name": "111flix",
-                                    "url": "https://111flix.net/"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "FlyStream , 2 - 4K / Dual Audio / External Subs / Ad-Toggle / /",
                             "links": [
                                 {
@@ -10751,19 +10739,19 @@
                             ]
                         },
                         {
-                            "full_text": "Flixer , 2 or Hexa - 1080p / Ad-Toggle",
+                            "full_text": "SweetFox , 2 or 111flix New - 4K / Dual Audio / External Subs / Ad-Toggle",
                             "links": [
                                 {
-                                    "name": "Flixer",
-                                    "url": "https://flixer.gd"
+                                    "name": "SweetFox",
+                                    "url": "https://sweetfox.st/"
                                 },
                                 {
                                     "name": "2",
-                                    "url": "https://flixer.cx/"
+                                    "url": "http://sweetfox.app/"
                                 },
                                 {
-                                    "name": "Hexa",
-                                    "url": "https://hexa.su/"
+                                    "name": "111flix",
+                                    "url": "https://111flix.net/"
                                 }
                             ]
                         },
@@ -10823,7 +10811,7 @@
                             ]
                         },
                         {
-                            "full_text": "BingeBang - 4K / External Subs / Popup + Redirect Free / Status /",
+                            "full_text": "BingeBang - 4K / External Subs / Ad-Toggle / Status /",
                             "links": [
                                 {
                                     "name": "BingeBang",
@@ -10988,6 +10976,23 @@
                                 {
                                     "name": "FlickyStream",
                                     "url": "https://flickystream.mov/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "Flixer , 2 or Hexa - 1080p / Ad-Toggle",
+                            "links": [
+                                {
+                                    "name": "Flixer",
+                                    "url": "https://flixer.gd"
+                                },
+                                {
+                                    "name": "2",
+                                    "url": "https://flixer.cx/"
+                                },
+                                {
+                                    "name": "Hexa",
+                                    "url": "https://hexa.su/"
                                 }
                             ]
                         },
@@ -11472,11 +11477,11 @@
                             ]
                         },
                         {
-                            "full_text": "SubZero New - 4K / Dual Audio / Popup + Redirect Free",
+                            "full_text": "SubZero - 4K / Dual Audio / Popup + Redirect Free",
                             "links": [
                                 {
                                     "name": "SubZero",
-                                    "url": "https://subzero.pw/"
+                                    "url": "https://subzero.pw/home"
                                 }
                             ]
                         },
@@ -17484,15 +17489,19 @@
                             ]
                         },
                         {
-                            "full_text": "ynoTV - IPTV Player / / Docs",
+                            "full_text": "ynoTV - IPTV Player / / Docs /",
                             "links": [
                                 {
                                     "name": "ynoTV",
-                                    "url": "https://github.com/tbeezy/ynotv/"
+                                    "url": "https://tbeezy.github.io/ynotvdoc/"
                                 },
                                 {
                                     "name": "Docs",
                                     "url": "https://tbeezy.github.io/ynotvdoc/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/tbeezy/ynotv/"
                                 }
                             ]
                         },
@@ -18801,15 +18810,19 @@
                             ]
                         },
                         {
-                            "full_text": "⁠SkyStream - Streaming App / Extension-Based / /",
+                            "full_text": "⁠SkyStream - Streaming App / Extension-Based / / /",
                             "links": [
                                 {
                                     "name": "⁠SkyStream",
-                                    "url": "https://github.com/akashdh11/skystream"
+                                    "url": "https://skystream.site/"
                                 },
                                 {
                                     "name": "",
                                     "url": "https://discord.gg/73XGA8Mxn9"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/akashdh11/skystream"
                                 }
                             ]
                         },
@@ -18876,11 +18889,15 @@
                             ]
                         },
                         {
-                            "full_text": "⁠AIOStreams - Streaming App / Debrid or Usenet Required /",
+                            "full_text": "⁠AIOStreams - Streaming App / Debrid or Usenet Required / /",
                             "links": [
                                 {
                                     "name": "⁠AIOStreams",
                                     "url": "https://aiostreams.org/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/Viren070/AIOStreams"
                                 }
                             ]
                         },
@@ -19150,10 +19167,14 @@
                             ]
                         },
                         {
-                            "full_text": "Prowlarr , Jackett , Bobarr / , nefarious , Traktarr , FlexGet , r/softwarr or Watcher - Autodownload Torrents",
+                            "full_text": "Prowlarr / , Jackett , Bobarr / , nefarious , Traktarr , FlexGet , r/softwarr or Watcher - Autodownload Torrents",
                             "links": [
                                 {
                                     "name": "Prowlarr",
+                                    "url": "https://prowlarr.com/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/Prowlarr/Prowlarr"
                                 },
                                 {
@@ -19412,15 +19433,19 @@
                             ]
                         },
                         {
-                            "full_text": "⁠SkyStream - Torrent Streaming App / Stremio Addon Support /",
+                            "full_text": "⁠SkyStream - Torrent Streaming App / Stremio Addon Support / /",
                             "links": [
                                 {
                                     "name": "⁠SkyStream",
-                                    "url": "https://github.com/akashdh11/skystream"
+                                    "url": "https://skystream.site/"
                                 },
                                 {
                                     "name": "",
                                     "url": "https://discord.gg/73XGA8Mxn9"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/akashdh11/skystream"
                                 }
                             ]
                         },
@@ -20424,11 +20449,15 @@
                             ]
                         },
                         {
-                            "full_text": "⁠AIOStreams - Streaming App / Debrid or Usenet Required",
+                            "full_text": "⁠AIOStreams - Streaming App / Debrid or Usenet Required /",
                             "links": [
                                 {
                                     "name": "⁠AIOStreams",
                                     "url": "https://aiostreams.org/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/Viren070/AIOStreams"
                                 }
                             ]
                         },
@@ -20691,15 +20720,15 @@
                             ]
                         },
                         {
-                            "full_text": "SmartTube / 2 / / or ⁠TizenTube Cobalt / / - Ad-Free Android TV / Firestick YouTube",
+                            "full_text": "SmartTube / / / or ⁠TizenTube Cobalt / / - Ad-Free Android TV / Firestick YouTube",
                             "links": [
                                 {
                                     "name": "SmartTube",
-                                    "url": "https://github.com/yuliskov/SmartTube"
+                                    "url": "https://smarttubeapp.github.io/"
                                 },
                                 {
-                                    "name": "2",
-                                    "url": "https://smarttubeapp.github.io/"
+                                    "name": "",
+                                    "url": "https://github.com/yuliskov/SmartTube"
                                 },
                                 {
                                     "name": "",
@@ -20870,15 +20899,19 @@
                             ]
                         },
                         {
-                            "full_text": "⁠SkyStream - Streaming App / Extension Based /",
+                            "full_text": "⁠SkyStream - Streaming App / /",
                             "links": [
                                 {
                                     "name": "⁠SkyStream",
-                                    "url": "https://github.com/akashdh11/skystream"
+                                    "url": "https://skystream.site/"
                                 },
                                 {
                                     "name": "",
                                     "url": "https://discord.gg/73XGA8Mxn9"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/akashdh11/skystream"
                                 }
                             ]
                         },
@@ -55439,15 +55472,11 @@
                             ]
                         },
                         {
-                            "full_text": "LRepacks - Avoid Redirects / Use Adblock + Translator",
+                            "full_text": "LRepacks - Avoid Redirects / Use Adblock",
                             "links": [
                                 {
                                     "name": "LRepacks",
                                     "url": "https://lrepacks.net/"
-                                },
-                                {
-                                    "name": "Translator",
-                                    "url": "https://fmhy.net/text-tools/#translators"
                                 }
                             ]
                         },
@@ -63677,7 +63706,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Booster Tracker New - SpaceX Booster & Launch Statistics",
+                            "full_text": "⁠Booster Tracker - SpaceX Booster & Launch Statistics",
                             "links": [
                                 {
                                     "name": "⁠Booster Tracker",
@@ -66502,7 +66531,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Wealth Shown to Scale / , 2 / Codeberg - Global Wealth Inequality Visualization",
+                            "full_text": "⁠Wealth Shown to Scale / , 2 - Global Wealth Inequality Visualization",
                             "links": [
                                 {
                                     "name": "⁠Wealth Shown to Scale",
@@ -66515,10 +66544,6 @@
                                 {
                                     "name": "2",
                                     "url": "https://github.com/Evolving-Thoughts/pixel-wealth"
-                                },
-                                {
-                                    "name": "Codeberg",
-                                    "url": "https://codeberg.org/litekin/wealth-visualize"
                                 }
                             ]
                         },
@@ -70238,7 +70263,7 @@
                             ]
                         },
                         {
-                            "full_text": "ESOL or Awesome English New - English Learning Resources",
+                            "full_text": "ESOL or Awesome English - English Learning Resources",
                             "links": [
                                 {
                                     "name": "ESOL",
@@ -83295,11 +83320,15 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Fieldwatch New - Receive-Only Wi-Fi & Bluetooth LE Observer",
+                            "full_text": "⁠Fieldwatch New - Receive-Only Wi-Fi & Bluetooth LE Observer /",
                             "links": [
                                 {
                                     "name": "⁠Fieldwatch",
                                     "url": "https://github.com/OffGridPete/Fieldwatch"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://x.com/OGridPete"
                                 }
                             ]
                         }
@@ -84228,7 +84257,7 @@
                             ]
                         },
                         {
-                            "full_text": "Acode / , Xed-Editor , QuickEdit (search) - Text / Code Editors",
+                            "full_text": "Acode / , Xed-Editor / , QuickEdit (search) - Text / Code Editors",
                             "links": [
                                 {
                                     "name": "Acode",
@@ -84240,6 +84269,10 @@
                                 },
                                 {
                                     "name": "Xed-Editor",
+                                    "url": "https://xed-editor.app/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/Xed-Editor/Xed-Editor"
                                 },
                                 {
@@ -86480,10 +86513,14 @@
                             ]
                         },
                         {
-                            "full_text": "Pano Scrobbler - Android Scrobbler",
+                            "full_text": "Pano Scrobbler - Android Scrobbler /",
                             "links": [
                                 {
                                     "name": "Pano Scrobbler",
+                                    "url": "https://kawaiidango.github.io/pano-scrobbler/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/kawaiiDango/pano-scrobbler"
                                 }
                             ]
@@ -87791,15 +87828,19 @@
                             ]
                         },
                         {
-                            "full_text": "⁠SkyStream - Movies / TV / Anime /",
+                            "full_text": "⁠SkyStream - Movies / TV / Anime / /",
                             "links": [
                                 {
                                     "name": "⁠SkyStream",
-                                    "url": "https://github.com/akashdh11/skystream"
+                                    "url": "https://skystream.site/"
                                 },
                                 {
                                     "name": "",
                                     "url": "https://discord.gg/73XGA8Mxn9"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/akashdh11/skystream"
                                 }
                             ]
                         },
@@ -88036,11 +88077,15 @@
                             ]
                         },
                         {
-                            "full_text": "⁠AIOStreams - Movies / TV / Anime / Debrid or Usenet Required",
+                            "full_text": "⁠AIOStreams - Movies / TV / Anime / Debrid or Usenet Required /",
                             "links": [
                                 {
                                     "name": "⁠AIOStreams",
                                     "url": "https://docs.aiostreams.viren070.me/apps/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/Viren070/AIOStreams"
                                 }
                             ]
                         },
@@ -92431,15 +92476,19 @@
                             ]
                         },
                         {
-                            "full_text": "⁠SkyStream - Movies / TV / Anime /",
+                            "full_text": "⁠SkyStream - Movies / TV / Anime / /",
                             "links": [
                                 {
                                     "name": "⁠SkyStream",
-                                    "url": "https://github.com/akashdh11/skystream"
+                                    "url": "https://skystream.site/"
                                 },
                                 {
                                     "name": "",
                                     "url": "https://discord.gg/73XGA8Mxn9"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/akashdh11/skystream"
                                 }
                             ]
                         },
@@ -95009,7 +95058,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Spectacle or GPU Screen Recorder - Screen Recorders",
+                            "full_text": "⁠Spectacle or GPU Screen Recorder / - Screen Recorders",
                             "links": [
                                 {
                                     "name": "⁠Spectacle",
@@ -95017,6 +95066,10 @@
                                 },
                                 {
                                     "name": "GPU Screen Recorder",
+                                    "url": "https://git.dec05eba.com/gpu-screen-recorder/about/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/BrycensRanch/gpu-screen-recorder-git-copr"
                                 }
                             ]
@@ -116237,7 +116290,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠XemTV New - Live TV / 720p",
+                            "full_text": "⁠XemTV - Live TV / 720p",
                             "links": [
                                 {
                                     "name": "⁠XemTV",
@@ -133601,7 +133654,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠OpenPsychometrics New - Interactive Personality Tests",
+                            "full_text": "⁠OpenPsychometrics - Interactive Personality Tests",
                             "links": [
                                 {
                                     "name": "⁠OpenPsychometrics",
@@ -135422,11 +135475,11 @@
                     "heading": "System Tweaks",
                     "level": "h3",
                     "text_explanations": [
-                        "Make sure you know what you're doing before you apply these tweaks. Always research first, never just \"Apply All\" without knowing what will happen."
+                        "Do not blindly follow any tutorials or guides that focus on manipulating the browser's internal settings. Changing user preference settings (with custom user.js files) can and most probably will cause issues during your browsing session (some changes conflicting with each other, some refusing to work at all, and more). Always research thoroughly before applying any changes to your browser config."
                     ],
                     "resource_items": [
                         {
-                            "full_text": "Windhawk / / , MajorGeeks Windows Tweaks or Winaero / 2 - System Tweaking Tools / Make sure you know what you're doing before you apply these tweaks. Always research first, never just \"Apply All\" without knowing what will happen. Source",
+                            "full_text": "Windhawk / / , MajorGeeks Windows Tweaks or Winaero / 2 - System Tweaking Tools / Do not blindly follow any tutorials or guides that focus on manipulating the browser's internal settings. Changing user preference settings (with custom user.js files) can and most probably will cause issues during your browsing session (some changes conflicting with each other, some refusing to work at all, and more). Always research thoroughly before applying any changes to your browser config. Source",
                             "links": [
                                 {
                                     "name": "Windhawk",
@@ -141813,7 +141866,7 @@
                             ]
                         },
                         {
-                            "full_text": "RED / or RED+ New - Remove Empty Directories",
+                            "full_text": "RED / or RED+ - Remove Empty Directories",
                             "links": [
                                 {
                                     "name": "RED",
@@ -142159,7 +142212,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠FixMyPDFs New - Client-Side",
+                            "full_text": "⁠FixMyPDFs - Client-Side",
                             "links": [
                                 {
                                     "name": "⁠FixMyPDFs",
@@ -150396,8 +150449,8 @@
                     "text_explanations": [
                         "TIP",
                         "Note that Firefox includes a free built-in VPN.",
-                        "Make sure you know what you're doing before you apply these tweaks. Always research first, never just \"Apply All\" without knowing what will happen.",
-                        "Make sure you know what you're doing before you apply these tweaks. Always research first, never just \"Apply All\" without knowing what will happen."
+                        "Do not blindly follow any tutorials or guides that focus on manipulating the browser's internal settings. Changing user preference settings (with custom user.js files) can and most probably will cause issues during your browsing session (some changes conflicting with each other, some refusing to work at all, and more). Always research thoroughly before applying any changes to your browser config.",
+                        "Do not blindly follow any tutorials or guides that focus on manipulating the browser's internal settings. Changing user preference settings (with custom user.js files) can and most probably will cause issues during your browsing session (some changes conflicting with each other, some refusing to work at all, and more). Always research thoroughly before applying any changes to your browser config."
                     ],
                     "resource_items": [
                         {
@@ -150532,7 +150585,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Phoenix - Firefox Privacy Tweak / / Make sure you know what you're doing before you apply these tweaks. Always research first, never just \"Apply All\" without knowing what will happen. Source",
+                            "full_text": "⁠Phoenix - Firefox Privacy Tweak / / Do not blindly follow any tutorials or guides that focus on manipulating the browser's internal settings. Changing user preference settings (with custom user.js files) can and most probably will cause issues during your browsing session (some changes conflicting with each other, some refusing to work at all, and more). Always research thoroughly before applying any changes to your browser config. Source",
                             "links": [
                                 {
                                     "name": "⁠Phoenix",
@@ -150549,7 +150602,7 @@
                             ]
                         },
                         {
-                            "full_text": "arkenfox / Video / GUI or Betterfox - Firefox user.js Tweaks / Make sure you know what you're doing before you apply these tweaks. Always research first, never just \"Apply All\" without knowing what will happen. Source",
+                            "full_text": "arkenfox / Video / GUI or Betterfox - Firefox user.js Tweaks / Do not blindly follow any tutorials or guides that focus on manipulating the browser's internal settings. Changing user preference settings (with custom user.js files) can and most probably will cause issues during your browsing session (some changes conflicting with each other, some refusing to work at all, and more). Always research thoroughly before applying any changes to your browser config. Source",
                             "links": [
                                 {
                                     "name": "arkenfox",
@@ -169508,7 +169561,7 @@
                             ]
                         },
                         {
-                            "full_text": "SDD GUI or DepotDownloader - Steam Depot / Manifest Downloaders",
+                            "full_text": "SDD GUI or DepotDownloader / - Steam Depot / Manifest Downloaders",
                             "links": [
                                 {
                                     "name": "SDD GUI",
@@ -169516,6 +169569,10 @@
                                 },
                                 {
                                     "name": "DepotDownloader",
+                                    "url": "https://depotdownloader.aphex.cc/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/SteamRE/DepotDownloader"
                                 }
                             ]
@@ -169922,7 +169979,7 @@
                             ]
                         },
                         {
-                            "full_text": "Steamless , Steam-Auto-Crack , RUNEAutoCracker or SteamAutoCracker / GUI - Steam DRM Removal / DLC Unlockers",
+                            "full_text": "Steamless , Steam-Auto-Crack / , RUNEAutoCracker or SteamAutoCracker / GUI - Steam DRM Removal / DLC Unlockers",
                             "links": [
                                 {
                                     "name": "Steamless",
@@ -169930,6 +169987,10 @@
                                 },
                                 {
                                     "name": "Steam-Auto-Crack",
+                                    "url": "https://steamautocracks.github.io/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/SteamAutoCracks/Steam-auto-crack/"
                                 },
                                 {
@@ -172560,12 +172621,8 @@
                             ]
                         },
                         {
-                            "full_text": "PS3 Game Updater or Rusty Pan - Update PS3 Games",
+                            "full_text": "Rusty Pan - Update PS3 Games",
                             "links": [
-                                {
-                                    "name": "PS3 Game Updater",
-                                    "url": "https://www.psx-place.com/threads/ps3-game-updater-v1-5-psn-liberator-v0-96b-rudi-rastelli-adds-ps3p-pkg-ripper-support.3766/"
-                                },
                                 {
                                     "name": "Rusty Pan",
                                     "url": "https://github.com/RainbowCookie32/rusty-psn"
@@ -172758,15 +172815,6 @@
                                 {
                                     "name": "⁠dbox.tools",
                                     "url": "https://dbox.tools/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "C-Xbox Tool - .XBE to ISO File Converter",
-                            "links": [
-                                {
-                                    "name": "C-Xbox Tool",
-                                    "url": "https://gbatemp.net/download/c-xbox-tool.7615/"
                                 }
                             ]
                         },
@@ -177247,7 +177295,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Lapwerks New - Custom Track Sketch + Import for Assetto Corsa & BeamNG.drive",
+                            "full_text": "⁠Lapwerks - Custom Track Sketch + Import for Assetto Corsa & BeamNG.drive",
                             "links": [
                                 {
                                     "name": "⁠Lapwerks",
@@ -179301,11 +179349,15 @@
                             ]
                         },
                         {
-                            "full_text": "UndertaleModTool - Datamining / Modding Tool",
+                            "full_text": "UndertaleModTool - Datamining / Modding Tool /",
                             "links": [
                                 {
                                     "name": "UndertaleModTool",
-                                    "url": "https://github.com/UnderminersTeam/UndertaleModTool"
+                                    "url": "https://underminersteam.github.io/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/UnderminersTeam/UndertaleModTool "
                                 }
                             ]
                         },
@@ -185983,10 +186035,14 @@
                             ]
                         },
                         {
-                            "full_text": "Text Grab - Minimal OCR Tool /",
+                            "full_text": "Text Grab - Minimal OCR Tool / /",
                             "links": [
                                 {
                                     "name": "Text Grab",
+                                    "url": "https://textgrab.net/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/TheJoeFin/Text-Grab"
                                 }
                             ]
@@ -190153,7 +190209,7 @@
                             "links": [
                                 {
                                     "name": "⁠Awesome-MPV",
-                                    "url": "https://github.com/stax76/awesome-mpv"
+                                    "url": "https://github.com/FurqanHun/awesome-mpv"
                                 }
                             ]
                         },
@@ -191727,10 +191783,14 @@
                             ]
                         },
                         {
-                            "full_text": "LosslessCut - Video Editor /",
+                            "full_text": "LosslessCut - Video Editor / /",
                             "links": [
                                 {
                                     "name": "LosslessCut",
+                                    "url": "https://losslesscut.app/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/mifi/lossless-cut"
                                 }
                             ]
@@ -208952,7 +209012,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Booster Tracker New - SpaceX Booster & Launch Statistics",
+                            "full_text": "⁠Booster Tracker - SpaceX Booster & Launch Statistics",
                             "links": [
                                 {
                                     "name": "⁠Booster Tracker",
@@ -211777,7 +211837,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Wealth Shown to Scale / , 2 / Codeberg - Global Wealth Inequality Visualization",
+                            "full_text": "⁠Wealth Shown to Scale / , 2 - Global Wealth Inequality Visualization",
                             "links": [
                                 {
                                     "name": "⁠Wealth Shown to Scale",
@@ -211790,10 +211850,6 @@
                                 {
                                     "name": "2",
                                     "url": "https://github.com/Evolving-Thoughts/pixel-wealth"
-                                },
-                                {
-                                    "name": "Codeberg",
-                                    "url": "https://codeberg.org/litekin/wealth-visualize"
                                 }
                             ]
                         },
@@ -215513,7 +215569,7 @@
                             ]
                         },
                         {
-                            "full_text": "ESOL or Awesome English New - English Learning Resources",
+                            "full_text": "ESOL or Awesome English - English Learning Resources",
                             "links": [
                                 {
                                     "name": "ESOL",
@@ -227386,10 +227442,14 @@
                             ]
                         },
                         {
-                            "full_text": "Xed-Editor - Android Code Editor",
+                            "full_text": "Xed-Editor - Android Code Editor /",
                             "links": [
                                 {
                                     "name": "Xed-Editor",
+                                    "url": "https://xed-editor.app/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/Xed-Editor/Xed-Editor"
                                 }
                             ]
@@ -237567,6 +237627,15 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
+                            "full_text": "PS3 Game Updater - Update PS3 Games · 1461670",
+                            "links": [
+                                {
+                                    "name": "1461670",
+                                    "url": "https://github.com/fmhy/edit/commit/1461670f829fb7699d34a48c77b689abb008a5a6#diff-edda16a4b9528e44dfe58308519fa18af27159354d2c7106303a0bf485a69759L660"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "DarkSoftware - PS4 / PS3 Firmware · 46a3283",
                             "links": [
                                 {
@@ -237581,6 +237650,15 @@
                                 {
                                     "name": "ce8a8d7",
                                     "url": "https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6#diff-edda16a4b9528e44dfe58308519fa18af27159354d2c7106303a0bf485a69759L703"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "C-Xbox Tool - .XBE to ISO File Converter · 1461670",
+                            "links": [
+                                {
+                                    "name": "1461670",
+                                    "url": "https://github.com/fmhy/edit/commit/1461670f829fb7699d34a48c77b689abb008a5a6#diff-edda16a4b9528e44dfe58308519fa18af27159354d2c7106303a0bf485a69759L684"
                                 }
                             ]
                         }
