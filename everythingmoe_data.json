@@ -59,7 +59,7 @@
         {
           "id": "anikoto",
           "title": "KotoPlay",
-          "link": "https://kotoplay.to",
+          "link": "https://kotoplay.to/",
           "icon": "https://static.everythingmoe.com/icons/kotoplay.png",
           "tags": [
             "Self-host",
@@ -4775,10 +4775,17 @@
             ],
             "altlinks": [
               {
+                "name": "hanimu",
+                "url": "https://hanimu.tv/"
+              }
+            ],
+            "ex-altlinks": [
+              {
                 "name": "WFH",
                 "url": "https://watchfreehentai.org/"
               }
-            ]
+            ],
+            "info": "note: hanimu contain original high quality encodes, different from HentaiDB."
           }
         },
         {
@@ -13164,12 +13171,43 @@
           }
         },
         {
+          "id": "fucknovelpia",
+          "title": "FUCKNOVELPIA",
+          "link": "https://fucknovelpia.com/",
+          "icon": "https://static.everythingmoe.com/icons/fucknovelpia.png",
+          "tags": [],
+          "rank": 17,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "novel",
+          "details": {
+            "positives": [
+              "Host novels that have been removed from their original source.",
+              "Provide user uploads and open request",
+              "Provide quick EPUB download"
+            ],
+            "info": "note: Have daily download limit",
+            "altlinks": [
+              {
+                "name": "kfcok",
+                "url": "https://epub.kfcok.net/"
+              },
+              {
+                "name": "novelfinder",
+                "url": "https://novelfinder.net/"
+              }
+            ]
+          }
+        },
+        {
           "id": "atsunovel",
           "title": "Atsumaru Novel",
           "link": "https://atsu.moe/explore?mediums=Novel",
           "icon": "https://static.everythingmoe.com/icons/atsu.png",
           "tags": [],
-          "rank": 17,
+          "rank": 18,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -13192,7 +13230,7 @@
           "link": "https://www.mvlempyr.com/",
           "icon": "https://static.everythingmoe.com/icons/mvlempyr.png",
           "tags": [],
-          "rank": 18,
+          "rank": 19,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -13202,40 +13240,6 @@
             "positives": [
               "Decent interface",
               "Medium library"
-            ]
-          }
-        },
-        {
-          "id": "fucknovelpia",
-          "title": "FUCKNOVELPIA",
-          "link": "https://fucknovelpia.com/",
-          "icon": "https://static.everythingmoe.com/icons/fucknovelpia.png",
-          "tags": [],
-          "rank": 19,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "novel",
-          "details": {
-            "positives": [
-              "Host novels that have been removed from their original source.",
-              "Provide user uploads and open request",
-              "Provide quick EPUB download"
-            ],
-            "negatives": [
-              "Basic website"
-            ],
-            "info": "note: Have daily download limit",
-            "altlinks": [
-              {
-                "name": "kfcok",
-                "url": "https://epub.kfcok.net/"
-              },
-              {
-                "name": "novelfinder",
-                "url": "https://novelfinder.net/"
-              }
             ]
           }
         },
@@ -40871,7 +40875,7 @@
     "anikoto": {
       "id": "anikoto",
       "title": "KotoPlay",
-      "link": "https://kotoplay.to",
+      "link": "https://kotoplay.to/",
       "icon": "https://static.everythingmoe.com/icons/kotoplay.png",
       "tags": [
         "Self-host",
@@ -45569,10 +45573,17 @@
         ],
         "altlinks": [
           {
+            "name": "hanimu",
+            "url": "https://hanimu.tv/"
+          }
+        ],
+        "ex-altlinks": [
+          {
             "name": "WFH",
             "url": "https://watchfreehentai.org/"
           }
-        ]
+        ],
+        "info": "note: hanimu contain original high quality encodes, different from HentaiDB."
       }
     },
     "hentaitv": {
@@ -53921,6 +53932,37 @@
         ]
       }
     },
+    "fucknovelpia": {
+      "id": "fucknovelpia",
+      "title": "FUCKNOVELPIA",
+      "link": "https://fucknovelpia.com/",
+      "icon": "https://static.everythingmoe.com/icons/fucknovelpia.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "novel"
+      ],
+      "details": {
+        "positives": [
+          "Host novels that have been removed from their original source.",
+          "Provide user uploads and open request",
+          "Provide quick EPUB download"
+        ],
+        "info": "note: Have daily download limit",
+        "altlinks": [
+          {
+            "name": "kfcok",
+            "url": "https://epub.kfcok.net/"
+          },
+          {
+            "name": "novelfinder",
+            "url": "https://novelfinder.net/"
+          }
+        ]
+      }
+    },
     "atsunovel": {
       "id": "atsunovel",
       "title": "Atsumaru Novel",
@@ -53960,40 +54002,6 @@
         "positives": [
           "Decent interface",
           "Medium library"
-        ]
-      }
-    },
-    "fucknovelpia": {
-      "id": "fucknovelpia",
-      "title": "FUCKNOVELPIA",
-      "link": "https://fucknovelpia.com/",
-      "icon": "https://static.everythingmoe.com/icons/fucknovelpia.png",
-      "tags": [],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "novel"
-      ],
-      "details": {
-        "positives": [
-          "Host novels that have been removed from their original source.",
-          "Provide user uploads and open request",
-          "Provide quick EPUB download"
-        ],
-        "negatives": [
-          "Basic website"
-        ],
-        "info": "note: Have daily download limit",
-        "altlinks": [
-          {
-            "name": "kfcok",
-            "url": "https://epub.kfcok.net/"
-          },
-          {
-            "name": "novelfinder",
-            "url": "https://novelfinder.net/"
-          }
         ]
       }
     },
