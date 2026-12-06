@@ -1688,6 +1688,41 @@
           }
         },
         {
+          "id": "anicore",
+          "title": "Anikage",
+          "link": "https://anikage.cc/home",
+          "icon": "https://static.everythingmoe.com/icons/anicore.png",
+          "tags": [
+            "Scraper",
+            "Modern interface",
+            "Soft-sub",
+            "mult"
+          ],
+          "rank": 40,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Multiple source options",
+              "Modern interface"
+            ],
+            "negatives": [
+              "Some content depends on the websites it scrapes",
+              "Bad ads"
+            ],
+            "info": "note: Formerly known as AniPlay and AniCore. Shared some server with AnimeX. Scraper but also self-host",
+            "ex-altlinks": [
+              {
+                "name": "anicore",
+                "url": "https://anicore.tv/home"
+              }
+            ]
+          }
+        },
+        {
           "id": "bettermelon",
           "title": "bettermelon",
           "link": "https://bettermelon.ru/",
@@ -1697,7 +1732,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 40,
+          "rank": 41,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1713,41 +1748,6 @@
               "Videos depends on the websites it scrapes"
             ],
             "info": "note: Spiritual sucessor of <a href=\"/s/Animelon\">Animelon</a> (not related)"
-          }
-        },
-        {
-          "id": "anicore",
-          "title": "Anikage",
-          "link": "https://anikage.cc/home",
-          "icon": "https://static.everythingmoe.com/icons/anicore.png",
-          "tags": [
-            "Scraper",
-            "Modern interface",
-            "Soft-sub",
-            "mult"
-          ],
-          "rank": 41,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Multiple source options",
-              "Modern interface"
-            ],
-            "negatives": [
-              "Some content depends on the websites it scrapes",
-              "Bad ads"
-            ],
-            "info": "note: Formerly known as AniPlay and AniCore.",
-            "ex-altlinks": [
-              {
-                "name": "anicore",
-                "url": "https://anicore.tv/home"
-              }
-            ]
           }
         },
         {
@@ -2300,41 +2300,6 @@
           }
         },
         {
-          "id": "kuroanime",
-          "title": "Kuroko",
-          "link": "https://kuroko.cc/home",
-          "icon": "https://static.everythingmoe.com/icons/kuroko.png",
-          "tags": [
-            "Scraper",
-            "Self-host",
-            "Modern interface",
-            "Soft-sub",
-            "new"
-          ],
-          "rank": 57,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Multiple sources options",
-              "Large library"
-            ],
-            "negatives": [
-              "Relatively new site"
-            ],
-            "info": "note: Self-hosted but also provide scraper server options.",
-            "altlinks": [
-              {
-                "name": "KuroAnime",
-                "url": "https://kuroanime.lol/"
-              }
-            ]
-          }
-        },
-        {
           "id": "anikura",
           "title": "Anikura",
           "link": "https://anikura.club/",
@@ -2344,7 +2309,7 @@
             "Self-host",
             "Soft-sub"
           ],
-          "rank": 58,
+          "rank": 57,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2372,7 +2337,7 @@
             "Soft-sub",
             "re"
           ],
-          "rank": 59,
+          "rank": 58,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2399,7 +2364,7 @@
             "Self-host",
             "Soft-sub"
           ],
-          "rank": 60,
+          "rank": 59,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2421,7 +2386,7 @@
             "Self-host",
             "Hard-sub"
           ],
-          "rank": 61,
+          "rank": 60,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2461,7 +2426,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 62,
+          "rank": 61,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2495,7 +2460,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 63,
+          "rank": 62,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2536,7 +2501,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 64,
+          "rank": 63,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2570,7 +2535,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 65,
+          "rank": 64,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2598,7 +2563,7 @@
             "Modern interface",
             "mult"
           ],
-          "rank": 66,
+          "rank": 65,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2623,7 +2588,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 67,
+          "rank": 66,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2650,7 +2615,7 @@
             "Easy download",
             "mult"
           ],
-          "rank": 68,
+          "rank": 67,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2695,7 +2660,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 69,
+          "rank": 68,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2722,7 +2687,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 70,
+          "rank": 69,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2756,7 +2721,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 71,
+          "rank": 70,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2780,7 +2745,7 @@
           "tags": [
             "re"
           ],
-          "rank": 72,
+          "rank": 71,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2817,7 +2782,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 73,
+          "rank": 72,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2842,7 +2807,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 74,
+          "rank": 73,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2879,7 +2844,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 75,
+          "rank": 74,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2905,7 +2870,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 76,
+          "rank": 75,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2931,7 +2896,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 77,
+          "rank": 76,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2957,7 +2922,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 78,
+          "rank": 77,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2984,7 +2949,7 @@
             "Hard-sub",
             "mult"
           ],
-          "rank": 79,
+          "rank": 78,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3011,7 +2976,7 @@
             "Hard-sub",
             "mult"
           ],
-          "rank": 80,
+          "rank": 79,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3037,7 +3002,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 81,
+          "rank": 80,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3063,7 +3028,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 82,
+          "rank": 81,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3087,7 +3052,7 @@
           "tags": [
             "Self-host"
           ],
-          "rank": 83,
+          "rank": 82,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3160,7 +3125,7 @@
             "Soft-sub",
             "licensed"
           ],
-          "rank": 84,
+          "rank": 83,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -3189,7 +3154,7 @@
             "Soft-sub",
             "licensed"
           ],
-          "rank": 85,
+          "rank": 84,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -3218,7 +3183,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 86,
+          "rank": 85,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3320,6 +3285,10 @@
               {
                 "name": "ToonAnime",
                 "url": "https://toonanimetv.com/"
+              },
+              {
+                "name": "nanime",
+                "url": "https://www.nanime.pro/"
               }
             ],
             "info": "note: each made by different people, uses third party embed.",
@@ -3337,7 +3306,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 87,
+          "rank": 86,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3364,7 +3333,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 88,
+          "rank": 87,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3389,7 +3358,7 @@
             "Soft-sub",
             "koto"
           ],
-          "rank": 89,
+          "rank": 88,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3502,31 +3471,6 @@
           }
         },
         {
-          "id": "otakubinge",
-          "title": "Otakubinge",
-          "link": "https://otakubinge.com/",
-          "icon": "https://static.everythingmoe.com/icons/default.png",
-          "tags": [
-            "Scraper",
-            "Soft-sub",
-            "mult"
-          ],
-          "rank": 90,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Multiple source options"
-            ],
-            "negatives": [
-              "Content depends on the websites it scrapes"
-            ]
-          }
-        },
-        {
           "id": "animedex",
           "title": "AnimeDex",
           "link": "https://animedex.fun/",
@@ -3537,7 +3481,7 @@
             "Hard-sub",
             "mult"
           ],
-          "rank": 91,
+          "rank": 89,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3564,7 +3508,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 92,
+          "rank": 90,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3591,7 +3535,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 93,
+          "rank": 91,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3617,7 +3561,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 94,
+          "rank": 92,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3642,7 +3586,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 95,
+          "rank": 93,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3660,6 +3604,29 @@
           }
         },
         {
+          "id": "whiteanime",
+          "title": "White Anime",
+          "link": "https://whiteanime.cc/",
+          "icon": "https://static.everythingmoe.com/icons/whiteanime.png",
+          "tags": [
+            "mult"
+          ],
+          "rank": 94,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "proxy Anikoto stream and others"
+            ],
+            "negatives": [
+              "Content depends on the websites it scrapes"
+            ]
+          }
+        },
+        {
           "id": "aniclipse",
           "title": "AniClipse",
           "link": "https://aniclipse.com/",
@@ -3669,7 +3636,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 96,
+          "rank": 95,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3701,7 +3668,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 97,
+          "rank": 96,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3727,7 +3694,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 98,
+          "rank": 97,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3760,15 +3727,15 @@
         },
         {
           "id": "anigum",
-          "title": "StreamX",
-          "link": "https://streamex.sh/anime",
-          "icon": "https://static.everythingmoe.com/icons/streamexsh.png",
+          "title": "AniCine",
+          "link": "https://anicine.live/anime",
+          "icon": "https://static.everythingmoe.com/icons/anicine.png",
           "tags": [
             "Scraper",
             "Soft-sub",
             "mult"
           ],
-          "rank": 99,
+          "rank": 98,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3783,10 +3750,6 @@
             ],
             "altlinks": [
               {
-                "name": "AniCine",
-                "url": "https://anicine.live/anime"
-              },
-              {
                 "name": "anidoor",
                 "url": "https://anidoor.me/"
               },
@@ -3799,7 +3762,13 @@
                 "url": "https://anikairo.sbs/"
               }
             ],
-            "info": "note : use third party api"
+            "info": "note : use third party api",
+            "ex-altlinks": [
+              {
+                "name": "StreamX",
+                "url": "https://streamex.sh/anime"
+              }
+            ]
           }
         },
         {
@@ -3813,7 +3782,7 @@
             "Hard-sub",
             "koto"
           ],
-          "rank": 100,
+          "rank": 99,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3869,7 +3838,7 @@
             "Soft-sub",
             "licensed"
           ],
-          "rank": 101,
+          "rank": 100,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -3895,7 +3864,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 102,
+          "rank": 101,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3922,7 +3891,7 @@
             "Hard-sub",
             "mult"
           ],
-          "rank": 103,
+          "rank": 102,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3956,7 +3925,7 @@
             "Soft-sub",
             "koto"
           ],
-          "rank": 104,
+          "rank": 103,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3997,7 +3966,7 @@
             "Soft-sub",
             "koto"
           ],
-          "rank": 105,
+          "rank": 104,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4035,7 +4004,7 @@
             "Self-host",
             "Soft-sub"
           ],
-          "rank": 106,
+          "rank": 105,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4063,7 +4032,7 @@
             "Scraper",
             "Hard-sub"
           ],
-          "rank": 107,
+          "rank": 106,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4097,7 +4066,7 @@
           "link": "https://watchanimeworld.one/",
           "icon": "https://static.everythingmoe.com/icons/animeworldin.png",
           "tags": [],
-          "rank": 108,
+          "rank": 107,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4174,7 +4143,7 @@
           "link": "https://animedekho.tv/home",
           "icon": "https://static.everythingmoe.com/icons/animedekho.png",
           "tags": [],
-          "rank": 109,
+          "rank": 108,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4245,7 +4214,7 @@
             "Third-party",
             "Soft-sub"
           ],
-          "rank": 110,
+          "rank": 109,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -7552,7 +7521,7 @@
         {
           "id": "mangaball",
           "title": "Mangaball",
-          "link": "https://mangaball.com/",
+          "link": "https://mangaball.net/",
           "icon": "https://static.everythingmoe.com/icons/mangaball.png",
           "tags": [
             "Official Rips",
@@ -7579,6 +7548,12 @@
               {
                 "name": "lgbtoon",
                 "url": "https://lgbtoon.com/"
+              }
+            ],
+            "ex-altlinks": [
+              {
+                "name": ".com",
+                "url": "https://mangaball.com/"
               }
             ],
             "info": "note: Scanlators can directly upload here, this site also reupload manga from multiple websites. Probably this site have the largest manga & manhwa library."
@@ -12596,6 +12571,22 @@
           }
         },
         {
+          "id": "manhwaweb",
+          "title": "manhwaweb",
+          "link": "https://manhwaweb.ws/genre/english",
+          "icon": "https://static.everythingmoe.com/icons/manhuaus.png",
+          "tags": [],
+          "rank": 74,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "manhwa",
+          "details": {
+            "info": "Small library. Spanish site, few English content."
+          }
+        },
+        {
           "id": "mangaforfree",
           "title": "Mangaforfree",
           "link": "https://mangaforfree.com/",
@@ -12603,7 +12594,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 74,
+          "rank": 75,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -12942,8 +12933,7 @@
               "Provide EPUB download"
             ],
             "negatives": [
-              "Very small library",
-              "Broken images"
+              "Very small library"
             ],
             "ex-info": "note: Download link sometimes provides the wrong novel.",
             "altlinks": [
@@ -13188,15 +13178,21 @@
               "Provide user uploads and open request",
               "Provide quick EPUB download"
             ],
-            "info": "note: Have daily download limit",
+            "info": "note: Some download is zipped with universal password, you can get it from telegram or discord",
             "altlinks": [
               {
-                "name": "kfcok",
-                "url": "https://epub.kfcok.net/"
+                "name": "Raws",
+                "url": "https://raw-fucknovelpia.com/"
               },
               {
                 "name": "novelfinder",
                 "url": "https://novelfinder.net/"
+              }
+            ],
+            "ex-altlinks": [
+              {
+                "name": "kfcok",
+                "url": "https://epub.kfcok.net/"
               }
             ]
           }
@@ -13372,6 +13368,10 @@
               {
                 "name": "Limits",
                 "url": "https://randomtranslator.com/docs/start/pricing-and-limits"
+              },
+              {
+                "name": "Sources",
+                "url": "https://randomtranslator.com/docs/start/supported-sources"
               }
             ]
           }
@@ -25176,33 +25176,12 @@
           }
         },
         {
-          "id": "cubari",
-          "title": "Cubari",
-          "link": "https://cubari.moe/",
-          "icon": "https://static.everythingmoe.com/icons/cubarimoe.png",
-          "tags": [],
-          "rank": 5,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "utils",
-          "details": {
-            "positives": [
-              "General purpose image reading proxy",
-              "Pin & history locally, no account needed",
-              "Support multiple websites & custom .json source"
-            ],
-            "info": "note: This takes images from other websites you submit and displays them in a better manga-oriented reader."
-          }
-        },
-        {
           "id": "duemoe",
           "title": "due.moe",
           "link": "https://due.moe/",
           "icon": "https://static.everythingmoe.com/icons/duemoe.png",
           "tags": [],
-          "rank": 6,
+          "rank": 5,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25216,6 +25195,27 @@
             "negatives": [
               "Require anilist account"
             ]
+          }
+        },
+        {
+          "id": "cubari",
+          "title": "Cubari",
+          "link": "https://cubari.moe/",
+          "icon": "https://static.everythingmoe.com/icons/cubarimoe.png",
+          "tags": [],
+          "rank": 6,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "utils",
+          "details": {
+            "positives": [
+              "General purpose image reading proxy",
+              "Pin & history locally, no account needed",
+              "Support multiple websites & custom .json source"
+            ],
+            "info": "note: This takes images from other websites you submit and displays them in a better manga-oriented reader."
           }
         },
         {
@@ -25448,12 +25448,28 @@
           }
         },
         {
+          "id": "breader",
+          "title": "Breader",
+          "link": "https://breader.site/",
+          "icon": "https://static.everythingmoe.com/icons/breader.png",
+          "tags": [],
+          "rank": 15,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "utils",
+          "details": {
+            "info": "EPUB, PDF, CBZ, TXT, etc online reader. Also provide some novel and manga."
+          }
+        },
+        {
           "id": "onegaimoe",
           "title": "onegai.moe",
           "link": "https://onegai.moe/",
           "icon": "https://static.everythingmoe.com/icons/onegaimoe.png",
           "tags": [],
-          "rank": 15,
+          "rank": 16,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25475,7 +25491,7 @@
           "link": "https://tachibk.7he.dev/",
           "icon": "https://static.everythingmoe.com/icons/default.png",
           "tags": [],
-          "rank": 16,
+          "rank": 17,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25486,12 +25502,33 @@
           }
         },
         {
+          "id": "aarecords",
+          "title": "Anime Akashic Records",
+          "link": "https://aarecords.tech/",
+          "icon": "https://static.everythingmoe.com/icons/aarecords.png",
+          "tags": [],
+          "rank": 18,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "utils",
+          "details": {
+            "positives": [
+              "Anime, Manga, LN, and VN AI search & recommendation"
+            ],
+            "negatives": [
+              "New site"
+            ]
+          }
+        },
+        {
           "id": "comikfind",
           "title": "komikfind",
           "link": "https://komikfind.talyer.dev/",
           "icon": "https://static.everythingmoe.com/icons/comikfind.png",
           "tags": [],
-          "rank": 17,
+          "rank": 19,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25509,7 +25546,7 @@
           "link": "https://panelsdesu.com/",
           "icon": "https://static.everythingmoe.com/icons/panelsdesu.png",
           "tags": [],
-          "rank": 18,
+          "rank": 20,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25525,7 +25562,7 @@
           "link": "https://iqdb.org/",
           "icon": "https://static.everythingmoe.com/icons/iqdb.png",
           "tags": [],
-          "rank": 19,
+          "rank": 21,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25539,9 +25576,9 @@
           "id": "kakeizu",
           "title": "Kakeizu",
           "link": "https://kakeizu.moe/",
-          "icon": "https://static.everythingmoe.com/icons/default.png",
+          "icon": "https://static.everythingmoe.com/icons/kakeizu.png",
           "tags": [],
-          "rank": 20,
+          "rank": 22,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25552,33 +25589,12 @@
           }
         },
         {
-          "id": "aarecords",
-          "title": "Anime Akashic Records",
-          "link": "https://aarecords.tech/",
-          "icon": "https://static.everythingmoe.com/icons/aarecords.png",
-          "tags": [],
-          "rank": 21,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "utils",
-          "details": {
-            "positives": [
-              "Anime, Manga, LN, and VN AI search & recommendation"
-            ],
-            "negatives": [
-              "New site"
-            ]
-          }
-        },
-        {
           "id": "mydublist",
           "title": "MyDubList",
           "link": "https://mydublist.com/",
           "icon": "https://static.everythingmoe.com/icons/mydublist.png",
           "tags": [],
-          "rank": 22,
+          "rank": 23,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25603,7 +25619,7 @@
           "link": "https://gesen.isas.dev/",
           "icon": "https://static.everythingmoe.com/icons/gesen.png",
           "tags": [],
-          "rank": 23,
+          "rank": 24,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25619,7 +25635,7 @@
           "link": "https://fancaps.net/anime/",
           "icon": "https://static.everythingmoe.com/icons/fancaps.png",
           "tags": [],
-          "rank": 24,
+          "rank": 25,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25646,7 +25662,7 @@
           "tags": [
             "desktop"
           ],
-          "rank": 25,
+          "rank": 26,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25671,7 +25687,7 @@
           "tags": [
             "desktop"
           ],
-          "rank": 26,
+          "rank": 27,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25695,7 +25711,7 @@
           "tags": [
             "desktop"
           ],
-          "rank": 27,
+          "rank": 28,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25714,7 +25730,7 @@
           "link": "https://wrongopinions.moe/",
           "icon": "https://static.everythingmoe.com/icons/wrongopinions.png",
           "tags": [],
-          "rank": 28,
+          "rank": 29,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25733,7 +25749,7 @@
           "link": "https://relatedanime.com/",
           "icon": "https://static.everythingmoe.com/icons/relatedanime.png",
           "tags": [],
-          "rank": 29,
+          "rank": 30,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25751,7 +25767,7 @@
           "link": "https://www.randomanime.org/",
           "icon": "https://static.everythingmoe.com/icons/randomanime.png",
           "tags": [],
-          "rank": 30,
+          "rank": 31,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25773,7 +25789,7 @@
           "link": "https://spin.moe/",
           "icon": "https://static.everythingmoe.com/icons/spinmoe.png",
           "tags": [],
-          "rank": 31,
+          "rank": 32,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25793,7 +25809,7 @@
           "link": "https://animebracket.com/",
           "icon": "https://static.everythingmoe.com/icons/animebracket.png",
           "tags": [],
-          "rank": 32,
+          "rank": 33,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25814,7 +25830,7 @@
           "link": "https://pnganime.com/",
           "icon": "https://static.everythingmoe.com/icons/pnganime.png",
           "tags": [],
-          "rank": 33,
+          "rank": 34,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31157,12 +31173,44 @@
           }
         },
         {
+          "id": "kuroanime",
+          "title": "Kuroko",
+          "link": "https://kuroko.cc/home",
+          "icon": "https://static.everythingmoe.com/icons/kuroko.png",
+          "tags": [
+            "NEW"
+          ],
+          "rank": 53,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "graveyard",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Multiple sources options",
+              "Large library"
+            ],
+            "negatives": [
+              "Relatively new site",
+              "Sometimes broken"
+            ],
+            "info": "note: Self-hosted but also provide scraper server options.",
+            "altlinks": [
+              {
+                "name": "KuroAnime",
+                "url": "https://kuroanime.lol/"
+              }
+            ]
+          }
+        },
+        {
           "id": "anitakusite",
           "title": "AniTaku",
           "link": "https://anitaku.site/",
           "icon": "https://static.everythingmoe.com/icons/anitakusite.png",
           "tags": [],
-          "rank": 53,
+          "rank": 54,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31188,7 +31236,7 @@
           "tags": [
             "HIA"
           ],
-          "rank": 54,
+          "rank": 55,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31215,7 +31263,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 55,
+          "rank": 56,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31254,7 +31302,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 56,
+          "rank": 57,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31278,7 +31326,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 57,
+          "rank": 58,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31303,7 +31351,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 58,
+          "rank": 59,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31334,7 +31382,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 59,
+          "rank": 60,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31361,7 +31409,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 60,
+          "rank": 61,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31385,7 +31433,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 61,
+          "rank": 62,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31410,7 +31458,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 62,
+          "rank": 63,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31440,7 +31488,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 63,
+          "rank": 64,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31484,7 +31532,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 64,
+          "rank": 65,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31509,7 +31557,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 65,
+          "rank": 66,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31534,7 +31582,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 66,
+          "rank": 67,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31576,7 +31624,7 @@
           "link": "https://animelibre.com/en",
           "icon": "https://static.everythingmoe.com/icons/vercel.png",
           "tags": [],
-          "rank": 67,
+          "rank": 68,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31598,7 +31646,7 @@
           "link": "https://anivibe.to/",
           "icon": "https://static.everythingmoe.com/icons/anivibeto.png",
           "tags": [],
-          "rank": 68,
+          "rank": 69,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31622,7 +31670,7 @@
           "link": "https://animelon.com/",
           "icon": "https://static.everythingmoe.com/icons/animelon.png",
           "tags": [],
-          "rank": 69,
+          "rank": 70,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31657,7 +31705,7 @@
           "tags": [
             "GOGO"
           ],
-          "rank": 70,
+          "rank": 71,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31708,7 +31756,7 @@
           "tags": [
             "GOGO"
           ],
-          "rank": 71,
+          "rank": 72,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31739,7 +31787,7 @@
           "tags": [
             "GOGO"
           ],
-          "rank": 72,
+          "rank": 73,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31764,7 +31812,7 @@
           "tags": [
             "GOGO"
           ],
-          "rank": 73,
+          "rank": 74,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31796,7 +31844,7 @@
           "tags": [
             "HIA"
           ],
-          "rank": 74,
+          "rank": 75,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31822,7 +31870,7 @@
           "tags": [
             "GOGO"
           ],
-          "rank": 75,
+          "rank": 76,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31846,7 +31894,7 @@
           "tags": [
             "HIA"
           ],
-          "rank": 76,
+          "rank": 77,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31871,7 +31919,7 @@
           "tags": [
             "HIA"
           ],
-          "rank": 77,
+          "rank": 78,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31896,7 +31944,7 @@
           "tags": [
             "HIA"
           ],
-          "rank": 78,
+          "rank": 79,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31919,7 +31967,7 @@
           "tags": [
             "HIA"
           ],
-          "rank": 79,
+          "rank": 80,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31942,7 +31990,7 @@
           "tags": [
             "HIA"
           ],
-          "rank": 80,
+          "rank": 81,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31966,7 +32014,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 81,
+          "rank": 82,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -31990,6 +32038,29 @@
           }
         },
         {
+          "id": "otakubinge",
+          "title": "Otakubinge",
+          "link": "https://otakubinge.com/",
+          "icon": "https://static.everythingmoe.com/icons/default.png",
+          "tags": [
+            "MULT"
+          ],
+          "rank": 83,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "graveyard",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Multiple source options"
+            ],
+            "negatives": [
+              "Content depends on the websites it scrapes"
+            ]
+          }
+        },
+        {
           "id": "anikitty",
           "title": "AniKitty",
           "link": "https://anikitty.moe/",
@@ -31997,7 +32068,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 82,
+          "rank": 84,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32021,7 +32092,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 83,
+          "rank": 85,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32045,7 +32116,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 84,
+          "rank": 86,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32081,7 +32152,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 85,
+          "rank": 87,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32113,7 +32184,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 86,
+          "rank": 88,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32137,7 +32208,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 87,
+          "rank": 89,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32162,7 +32233,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 88,
+          "rank": 90,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32204,7 +32275,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 89,
+          "rank": 91,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32229,7 +32300,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 90,
+          "rank": 92,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32252,7 +32323,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 91,
+          "rank": 93,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32277,7 +32348,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 92,
+          "rank": 94,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32300,7 +32371,7 @@
           "link": "https://bestdubbedanime.com/",
           "icon": "https://static.everythingmoe.com/icons/bestdubbedanime.png",
           "tags": [],
-          "rank": 93,
+          "rank": 95,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32324,7 +32395,7 @@
           "link": "https://animyne.com/",
           "icon": "https://static.everythingmoe.com/icons/animyne.png",
           "tags": [],
-          "rank": 94,
+          "rank": 96,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32358,7 +32429,7 @@
           "link": "https://anisaga.org/",
           "icon": "https://static.everythingmoe.com/icons/anisaga.png",
           "tags": [],
-          "rank": 95,
+          "rank": 97,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32384,7 +32455,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 96,
+          "rank": 98,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32432,7 +32503,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 97,
+          "rank": 99,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32455,7 +32526,7 @@
           "link": "https://masteranime.vip/masterani.me",
           "icon": "https://static.everythingmoe.com/icons/masteranime.png",
           "tags": [],
-          "rank": 98,
+          "rank": 100,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32488,7 +32559,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 99,
+          "rank": 101,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32515,7 +32586,7 @@
           "tags": [
             "MULT"
           ],
-          "rank": 100,
+          "rank": 102,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32537,7 +32608,7 @@
           "link": "https://animixplay.sc/homepage/",
           "icon": "https://static.everythingmoe.com/icons/animenowto.png",
           "tags": [],
-          "rank": 101,
+          "rank": 103,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32568,7 +32639,7 @@
           "link": "https://animebis.tv/",
           "icon": "https://static.everythingmoe.com/icons/animebis.png",
           "tags": [],
-          "rank": 102,
+          "rank": 104,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32596,7 +32667,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 103,
+          "rank": 105,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32639,7 +32710,7 @@
           "tags": [
             "gogo"
           ],
-          "rank": 104,
+          "rank": 106,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32665,7 +32736,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 105,
+          "rank": 107,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32692,7 +32763,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 106,
+          "rank": 108,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32729,7 +32800,7 @@
             "Easy download",
             "gogo"
           ],
-          "rank": 107,
+          "rank": 109,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32760,7 +32831,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 108,
+          "rank": 110,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32802,7 +32873,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 109,
+          "rank": 111,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32830,7 +32901,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 110,
+          "rank": 112,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32866,7 +32937,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 111,
+          "rank": 113,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32889,7 +32960,7 @@
           "link": "https://pactedanime.com/",
           "icon": "https://static.everythingmoe.com/icons/pactedanime.png",
           "tags": [],
-          "rank": 112,
+          "rank": 114,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32917,7 +32988,7 @@
           "tags": [
             "mult"
           ],
-          "rank": 113,
+          "rank": 115,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32950,7 +33021,7 @@
           "tags": [
             "mult"
           ],
-          "rank": 114,
+          "rank": 116,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -32979,7 +33050,7 @@
           "tags": [
             "gogo"
           ],
-          "rank": 115,
+          "rank": 117,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": false,
@@ -32995,7 +33066,7 @@
           "tags": [
             "gogo"
           ],
-          "rank": 116,
+          "rank": 118,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": false,
@@ -33009,7 +33080,7 @@
           "link": "https://www.nanime.one/home",
           "icon": "https://static.everythingmoe.com/icons/nanimeone.png",
           "tags": [],
-          "rank": 117,
+          "rank": 119,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": false,
@@ -33027,7 +33098,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 118,
+          "rank": 120,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33062,7 +33133,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 119,
+          "rank": 121,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33105,7 +33176,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 120,
+          "rank": 122,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33129,7 +33200,7 @@
             "gogo",
             "hia"
           ],
-          "rank": 121,
+          "rank": 123,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33164,7 +33235,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 122,
+          "rank": 124,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33197,7 +33268,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 123,
+          "rank": 125,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33228,7 +33299,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 124,
+          "rank": 126,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33254,7 +33325,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 125,
+          "rank": 127,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33279,7 +33350,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 126,
+          "rank": 128,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33321,7 +33392,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 127,
+          "rank": 129,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33358,7 +33429,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 128,
+          "rank": 130,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33384,7 +33455,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 129,
+          "rank": 131,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33422,7 +33493,7 @@
             "Hard-sub",
             "hia"
           ],
-          "rank": 130,
+          "rank": 132,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33451,7 +33522,7 @@
           "tags": [
             "hia"
           ],
-          "rank": 131,
+          "rank": 133,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33476,7 +33547,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 132,
+          "rank": 134,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33501,7 +33572,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 133,
+          "rank": 135,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33543,7 +33614,7 @@
             "Scraper",
             "hia"
           ],
-          "rank": 134,
+          "rank": 136,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33568,7 +33639,7 @@
             "Scraper",
             "hia"
           ],
-          "rank": 135,
+          "rank": 137,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33605,7 +33676,7 @@
           "tags": [
             "hia"
           ],
-          "rank": 136,
+          "rank": 138,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33645,7 +33716,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 137,
+          "rank": 139,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33679,7 +33750,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 138,
+          "rank": 140,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33705,7 +33776,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 139,
+          "rank": 141,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33730,7 +33801,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 140,
+          "rank": 142,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33761,7 +33832,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 141,
+          "rank": 143,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33784,7 +33855,7 @@
           "tags": [
             "gogo"
           ],
-          "rank": 142,
+          "rank": 144,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": false,
@@ -33800,7 +33871,7 @@
           "tags": [
             "gogo"
           ],
-          "rank": 143,
+          "rank": 145,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": false,
@@ -33816,7 +33887,7 @@
           "tags": [
             "gogo"
           ],
-          "rank": 144,
+          "rank": 146,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": false,
@@ -33832,7 +33903,7 @@
           "tags": [
             "gogo"
           ],
-          "rank": 145,
+          "rank": 147,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": false,
@@ -33848,7 +33919,7 @@
           "tags": [
             "gogo"
           ],
-          "rank": 146,
+          "rank": 148,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": false,
@@ -33864,7 +33935,7 @@
           "tags": [
             "gogo"
           ],
-          "rank": 147,
+          "rank": 149,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33890,7 +33961,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 148,
+          "rank": 150,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33916,7 +33987,7 @@
             "Hard-sub",
             "gogo"
           ],
-          "rank": 149,
+          "rank": 151,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33943,7 +34014,7 @@
             "gogo",
             "login"
           ],
-          "rank": 150,
+          "rank": 152,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33972,7 +34043,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 151,
+          "rank": 153,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -33998,7 +34069,7 @@
             "Dub friendly",
             "Hard-sub"
           ],
-          "rank": 152,
+          "rank": 154,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34042,7 +34113,7 @@
           "tags": [
             "hia"
           ],
-          "rank": 153,
+          "rank": 155,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34069,7 +34140,7 @@
             "Hard-sub",
             "hia"
           ],
-          "rank": 154,
+          "rank": 156,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34097,7 +34168,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 155,
+          "rank": 157,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34146,7 +34217,7 @@
             "Self-host",
             "Hard-sub"
           ],
-          "rank": 156,
+          "rank": 158,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34173,7 +34244,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 157,
+          "rank": 159,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34201,7 +34272,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 158,
+          "rank": 160,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34226,7 +34297,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 159,
+          "rank": 161,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34253,7 +34324,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 160,
+          "rank": 162,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34290,7 +34361,7 @@
           "link": "https://toonstream.vip/home/",
           "icon": "https://static.everythingmoe.com/icons/toonstreamday.png",
           "tags": [],
-          "rank": 161,
+          "rank": 163,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34321,7 +34392,7 @@
             "Third-party",
             "Hard-sub"
           ],
-          "rank": 162,
+          "rank": 164,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34346,7 +34417,7 @@
             "Dub friendly",
             "Hard-sub"
           ],
-          "rank": 163,
+          "rank": 165,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34378,7 +34449,7 @@
           "link": "#comments",
           "icon": "https://static.everythingmoe.com/icons/9ani.png",
           "tags": [],
-          "rank": 164,
+          "rank": 166,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -42503,34 +42574,6 @@
         "domains": "hls.hiasian.to"
       }
     },
-    "bettermelon": {
-      "id": "bettermelon",
-      "title": "bettermelon",
-      "link": "https://bettermelon.ru/",
-      "icon": "https://static.everythingmoe.com/icons/bettermelon.png",
-      "tags": [
-        "Scraper",
-        "Soft-sub",
-        "mult"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Customized subtitles",
-          "Transcript provided",
-          "Live dictionary"
-        ],
-        "negatives": [
-          "Videos depends on the websites it scrapes"
-        ],
-        "info": "note: Spiritual sucessor of <a href=\"/s/Animelon\">Animelon</a> (not related)"
-      }
-    },
     "anicore": {
       "id": "anicore",
       "title": "Anikage",
@@ -42557,13 +42600,41 @@
           "Some content depends on the websites it scrapes",
           "Bad ads"
         ],
-        "info": "note: Formerly known as AniPlay and AniCore.",
+        "info": "note: Formerly known as AniPlay and AniCore. Shared some server with AnimeX. Scraper but also self-host",
         "ex-altlinks": [
           {
             "name": "anicore",
             "url": "https://anicore.tv/home"
           }
         ]
+      }
+    },
+    "bettermelon": {
+      "id": "bettermelon",
+      "title": "bettermelon",
+      "link": "https://bettermelon.ru/",
+      "icon": "https://static.everythingmoe.com/icons/bettermelon.png",
+      "tags": [
+        "Scraper",
+        "Soft-sub",
+        "mult"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Customized subtitles",
+          "Transcript provided",
+          "Live dictionary"
+        ],
+        "negatives": [
+          "Videos depends on the websites it scrapes"
+        ],
+        "info": "note: Spiritual sucessor of <a href=\"/s/Animelon\">Animelon</a> (not related)"
       }
     },
     "hidive": {
@@ -43113,41 +43184,6 @@
           }
         ],
         "info": "note: Some server are self-hosted, while other are scrapers. Related with AniHosts."
-      }
-    },
-    "kuroanime": {
-      "id": "kuroanime",
-      "title": "Kuroko",
-      "link": "https://kuroko.cc/home",
-      "icon": "https://static.everythingmoe.com/icons/kuroko.png",
-      "tags": [
-        "Scraper",
-        "Self-host",
-        "Modern interface",
-        "Soft-sub",
-        "new"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Multiple sources options",
-          "Large library"
-        ],
-        "negatives": [
-          "Relatively new site"
-        ],
-        "info": "note: Self-hosted but also provide scraper server options.",
-        "altlinks": [
-          {
-            "name": "KuroAnime",
-            "url": "https://kuroanime.lol/"
-          }
-        ]
       }
     },
     "anikura": {
@@ -44136,6 +44172,10 @@
           {
             "name": "ToonAnime",
             "url": "https://toonanimetv.com/"
+          },
+          {
+            "name": "nanime",
+            "url": "https://www.nanime.pro/"
           }
         ],
         "info": "note: each made by different people, uses third party embed.",
@@ -44317,31 +44357,6 @@
         ]
       }
     },
-    "otakubinge": {
-      "id": "otakubinge",
-      "title": "Otakubinge",
-      "link": "https://otakubinge.com/",
-      "icon": "https://static.everythingmoe.com/icons/default.png",
-      "tags": [
-        "Scraper",
-        "Soft-sub",
-        "mult"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Multiple source options"
-        ],
-        "negatives": [
-          "Content depends on the websites it scrapes"
-        ]
-      }
-    },
     "animedex": {
       "id": "animedex",
       "title": "AnimeDex",
@@ -44475,6 +44490,29 @@
         ]
       }
     },
+    "whiteanime": {
+      "id": "whiteanime",
+      "title": "White Anime",
+      "link": "https://whiteanime.cc/",
+      "icon": "https://static.everythingmoe.com/icons/whiteanime.png",
+      "tags": [
+        "mult"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "proxy Anikoto stream and others"
+        ],
+        "negatives": [
+          "Content depends on the websites it scrapes"
+        ]
+      }
+    },
     "aniclipse": {
       "id": "aniclipse",
       "title": "AniClipse",
@@ -44576,9 +44614,9 @@
     },
     "anigum": {
       "id": "anigum",
-      "title": "StreamX",
-      "link": "https://streamex.sh/anime",
-      "icon": "https://static.everythingmoe.com/icons/streamexsh.png",
+      "title": "AniCine",
+      "link": "https://anicine.live/anime",
+      "icon": "https://static.everythingmoe.com/icons/anicine.png",
       "tags": [
         "Scraper",
         "Soft-sub",
@@ -44599,10 +44637,6 @@
         ],
         "altlinks": [
           {
-            "name": "AniCine",
-            "url": "https://anicine.live/anime"
-          },
-          {
             "name": "anidoor",
             "url": "https://anidoor.me/"
           },
@@ -44615,7 +44649,13 @@
             "url": "https://anikairo.sbs/"
           }
         ],
-        "info": "note : use third party api"
+        "info": "note : use third party api",
+        "ex-altlinks": [
+          {
+            "name": "StreamX",
+            "url": "https://streamex.sh/anime"
+          }
+        ]
       }
     },
     "aniwaveclones": {
@@ -48332,7 +48372,7 @@
     "mangaball": {
       "id": "mangaball",
       "title": "Mangaball",
-      "link": "https://mangaball.com/",
+      "link": "https://mangaball.net/",
       "icon": "https://static.everythingmoe.com/icons/mangaball.png",
       "tags": [
         "Official Rips",
@@ -48359,6 +48399,12 @@
           {
             "name": "lgbtoon",
             "url": "https://lgbtoon.com/"
+          }
+        ],
+        "ex-altlinks": [
+          {
+            "name": ".com",
+            "url": "https://mangaball.com/"
           }
         ],
         "info": "note: Scanlators can directly upload here, this site also reupload manga from multiple websites. Probably this site have the largest manga & manhwa library."
@@ -53366,6 +53412,22 @@
         "info": "Very small library. manhwa, manhua, manga mixed. Site ui is bad. site is little bit slow."
       }
     },
+    "manhwaweb": {
+      "id": "manhwaweb",
+      "title": "manhwaweb",
+      "link": "https://manhwaweb.ws/genre/english",
+      "icon": "https://static.everythingmoe.com/icons/manhuaus.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "manhwa"
+      ],
+      "details": {
+        "info": "Small library. Spanish site, few English content."
+      }
+    },
     "mangaforfree": {
       "id": "mangaforfree",
       "title": "Mangaforfree",
@@ -53704,8 +53766,7 @@
           "Provide EPUB download"
         ],
         "negatives": [
-          "Very small library",
-          "Broken images"
+          "Very small library"
         ],
         "ex-info": "note: Download link sometimes provides the wrong novel.",
         "altlinks": [
@@ -53950,15 +54011,21 @@
           "Provide user uploads and open request",
           "Provide quick EPUB download"
         ],
-        "info": "note: Have daily download limit",
+        "info": "note: Some download is zipped with universal password, you can get it from telegram or discord",
         "altlinks": [
           {
-            "name": "kfcok",
-            "url": "https://epub.kfcok.net/"
+            "name": "Raws",
+            "url": "https://raw-fucknovelpia.com/"
           },
           {
             "name": "novelfinder",
             "url": "https://novelfinder.net/"
+          }
+        ],
+        "ex-altlinks": [
+          {
+            "name": "kfcok",
+            "url": "https://epub.kfcok.net/"
           }
         ]
       }
@@ -54134,6 +54201,10 @@
           {
             "name": "Limits",
             "url": "https://randomtranslator.com/docs/start/pricing-and-limits"
+          },
+          {
+            "name": "Sources",
+            "url": "https://randomtranslator.com/docs/start/supported-sources"
           }
         ]
       }
@@ -65847,27 +65918,6 @@
         ]
       }
     },
-    "cubari": {
-      "id": "cubari",
-      "title": "Cubari",
-      "link": "https://cubari.moe/",
-      "icon": "https://static.everythingmoe.com/icons/cubarimoe.png",
-      "tags": [],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "utils"
-      ],
-      "details": {
-        "positives": [
-          "General purpose image reading proxy",
-          "Pin & history locally, no account needed",
-          "Support multiple websites & custom .json source"
-        ],
-        "info": "note: This takes images from other websites you submit and displays them in a better manga-oriented reader."
-      }
-    },
     "duemoe": {
       "id": "duemoe",
       "title": "due.moe",
@@ -65888,6 +65938,27 @@
         "negatives": [
           "Require anilist account"
         ]
+      }
+    },
+    "cubari": {
+      "id": "cubari",
+      "title": "Cubari",
+      "link": "https://cubari.moe/",
+      "icon": "https://static.everythingmoe.com/icons/cubarimoe.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "utils"
+      ],
+      "details": {
+        "positives": [
+          "General purpose image reading proxy",
+          "Pin & history locally, no account needed",
+          "Support multiple websites & custom .json source"
+        ],
+        "info": "note: This takes images from other websites you submit and displays them in a better manga-oriented reader."
       }
     },
     "karamoeapp": {
@@ -66119,6 +66190,22 @@
         "info": "note: This is just a reader, you need to download the manga on your own."
       }
     },
+    "breader": {
+      "id": "breader",
+      "title": "Breader",
+      "link": "https://breader.site/",
+      "icon": "https://static.everythingmoe.com/icons/breader.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "utils"
+      ],
+      "details": {
+        "info": "EPUB, PDF, CBZ, TXT, etc online reader. Also provide some novel and manga."
+      }
+    },
     "onegaimoe": {
       "id": "onegaimoe",
       "title": "onegai.moe",
@@ -66155,6 +66242,27 @@
       ],
       "details": {
         "info": "Various anime/manga apps backup converter, to transfer backup of one anime/manga app to the other."
+      }
+    },
+    "aarecords": {
+      "id": "aarecords",
+      "title": "Anime Akashic Records",
+      "link": "https://aarecords.tech/",
+      "icon": "https://static.everythingmoe.com/icons/aarecords.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "utils"
+      ],
+      "details": {
+        "positives": [
+          "Anime, Manga, LN, and VN AI search & recommendation"
+        ],
+        "negatives": [
+          "New site"
+        ]
       }
     },
     "comikfind": {
@@ -66211,7 +66319,7 @@
       "id": "kakeizu",
       "title": "Kakeizu",
       "link": "https://kakeizu.moe/",
-      "icon": "https://static.everythingmoe.com/icons/default.png",
+      "icon": "https://static.everythingmoe.com/icons/kakeizu.png",
       "tags": [],
       "is_licensed": false,
       "is_nsfw": false,
@@ -66221,27 +66329,6 @@
       ],
       "details": {
         "info": "Family tree viewer tool for anime and manga characters. Still new site."
-      }
-    },
-    "aarecords": {
-      "id": "aarecords",
-      "title": "Anime Akashic Records",
-      "link": "https://aarecords.tech/",
-      "icon": "https://static.everythingmoe.com/icons/aarecords.png",
-      "tags": [],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "utils"
-      ],
-      "details": {
-        "positives": [
-          "Anime, Manga, LN, and VN AI search & recommendation"
-        ],
-        "negatives": [
-          "New site"
-        ]
       }
     },
     "mydublist": {
@@ -71736,6 +71823,38 @@
         "info": "note: Self host some anime with shonen.to. also provides scraper option."
       }
     },
+    "kuroanime": {
+      "id": "kuroanime",
+      "title": "Kuroko",
+      "link": "https://kuroko.cc/home",
+      "icon": "https://static.everythingmoe.com/icons/kuroko.png",
+      "tags": [
+        "NEW"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "graveyard",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Multiple sources options",
+          "Large library"
+        ],
+        "negatives": [
+          "Relatively new site",
+          "Sometimes broken"
+        ],
+        "info": "note: Self-hosted but also provide scraper server options.",
+        "altlinks": [
+          {
+            "name": "KuroAnime",
+            "url": "https://kuroanime.lol/"
+          }
+        ]
+      }
+    },
     "anitakusite": {
       "id": "anitakusite",
       "title": "AniTaku",
@@ -72567,6 +72686,29 @@
           }
         ],
         "info": "note: Formerly known as Vanime and Hopcorn."
+      }
+    },
+    "otakubinge": {
+      "id": "otakubinge",
+      "title": "Otakubinge",
+      "link": "https://otakubinge.com/",
+      "icon": "https://static.everythingmoe.com/icons/default.png",
+      "tags": [
+        "MULT"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "graveyard",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Multiple source options"
+        ],
+        "negatives": [
+          "Content depends on the websites it scrapes"
+        ]
       }
     },
     "anikitty": {
