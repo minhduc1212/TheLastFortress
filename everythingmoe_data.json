@@ -1741,8 +1741,8 @@
             ],
             "altlinks": [
               {
-                "name": ".la",
-                "url": "https://kisskh.la/Explore?type=3&sub=1&country=3"
+                "name": ".is",
+                "url": "https://kisskh.is/Explore?type=3&sub=1&country=3"
               }
             ]
           }
@@ -4640,7 +4640,7 @@
           "section": "hentai",
           "details": {
             "positives": [
-              "Large library",
+              "Very large library",
               "Advanced tags and filtering",
               "Provide multi quality download"
             ],
@@ -4673,7 +4673,7 @@
           "section": "hentai",
           "details": {
             "positives": [
-              "Medium-large library",
+              "Large library",
               "Original high quality encodes",
               "Provide multi quality download"
             ],
@@ -10454,7 +10454,7 @@
         {
           "id": "aquamanga",
           "title": "Aqua manga",
-          "link": "https://aquareader.org/",
+          "link": "https://aquamanga.io/",
           "icon": "https://static.everythingmoe.com/icons/aquamanga.png",
           "tags": [
             "Official Rips"
@@ -10473,6 +10473,12 @@
               "Relatively small library",
               "Mostly manhua only",
               "Basic reader"
+            ],
+            "ex-altlinks": [
+              {
+                "name": "",
+                "url": "https://aquareader.org/"
+              }
             ]
           }
         },
@@ -10543,7 +10549,8 @@
           "link": "https://kagane.moe/",
           "icon": "https://static.everythingmoe.com/icons/kagane.png",
           "tags": [
-            "Official Rips"
+            "Official Rips",
+            "ISSUE"
           ],
           "rank": 1,
           "is_licensed": false,
@@ -14540,10 +14547,6 @@
             ],
             "altlinks": [
               {
-                "name": ".la",
-                "url": "https://kisskh.la/"
-              },
-              {
                 "name": ".id",
                 "url": "https://kisskh.id/"
               },
@@ -14561,13 +14564,17 @@
               },
               {
                 "name": "anime",
-                "url": "https://kisskh.la/Explore?type=3&sub=1&country=3"
+                "url": "https://kisskh.co/Explore?type=3&sub=1&country=3"
               }
             ],
             "ex-altlinks": [
               {
                 "name": ".com",
                 "url": "https://kiskh.com/"
+              },
+              {
+                "name": ".la",
+                "url": "https://kisskh.la/"
               },
               {
                 "name": ".nl",
@@ -26773,7 +26780,7 @@
           "section": "wiki",
           "details": {
             "positives": [
-              "Detailed wiki for stuff surrounding pirating anime/manga"
+              "Detailed collection of guides for doing scanlation"
             ],
             "altlinks": [
               {
@@ -26835,12 +26842,36 @@
           }
         },
         {
+          "id": "mangapartyguides",
+          "title": "MangaParty Guides",
+          "link": "https://manga.party/guides/",
+          "icon": "https://static.everythingmoe.com/icons/mangaparty.png",
+          "tags": [],
+          "rank": 19,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "wiki",
+          "details": {
+            "positives": [
+              "Collection of guides & resources around scanlations and other stuff"
+            ],
+            "altlinks": [
+              {
+                "name": "Scanlation",
+                "url": "https://manga.party/guides/scanlation/"
+              }
+            ]
+          }
+        },
+        {
           "id": "phoscityguide",
           "title": "Phos's Fansubbing Guide",
           "link": "https://phoscity.github.io/Phos-Fansubbing-Guide/Typesetting/Background/",
           "icon": "https://static.everythingmoe.com/icons/phoscityguide.png",
           "tags": [],
-          "rank": 19,
+          "rank": 20,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -26866,7 +26897,7 @@
           "link": "https://wheredoestheanimeleaveoff.com/",
           "icon": "https://static.everythingmoe.com/icons/wheredoestheanimeleaveoff.png",
           "tags": [],
-          "rank": 20,
+          "rank": 21,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -26891,7 +26922,7 @@
           "link": "https://howtoanime.com/",
           "icon": "https://static.everythingmoe.com/icons/howtoanime.png",
           "tags": [],
-          "rank": 21,
+          "rank": 22,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -26907,7 +26938,7 @@
           "link": "https://fansubdb.com/",
           "icon": "https://static.everythingmoe.com/icons/fansubdb.png",
           "tags": [],
-          "rank": 22,
+          "rank": 23,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -26930,7 +26961,7 @@
           "link": "https://rentry.co/animeguides",
           "icon": "https://static.everythingmoe.com/icons/rentry.png",
           "tags": [],
-          "rank": 23,
+          "rank": 24,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -26952,7 +26983,7 @@
           "link": "https://guide.encode.moe/",
           "icon": "https://static.everythingmoe.com/icons/encodemoe.png",
           "tags": [],
-          "rank": 24,
+          "rank": 25,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -26974,7 +27005,7 @@
           "link": "https://synthv.info/",
           "icon": "https://static.everythingmoe.com/icons/synthvinfo.png",
           "tags": [],
-          "rank": 25,
+          "rank": 26,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -26990,7 +27021,7 @@
           "link": "https://forums.fuwanovel.net/topic/5625-beginners-guide-to-visual-novels/",
           "icon": "https://static.everythingmoe.com/icons/fuwanovelforum.png",
           "tags": [],
-          "rank": 26,
+          "rank": 27,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -27017,7 +27048,7 @@
           "link": "https://trueharem.carrd.co/",
           "icon": "https://static.everythingmoe.com/icons/default.png",
           "tags": [],
-          "rank": 27,
+          "rank": 28,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -27039,7 +27070,7 @@
           "link": "https://www.fandom.com/topics/anime",
           "icon": "https://static.everythingmoe.com/icons/fandomcom.png",
           "tags": [],
-          "rank": 28,
+          "rank": 29,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -42770,8 +42801,8 @@
         ],
         "altlinks": [
           {
-            "name": ".la",
-            "url": "https://kisskh.la/Explore?type=3&sub=1&country=3"
+            "name": ".is",
+            "url": "https://kisskh.is/Explore?type=3&sub=1&country=3"
           }
         ]
       }
@@ -45651,7 +45682,7 @@
       ],
       "details": {
         "positives": [
-          "Large library",
+          "Very large library",
           "Advanced tags and filtering",
           "Provide multi quality download"
         ],
@@ -45684,7 +45715,7 @@
       ],
       "details": {
         "positives": [
-          "Medium-large library",
+          "Large library",
           "Original high quality encodes",
           "Provide multi quality download"
         ],
@@ -51447,7 +51478,7 @@
     "aquamanga": {
       "id": "aquamanga",
       "title": "Aqua manga",
-      "link": "https://aquareader.org/",
+      "link": "https://aquamanga.io/",
       "icon": "https://static.everythingmoe.com/icons/aquamanga.png",
       "tags": [
         "Official Rips"
@@ -51466,6 +51497,12 @@
           "Relatively small library",
           "Mostly manhua only",
           "Basic reader"
+        ],
+        "ex-altlinks": [
+          {
+            "name": "",
+            "url": "https://aquareader.org/"
+          }
         ]
       }
     },
@@ -51527,7 +51564,8 @@
       "link": "https://kagane.moe/",
       "icon": "https://static.everythingmoe.com/icons/kagane.png",
       "tags": [
-        "Official Rips"
+        "Official Rips",
+        "ISSUE"
       ],
       "is_licensed": false,
       "is_nsfw": false,
@@ -55506,10 +55544,6 @@
         ],
         "altlinks": [
           {
-            "name": ".la",
-            "url": "https://kisskh.la/"
-          },
-          {
             "name": ".id",
             "url": "https://kisskh.id/"
           },
@@ -55527,13 +55561,17 @@
           },
           {
             "name": "anime",
-            "url": "https://kisskh.la/Explore?type=3&sub=1&country=3"
+            "url": "https://kisskh.co/Explore?type=3&sub=1&country=3"
           }
         ],
         "ex-altlinks": [
           {
             "name": ".com",
             "url": "https://kiskh.com/"
+          },
+          {
+            "name": ".la",
+            "url": "https://kisskh.la/"
           },
           {
             "name": ".nl",
@@ -67631,7 +67669,7 @@
       ],
       "details": {
         "positives": [
-          "Detailed wiki for stuff surrounding pirating anime/manga"
+          "Detailed collection of guides for doing scanlation"
         ],
         "altlinks": [
           {
@@ -67688,6 +67726,30 @@
           {
             "name": "SnF index",
             "url": "https://subarashii-no-fansub.github.io/Subbing-Tutorial/"
+          }
+        ]
+      }
+    },
+    "mangapartyguides": {
+      "id": "mangapartyguides",
+      "title": "MangaParty Guides",
+      "link": "https://manga.party/guides/",
+      "icon": "https://static.everythingmoe.com/icons/mangaparty.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "wiki"
+      ],
+      "details": {
+        "positives": [
+          "Collection of guides & resources around scanlations and other stuff"
+        ],
+        "altlinks": [
+          {
+            "name": "Scanlation",
+            "url": "https://manga.party/guides/scanlation/"
           }
         ]
       }
