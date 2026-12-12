@@ -58,9 +58,9 @@
         },
         {
           "id": "anikoto",
-          "title": "KotoPlay",
-          "link": "https://kotoplay.to/",
-          "icon": "https://static.everythingmoe.com/icons/kotoplay.png",
+          "title": "AniKoto",
+          "link": "https://anikototv.bz/home",
+          "icon": "https://static.everythingmoe.com/icons/animoe.png",
           "tags": [
             "Self-host",
             "Modern interface",
@@ -84,15 +84,19 @@
             "negatives": [
               "Bad ads"
             ],
-            "info": "note: Also known as Anikoto, it has many alt domain and brand names. Older library from hianime, slowly replacing it with their own. Older websites have different features.",
+            "info": "note: it has many alt domain and brand names. Older library from hianime, slowly replacing it with their own.",
             "altlinks": [
               {
-                "name": "Anikoto",
+                "name": "mirrors",
                 "url": "https://anikoto.site/"
               },
               {
+                "name": "Aniyan",
+                "url": "https://aniyan.to/home"
+              },
+              {
                 "name": "Anichi",
-                "url": "https://anichi.to/home"
+                "url": "https://anichi.cz/home"
               },
               {
                 "name": "anisuge",
@@ -135,6 +139,10 @@
               {
                 "name": ".to",
                 "url": "https://anikototv.to/home"
+              },
+              {
+                "name": "kotoplay",
+                "url": "https://kotoplay.to/"
               }
             ]
           }
@@ -1213,6 +1221,12 @@
             "negatives": [
               "On old / unpopular show some servers are unavailable",
               "Bad ads"
+            ],
+            "altlinks": [
+              {
+                "name": "Yumesta",
+                "url": "https://yumesta.cc/"
+              }
             ],
             "ex-altlinks": [
               {
@@ -3189,6 +3203,10 @@
               {
                 "name": "nanime",
                 "url": "https://www.nanime.pro/"
+              },
+              {
+                "name": "Rakumi",
+                "url": "https://rakumi.net/"
               }
             ],
             "info": "note: each made by different people, uses third party embed.",
@@ -3902,6 +3920,29 @@
           }
         },
         {
+          "id": "toonplay",
+          "title": "ToonPlay",
+          "link": "https://toonplay.in/",
+          "icon": "https://static.everythingmoe.com/icons/toonplay.png",
+          "tags": [],
+          "rank": 104,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Provides multi audio (EN, JP, IN)"
+            ],
+            "negatives": [
+              "Small library",
+              "Relatively new"
+            ],
+            "info": "note: Default audio is Hindi"
+          }
+        },
+        {
           "id": "animedunya",
           "title": "Anime-Dunya",
           "link": "https://anime-dunya.com/",
@@ -3910,7 +3951,7 @@
             "Self-host",
             "Soft-sub"
           ],
-          "rank": 104,
+          "rank": 105,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3938,7 +3979,7 @@
             "Scraper",
             "Hard-sub"
           ],
-          "rank": 105,
+          "rank": 106,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3972,7 +4013,7 @@
           "link": "https://watchanimeworld.one/",
           "icon": "https://static.everythingmoe.com/icons/animeworldin.png",
           "tags": [],
-          "rank": 106,
+          "rank": 107,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4049,7 +4090,7 @@
           "link": "https://animedekho.tv/home",
           "icon": "https://static.everythingmoe.com/icons/animedekho.png",
           "tags": [],
-          "rank": 107,
+          "rank": 108,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4120,7 +4161,7 @@
             "Third-party",
             "Soft-sub"
           ],
-          "rank": 108,
+          "rank": 109,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -5607,6 +5648,30 @@
           }
         },
         {
+          "id": "hentaitubehd",
+          "title": "HentaiTubeHD",
+          "link": "https://hentaitubehd.com/",
+          "icon": "https://static.everythingmoe.com/icons/hentaitubehd.png",
+          "tags": [
+            "nsfw",
+            "mult"
+          ],
+          "rank": 37,
+          "is_licensed": false,
+          "is_nsfw": true,
+          "has_details": true,
+          "status": "active",
+          "section": "hentai",
+          "details": {
+            "positives": [
+              "Multiple source options"
+            ],
+            "negatives": [
+              "Content depends on other websites"
+            ]
+          }
+        },
+        {
           "id": "hentaiser",
           "title": "Hentaiser",
           "link": "https://app.hentaiser.com/animes/hot",
@@ -5614,7 +5679,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 37,
+          "rank": 38,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5648,7 +5713,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 38,
+          "rank": 39,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5676,7 +5741,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 39,
+          "rank": 40,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5699,7 +5764,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 40,
+          "rank": 41,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5730,7 +5795,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 41,
+          "rank": 42,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5754,7 +5819,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 42,
+          "rank": 43,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5772,7 +5837,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 43,
+          "rank": 44,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5798,7 +5863,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 44,
+          "rank": 45,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5824,7 +5889,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 45,
+          "rank": 46,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5857,7 +5922,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 46,
+          "rank": 47,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5880,7 +5945,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 47,
+          "rank": 48,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5899,7 +5964,7 @@
                 "url": "https://henta.cc/comics"
               }
             ],
-            "info": "note: embed other site player & stream."
+            "info": "note: was embed other site player & stream."
           }
         },
         {
@@ -5910,7 +5975,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 48,
+          "rank": 49,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5932,7 +5997,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 49,
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7581,7 +7646,7 @@
                 "url": "https://readfreemanhwa.com/"
               }
             ],
-            "info": "note: Reupload from many websites. Multi TL supported unless official TL available.",
+            "info": "note: Reupload from many websites. Multi TL supported except when official TL available.",
             "ex-info": "note: Reupload from many websites. Using weebdex UI, but not related with weebdex."
           }
         },
@@ -20896,6 +20961,10 @@
             ],
             "altlinks": [
               {
+                "name": "raw-zip",
+                "url": "https://raw-zip.com/"
+              },
+              {
                 "name": "dlraw.me",
                 "url": "https://dlraw.me/home/"
               },
@@ -20904,7 +20973,7 @@
                 "url": "https://mangazip.co/home/"
               }
             ],
-            "info": "note : Although this site very similar with DLRaw, the contents are different. dlraw.me & mangazip.co is another different sites."
+            "info": "note : Although this site very similar with DLRaw, the contents are different. raw-zip, dlraw.me, and mangazip.co is another different sites."
           }
         },
         {
@@ -26780,7 +26849,7 @@
           "section": "wiki",
           "details": {
             "positives": [
-              "Detailed collection of guides for doing scanlation"
+              "Detailed wiki for stuff surrounding pirating anime/manga"
             ],
             "altlinks": [
               {
@@ -27099,42 +27168,12 @@
       "lowcont_id": "lowcont-artboard",
       "sites": [
         {
-          "id": "r34",
-          "title": "Rule 34",
-          "link": "https://rule34.xxx/",
-          "icon": "https://static.everythingmoe.com/icons/r34.png",
-          "tags": [],
-          "rank": 1,
-          "is_licensed": false,
-          "is_nsfw": true,
-          "has_details": true,
-          "status": "active",
-          "section": "artboard",
-          "details": {
-            "info": "Very popular NSFW imageboard. Other domains are separate website, grouped together because same name and similar contents.",
-            "altlinks": [
-              {
-                "name": "video",
-                "url": "https://rule34video.com/"
-              },
-              {
-                "name": ".us",
-                "url": "https://rule34.us/"
-              },
-              {
-                "name": ".paheal.net",
-                "url": "https://rule34.paheal.net/"
-              }
-            ]
-          }
-        },
-        {
           "id": "gelbooru",
           "title": "Gelbooru",
           "link": "https://gelbooru.com/",
           "icon": "https://static.everythingmoe.com/icons/gelbooru.png",
           "tags": [],
-          "rank": 2,
+          "rank": 1,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -27150,7 +27189,7 @@
           "link": "https://danbooru.donmai.us/",
           "icon": "https://static.everythingmoe.com/icons/danbooru.png",
           "tags": [],
-          "rank": 3,
+          "rank": 2,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -27187,7 +27226,7 @@
           "link": "https://safebooru.org/",
           "icon": "https://static.everythingmoe.com/icons/safebooru.png",
           "tags": [],
-          "rank": 4,
+          "rank": 3,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -27203,7 +27242,7 @@
           "link": "https://sakugabooru.com/post",
           "icon": "https://static.everythingmoe.com/icons/sakugabooru.png",
           "tags": [],
-          "rank": 5,
+          "rank": 4,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -27219,6 +27258,36 @@
               {
                 "name": "cheatsheet",
                 "url": "https://sakugabooru.com/help/cheatsheet"
+              }
+            ]
+          }
+        },
+        {
+          "id": "r34",
+          "title": "Rule 34",
+          "link": "https://rule34.xxx/",
+          "icon": "https://static.everythingmoe.com/icons/r34.png",
+          "tags": [],
+          "rank": 5,
+          "is_licensed": false,
+          "is_nsfw": true,
+          "has_details": true,
+          "status": "active",
+          "section": "artboard",
+          "details": {
+            "info": "Very popular NSFW imageboard. Other domains are separate website, grouped together because same name and similar contents.",
+            "altlinks": [
+              {
+                "name": "video",
+                "url": "https://rule34video.com/"
+              },
+              {
+                "name": ".us",
+                "url": "https://rule34.us/"
+              },
+              {
+                "name": ".paheal.net",
+                "url": "https://rule34.paheal.net/"
               }
             ]
           }
@@ -41118,9 +41187,9 @@
     },
     "anikoto": {
       "id": "anikoto",
-      "title": "KotoPlay",
-      "link": "https://kotoplay.to/",
-      "icon": "https://static.everythingmoe.com/icons/kotoplay.png",
+      "title": "AniKoto",
+      "link": "https://anikototv.bz/home",
+      "icon": "https://static.everythingmoe.com/icons/animoe.png",
       "tags": [
         "Self-host",
         "Modern interface",
@@ -41144,15 +41213,19 @@
         "negatives": [
           "Bad ads"
         ],
-        "info": "note: Also known as Anikoto, it has many alt domain and brand names. Older library from hianime, slowly replacing it with their own. Older websites have different features.",
+        "info": "note: it has many alt domain and brand names. Older library from hianime, slowly replacing it with their own.",
         "altlinks": [
           {
-            "name": "Anikoto",
+            "name": "mirrors",
             "url": "https://anikoto.site/"
           },
           {
+            "name": "Aniyan",
+            "url": "https://aniyan.to/home"
+          },
+          {
             "name": "Anichi",
-            "url": "https://anichi.to/home"
+            "url": "https://anichi.cz/home"
           },
           {
             "name": "anisuge",
@@ -41195,6 +41268,10 @@
           {
             "name": ".to",
             "url": "https://anikototv.to/home"
+          },
+          {
+            "name": "kotoplay",
+            "url": "https://kotoplay.to/"
           }
         ]
       }
@@ -42273,6 +42350,12 @@
         "negatives": [
           "On old / unpopular show some servers are unavailable",
           "Bad ads"
+        ],
+        "altlinks": [
+          {
+            "name": "Yumesta",
+            "url": "https://yumesta.cc/"
+          }
         ],
         "ex-altlinks": [
           {
@@ -44249,6 +44332,10 @@
           {
             "name": "nanime",
             "url": "https://www.nanime.pro/"
+          },
+          {
+            "name": "Rakumi",
+            "url": "https://rakumi.net/"
           }
         ],
         "info": "note: each made by different people, uses third party embed.",
@@ -44959,6 +45046,29 @@
           }
         ],
         "ex-info": "note: Same code with JustAnime"
+      }
+    },
+    "toonplay": {
+      "id": "toonplay",
+      "title": "ToonPlay",
+      "link": "https://toonplay.in/",
+      "icon": "https://static.everythingmoe.com/icons/toonplay.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Provides multi audio (EN, JP, IN)"
+        ],
+        "negatives": [
+          "Small library",
+          "Relatively new"
+        ],
+        "info": "note: Default audio is Hindi"
       }
     },
     "animedunya": {
@@ -46648,6 +46758,30 @@
         "info": "Site originally from HentaiFox.com manga/doujin site. Likely also related with Hentai.tv"
       }
     },
+    "hentaitubehd": {
+      "id": "hentaitubehd",
+      "title": "HentaiTubeHD",
+      "link": "https://hentaitubehd.com/",
+      "icon": "https://static.everythingmoe.com/icons/hentaitubehd.png",
+      "tags": [
+        "nsfw",
+        "mult"
+      ],
+      "is_licensed": false,
+      "is_nsfw": true,
+      "status": "active",
+      "sections": [
+        "hentai"
+      ],
+      "details": {
+        "positives": [
+          "Multiple source options"
+        ],
+        "negatives": [
+          "Content depends on other websites"
+        ]
+      }
+    },
     "hentaiser": {
       "id": "hentaiser",
       "title": "Hentaiser",
@@ -46941,7 +47075,7 @@
             "url": "https://henta.cc/comics"
           }
         ],
-        "info": "note: embed other site player & stream."
+        "info": "note: was embed other site player & stream."
       }
     },
     "hentaicloud": {
@@ -48605,7 +48739,7 @@
             "url": "https://readfreemanhwa.com/"
           }
         ],
-        "info": "note: Reupload from many websites. Multi TL supported unless official TL available.",
+        "info": "note: Reupload from many websites. Multi TL supported except when official TL available.",
         "ex-info": "note: Reupload from many websites. Using weebdex UI, but not related with weebdex."
       }
     },
@@ -61866,6 +62000,10 @@
         ],
         "altlinks": [
           {
+            "name": "raw-zip",
+            "url": "https://raw-zip.com/"
+          },
+          {
             "name": "dlraw.me",
             "url": "https://dlraw.me/home/"
           },
@@ -61874,7 +62012,7 @@
             "url": "https://mangazip.co/home/"
           }
         ],
-        "info": "note : Although this site very similar with DLRaw, the contents are different. dlraw.me & mangazip.co is another different sites."
+        "info": "note : Although this site very similar with DLRaw, the contents are different. raw-zip, dlraw.me, and mangazip.co is another different sites."
       }
     },
     "erogevn": {
@@ -67669,7 +67807,7 @@
       ],
       "details": {
         "positives": [
-          "Detailed collection of guides for doing scanlation"
+          "Detailed wiki for stuff surrounding pirating anime/manga"
         ],
         "altlinks": [
           {
@@ -67978,36 +68116,6 @@
         ]
       }
     },
-    "r34": {
-      "id": "r34",
-      "title": "Rule 34",
-      "link": "https://rule34.xxx/",
-      "icon": "https://static.everythingmoe.com/icons/r34.png",
-      "tags": [],
-      "is_licensed": false,
-      "is_nsfw": true,
-      "status": "active",
-      "sections": [
-        "artboard"
-      ],
-      "details": {
-        "info": "Very popular NSFW imageboard. Other domains are separate website, grouped together because same name and similar contents.",
-        "altlinks": [
-          {
-            "name": "video",
-            "url": "https://rule34video.com/"
-          },
-          {
-            "name": ".us",
-            "url": "https://rule34.us/"
-          },
-          {
-            "name": ".paheal.net",
-            "url": "https://rule34.paheal.net/"
-          }
-        ]
-      }
-    },
     "gelbooru": {
       "id": "gelbooru",
       "title": "Gelbooru",
@@ -68099,6 +68207,36 @@
           {
             "name": "cheatsheet",
             "url": "https://sakugabooru.com/help/cheatsheet"
+          }
+        ]
+      }
+    },
+    "r34": {
+      "id": "r34",
+      "title": "Rule 34",
+      "link": "https://rule34.xxx/",
+      "icon": "https://static.everythingmoe.com/icons/r34.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": true,
+      "status": "active",
+      "sections": [
+        "artboard"
+      ],
+      "details": {
+        "info": "Very popular NSFW imageboard. Other domains are separate website, grouped together because same name and similar contents.",
+        "altlinks": [
+          {
+            "name": "video",
+            "url": "https://rule34video.com/"
+          },
+          {
+            "name": ".us",
+            "url": "https://rule34.us/"
+          },
+          {
+            "name": ".paheal.net",
+            "url": "https://rule34.paheal.net/"
           }
         ]
       }
