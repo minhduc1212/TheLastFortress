@@ -850,11 +850,11 @@
                             "links": [
                                 {
                                     "name": "VPNs",
-                                    "url": "https://fmhy.net/privacy#vpn"
+                                    "url": "./../docs/privacy#-vpn"
                                 },
                                 {
                                     "name": "Debrid",
-                                    "url": "https://fmhy.net/downloading#debrid-leeches"
+                                    "url": "./../docs/downloading#-debrid--leeches"
                                 }
                             ]
                         },
@@ -863,7 +863,7 @@
                             "links": [
                                 {
                                     "name": "Index Sites",
-                                    "url": "https://fmhy.net/gaming#emulators"
+                                    "url": "./../docs/gaming#-emulators"
                                 }
                             ]
                         },
@@ -872,7 +872,7 @@
                             "links": [
                                 {
                                     "name": "Leech Lists",
-                                    "url": "https://fmhy.net/downloading#debrid-leeches"
+                                    "url": "./../docs/downloading#-debrid--leeches"
                                 }
                             ]
                         },
@@ -881,7 +881,7 @@
                             "links": [
                                 {
                                     "name": "Index Sites",
-                                    "url": "https://fmhy.net/linux-macos#linux-distros"
+                                    "url": "./../docs/linux-macos#-linux-distros"
                                 }
                             ]
                         }
@@ -897,7 +897,7 @@
                     ],
                     "resource_items": [
                         {
-                            "full_text": "Make sure it's not already in the wiki. The easiest way to do this is to check our Single Page / 2 using Ctrl+F .",
+                            "full_text": "Make sure it's not already in the wiki. The easiest way to do this is to check our Single Page / 2 using Ctrl+F (Windows) or Command (⌘) + F (macOS).",
                             "links": [
                                 {
                                     "name": "Single Page",
@@ -918,7 +918,7 @@
                                 },
                                 {
                                     "name": "Discord",
-                                    "url": "https://fmhy.net/other/discord"
+                                    "url": "./../docs/other/discord"
                                 }
                             ]
                         }
@@ -944,7 +944,7 @@
                                 },
                                 {
                                     "name": "Discord",
-                                    "url": "https://fmhy.net/other/discord"
+                                    "url": "./../docs/other/discord"
                                 }
                             ]
                         }
@@ -10535,23 +10535,6 @@
                     ],
                     "resource_items": [
                         {
-                            "full_text": "ShuttleTV , 2 - 4K / Dual Audio / External Subs / Ad-Toggle /",
-                            "links": [
-                                {
-                                    "name": "ShuttleTV",
-                                    "url": "https://shuttletv.pk/"
-                                },
-                                {
-                                    "name": "2",
-                                    "url": "https://shuttletv.me/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/wsPmVB7ZJZ"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "SweetFox , 2 or 111flix - 4K / Dual Audio / External Subs / Ad-Toggle",
                             "links": [
                                 {
@@ -10748,15 +10731,19 @@
                             ]
                         },
                         {
-                            "full_text": "MeowTV or FlickyStream - 1080p / Dual Audio / External Subs / Ad-Toggle",
+                            "full_text": "ShuttleTV , 2 - 4K / Dual Audio / External Subs / Ad-Toggle /",
                             "links": [
                                 {
-                                    "name": "MeowTV",
-                                    "url": "https://meowtv.ru/"
+                                    "name": "ShuttleTV",
+                                    "url": "https://shuttletv.pk/"
                                 },
                                 {
-                                    "name": "FlickyStream",
-                                    "url": "https://flickystream.mov/"
+                                    "name": "2",
+                                    "url": "https://shuttletv.me/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/wsPmVB7ZJZ"
                                 }
                             ]
                         },
@@ -10998,6 +10985,19 @@
                                 {
                                     "name": "",
                                     "url": "https://discord.gg/uqHZy7NPRt"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "MeowTV or FlickyStream - 1080p / Dual Audio / External Subs / Ad-Toggle",
+                            "links": [
+                                {
+                                    "name": "MeowTV",
+                                    "url": "https://meowtv.ru/"
+                                },
+                                {
+                                    "name": "FlickyStream",
+                                    "url": "https://flickystream.mov/"
                                 }
                             ]
                         },
@@ -14328,7 +14328,7 @@
                             ]
                         },
                         {
-                            "full_text": "KOIanime New - Sub / Dub / Auto-Next",
+                            "full_text": "KOIanime - Sub / Dub / Auto-Next",
                             "links": [
                                 {
                                     "name": "KOIanime",
@@ -51163,7 +51163,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Wish4Book New",
+                            "full_text": "⁠Wish4Book",
                             "links": [
                                 {
                                     "name": "⁠Wish4Book",
@@ -232172,7 +232172,7 @@
                             ]
                         },
                         {
-                            "full_text": "Caddy / , ⁠Static Web Server New / / or Nginx / - Web Servers",
+                            "full_text": "Caddy / , ⁠Static Web Server / / or Nginx / - Web Servers",
                             "links": [
                                 {
                                     "name": "Caddy",
@@ -237422,15 +237422,6 @@
                             ]
                         },
                         {
-                            "full_text": "PhishStats - Report Phishing Sites · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-63f093e241b42cc6a5bb1d51a1c56fa82ce3442b96dba463253c622b72898ff6L240"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "webkay - Tracking / Fingerprinting Tests · dff3c68",
                             "links": [
                                 {
@@ -237641,15 +237632,6 @@
                                     "url": "https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8#diff-70ef219ed39d3a187e87d76c31c6c414448b35e05d608c6723ce469aaba56710L1035"
                                 }
                             ]
-                        },
-                        {
-                            "full_text": "PlayTorrio - Movies / TV / Anime / Subreddit / Discord · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-70ef219ed39d3a187e87d76c31c6c414448b35e05d608c6723ce469aaba56710L1013"
-                                }
-                            ]
                         }
                     ]
                 },
@@ -237795,22 +237777,6 @@
                                 {
                                     "name": "bbfce7a",
                                     "url": "https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be#diff-6a1a64f5717fb7bc99f50864bca0091295db3edf026d0ca93ead863f0fb585d8L75"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "heading": "AI Tools",
-                    "level": "h3",
-                    "text_explanations": [],
-                    "resource_items": [
-                        {
-                            "full_text": "Tensor Trust - Prompting Skill Games · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-6a1a64f5717fb7bc99f50864bca0091295db3edf026d0ca93ead863f0fb585d8L409"
                                 }
                             ]
                         }
@@ -238718,24 +238684,6 @@
                                     "url": "https://github.com/fmhy/edit/commit/edec9cd231035591c5d68965a221ab8872fc368c#diff-9782aa3f72833c23c2c2ac13638e409c19a8299d8b7f9c3a6d676160714a20baL21"
                                 }
                             ]
-                        },
-                        {
-                            "full_text": "Ova Games - Download / PW: www.ovagames.com / Requires Redirect Bypass · 9065de9",
-                            "links": [
-                                {
-                                    "name": "9065de9",
-                                    "url": "https://github.com/fmhy/edit/commit/9065de912942a42ee20d832ced98c7a04682c259#diff-9782aa3f72833c23c2c2ac13638e409c19a8299d8b7f9c3a6d676160714a20baL27"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Spinneret Repacks - Download ⁠/ Discord · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-9782aa3f72833c23c2c2ac13638e409c19a8299d8b7f9c3a6d676160714a20baL67"
-                                }
-                            ]
                         }
                     ]
                 },
@@ -239109,15 +239057,6 @@
                                     "url": "https://github.com/fmhy/edit/commit/edec9cd231035591c5d68965a221ab8872fc368c#diff-9a603568bae984413eba5057de77305c5b7ccdd887e63827868b6c9c6cc8dd7cL916"
                                 }
                             ]
-                        },
-                        {
-                            "full_text": "GeoEstimation - Image Geolocation / Location Estimation · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-9a603568bae984413eba5057de77305c5b7ccdd887e63827868b6c9c6cc8dd7cL919"
-                                }
-                            ]
                         }
                     ]
                 },
@@ -239156,31 +239095,6 @@
                                 {
                                     "name": "c5b3faa",
                                     "url": "https://github.com/fmhy/edit/commit/c5b3faaaf74f39eb3b537865cf3eb9181051b65f#diff-b64a22c87e29bacceea9082dfa1587bbb47711c33d8a8e8e392c28aa8ff36be0L851"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "heading": "Email Tools",
-                    "level": "h3",
-                    "text_explanations": [],
-                    "resource_items": [
-                        {
-                            "full_text": "⁠Ghost Inbox (Gmail) - Gmail / 1 Day / 1 Day / 10 Domains · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-b64a22c87e29bacceea9082dfa1587bbb47711c33d8a8e8e392c28aa8ff36be0L497"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "⁠UrTempMail - 1 Day / 1 Day / 4 Domains · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-b64a22c87e29bacceea9082dfa1587bbb47711c33d8a8e8e392c28aa8ff36be0L511"
                                 }
                             ]
                         }
@@ -239343,22 +239257,6 @@
                                 {
                                     "name": "531fd14",
                                     "url": "https://github.com/fmhy/edit/commit/531fd144292671f45d1266ea427ab3d9453a4eaf#diff-06cdd5e1cf37350ee983e13a4661be168e6a4c0244540e78e4c750072eb85f1fL1091"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "heading": "Food",
-                    "level": "h3",
-                    "text_explanations": [],
-                    "resource_items": [
-                        {
-                            "full_text": "⁠Gobsmacked - Extract Recipes from Sites / Firefox / Chrome · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-06cdd5e1cf37350ee983e13a4661be168e6a4c0244540e78e4c750072eb85f1fL213"
                                 }
                             ]
                         }
@@ -240175,15 +240073,6 @@
                                     "url": "https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8#diff-a8c7bad18f39342e1e7f8a3c2c3b35b17c4bd1d98c1bea6b67af92f85ed26892L50"
                                 }
                             ]
-                        },
-                        {
-                            "full_text": "⁠Octave - Browser Music / Lossless / Requires Discord / Discord · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-a8c7bad18f39342e1e7f8a3c2c3b35b17c4bd1d98c1bea6b67af92f85ed26892L34"
-                                }
-                            ]
                         }
                     ]
                 },
@@ -240488,15 +240377,6 @@
                             ]
                         },
                         {
-                            "full_text": "hostsVN - Adblocking Guides · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-6eea4919f81ab0504b7334ce05d6ae08bf3fb4332847bb15871e37b4b05bcf03L1735"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "⁠Tram Phim - Movies / TV / Anime / Sub / Dub / 1080p / 4K / Threads / Telegram · ce8a8d7",
                             "links": [
                                 {
@@ -240749,15 +240629,6 @@
                                     "url": "https://github.com/fmhy/edit/commit/dd9cf3c51ad008b8eb70d52dba848f449800df79#diff-1e47e7218df597c79a882aa1c109e42c332234bd8c92e1c493a788f8f64bb328L283"
                                 }
                             ]
-                        },
-                        {
-                            "full_text": "mdosch · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-1e47e7218df597c79a882aa1c109e42c332234bd8c92e1c493a788f8f64bb328L292"
-                                }
-                            ]
                         }
                     ]
                 },
@@ -240851,22 +240722,6 @@
                     "level": "h2",
                     "text_explanations": [],
                     "resource_items": []
-                },
-                {
-                    "heading": "Helpful Sites / Apps",
-                    "level": "h3",
-                    "text_explanations": [],
-                    "resource_items": [
-                        {
-                            "full_text": "AutoDL-Irssi - IRC Channel Monitor / Autodownload / Slack Notifications · 2a02ffa",
-                            "links": [
-                                {
-                                    "name": "2a02ffa",
-                                    "url": "https://github.com/fmhy/edit/commit/2a02ffa0cbb58a9b98a0f389e4709960439989fc#diff-0a2b098c65369f9d8199ca389cf876db0e18de3d9c02a5ad677cd806c2a3ac85L171"
-                                }
-                            ]
-                        }
-                    ]
                 },
                 {
                     "heading": "Torrent Clients",

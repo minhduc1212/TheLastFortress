@@ -148,6 +148,53 @@
           }
         },
         {
+          "id": "gotaku",
+          "title": "Gotaku",
+          "link": "https://gotaku.to/",
+          "icon": "https://static.everythingmoe.com/icons/gotaku.png",
+          "tags": [
+            "Self-host",
+            "Modern interface",
+            "Easy download",
+            "Dub friendly",
+            "Hard-sub",
+            "NEW"
+          ],
+          "rank": 3,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Very large library",
+              "Both hard & soft subtitles supported",
+              "Nice interface",
+              "Own encode and server",
+              "Fast stream",
+              "Actively updated"
+            ],
+            "altlinks": [
+              {
+                "name": ".ch",
+                "url": "https://gotaku.ch/"
+              },
+              {
+                "name": ".li",
+                "url": "https://gotaku.li/"
+              },
+              {
+                "name": "mirrors",
+                "url": "https://igotaku.to/"
+              }
+            ],
+            "negatives": [
+              "Add watermark"
+            ]
+          }
+        },
+        {
           "id": "miruro",
           "title": "Miruro",
           "link": "https://www.miruro.cx/",
@@ -161,7 +208,7 @@
             "Hard-sub",
             "Soft-sub"
           ],
-          "rank": 3,
+          "rank": 4,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -216,52 +263,6 @@
                 "name": "Git repo",
                 "url": "https://github.com/Miruro-no-kuon/Miruro-no-Kuon"
               }
-            ]
-          }
-        },
-        {
-          "id": "gotaku",
-          "title": "Gotaku",
-          "link": "https://gotaku.to/",
-          "icon": "https://static.everythingmoe.com/icons/gotaku.png",
-          "tags": [
-            "Self-host",
-            "Modern interface",
-            "Easy download",
-            "Dub friendly",
-            "Hard-sub",
-            "NEW"
-          ],
-          "rank": 4,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Very large library",
-              "Nice interface",
-              "Own encode and server",
-              "Fast stream",
-              "Actively updated"
-            ],
-            "altlinks": [
-              {
-                "name": ".ch",
-                "url": "https://gotaku.ch/"
-              },
-              {
-                "name": ".li",
-                "url": "https://gotaku.li/"
-              },
-              {
-                "name": "mirrors",
-                "url": "https://igotaku.to/"
-              }
-            ],
-            "negatives": [
-              "Add watermark"
             ]
           }
         },
@@ -3158,10 +3159,6 @@
                 "url": "https://www.cihuynime.net/home"
               },
               {
-                "name": "Tenzora",
-                "url": "https://tenzora.top/home"
-              },
-              {
                 "name": "gojolive.site",
                 "url": "https://gojolive.site/"
               },
@@ -3188,10 +3185,6 @@
               {
                 "name": "koianime",
                 "url": "https://koianime.lol/"
-              },
-              {
-                "name": "Cove",
-                "url": "https://cove-ani.online/"
               },
               {
                 "name": "AnimeHunter",
@@ -3228,6 +3221,10 @@
               {
                 "name": "Rakumi",
                 "url": "https://rakumi.net/"
+              },
+              {
+                "name": "animedownloader",
+                "url": "https://animedownloader.com/"
               }
             ],
             "info": "note: each made by different people, uses third party embed.",
@@ -3235,6 +3232,14 @@
               {
                 "name": "ToonAnime",
                 "url": "https://toonanimetv.com/"
+              },
+              {
+                "name": "Tenzora",
+                "url": "https://tenzora.top/home"
+              },
+              {
+                "name": "Cove",
+                "url": "https://cove-ani.online/"
               }
             ],
             "ex-info": "mostly TryEmbed api",
@@ -4201,9 +4206,13 @@
               {
                 "name": "Kartoons",
                 "url": "https://kartoons.to/home"
+              },
+              {
+                "name": "DesiDubAnime",
+                "url": "https://www.desidubanime.me/"
               }
             ],
-            "info": "note: Kartoons is unrelated but similar website"
+            "info": "note: Kartoons and DesiDubAnime is unrelated but similar website"
           }
         }
       ]
@@ -6158,8 +6167,8 @@
         },
         {
           "id": "kskmoe",
-          "title": "Schale Network",
-          "link": "https://schale.network/",
+          "title": "Koakuma",
+          "link": "https://koakuma.moe/",
           "icon": "https://static.everythingmoe.com/icons/niyaniya.png",
           "tags": [],
           "rank": 4,
@@ -6172,32 +6181,40 @@
             "positives": [
               "Ripping official licensed doujins",
               "Nice interface",
-              "Provides cbz download"
+              "Provides zip download",
+              "Provides contents that removed on other sites"
             ],
             "negatives": [
-              "Download require sign in",
-              "Medium-small library",
+              "Medium library",
               "No comments section"
             ],
-            "info": "note: Formerly known as Koushoku (ksk.moe), Anchira, and Koharu.",
+            "info": "note: Formerly known as Koushoku (ksk.moe), Anchira, Schale Network, and Koharu.",
             "altlinks": [
               {
-                "name": "shupogaki.moe",
-                "url": "https://shupogaki.moe/"
+                "name": ".si",
+                "url": "https://koakuma.si/"
               },
               {
-                "name": "niyaniya.moe",
+                "name": "mirrors",
                 "url": "https://niyaniya.moe/"
-              },
-              {
-                "name": "All mirrors",
-                "url": "https://gitgud.io/Schale/schale-network"
               }
             ],
             "ex-altlinks": [
               {
                 "name": "anchira",
                 "url": "https://anchira.to/"
+              },
+              {
+                "name": "schale",
+                "url": "https://schale.network/"
+              },
+              {
+                "name": "shupogaki.moe",
+                "url": "https://shupogaki.moe/"
+              },
+              {
+                "name": "All mirrors",
+                "url": "https://gitgud.io/Schale/schale-network"
               }
             ]
           }
@@ -6405,34 +6422,12 @@
           }
         },
         {
-          "id": "hdoujin",
-          "title": "HDoujin",
-          "link": "https://hdoujin.org/",
-          "icon": "https://static.everythingmoe.com/icons/hdoujin.png",
-          "tags": [],
-          "rank": 13,
-          "is_licensed": false,
-          "is_nsfw": true,
-          "has_details": true,
-          "status": "active",
-          "section": "hentairead",
-          "details": {
-            "positives": [
-              "Provides contents that removed on other site (Includes official licensed doujins)"
-            ],
-            "negatives": [
-              "Medium-small library"
-            ],
-            "info": "note: affilated with Schale Network"
-          }
-        },
-        {
           "id": "hentaihand",
           "title": "HentaiHand",
           "link": "https://hentaihand.com/",
           "icon": "https://static.everythingmoe.com/icons/hentaihand.png",
           "tags": [],
-          "rank": 14,
+          "rank": 13,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6470,7 +6465,7 @@
           "link": "https://3hentai.net/",
           "icon": "https://static.everythingmoe.com/icons/3hentai.png",
           "tags": [],
-          "rank": 15,
+          "rank": 14,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6494,7 +6489,7 @@
           "tags": [
             "NEW"
           ],
-          "rank": 16,
+          "rank": 15,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6517,7 +6512,7 @@
           "link": "https://cin.guru/",
           "icon": "https://static.everythingmoe.com/icons/cinguru.png",
           "tags": [],
-          "rank": 17,
+          "rank": 16,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6539,7 +6534,7 @@
           "link": "https://hentaifox.com/",
           "icon": "https://static.everythingmoe.com/icons/hentaifoxtv.png",
           "tags": [],
-          "rank": 18,
+          "rank": 17,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6568,7 +6563,7 @@
           "link": "https://akuma.moe/",
           "icon": "https://static.everythingmoe.com/icons/akumamoe.png",
           "tags": [],
-          "rank": 19,
+          "rank": 18,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6597,7 +6592,7 @@
           "link": "https://simply-hentai.com/",
           "icon": "https://static.everythingmoe.com/icons/simplyhentai.png",
           "tags": [],
-          "rank": 20,
+          "rank": 19,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6618,7 +6613,7 @@
           "tags": [
             "NEW"
           ],
-          "rank": 21,
+          "rank": 20,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6641,7 +6636,7 @@
           "link": "https://www.hentai.name/new/",
           "icon": "https://static.everythingmoe.com/icons/hentainame.png",
           "tags": [],
-          "rank": 22,
+          "rank": 21,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6666,7 +6661,7 @@
           "link": "https://18comic.vip/albums/meiman/sub/18scan?o=mr",
           "icon": "https://static.everythingmoe.com/icons/18kami.png",
           "tags": [],
-          "rank": 23,
+          "rank": 22,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6697,7 +6692,7 @@
           "link": "https://hentairead.com/",
           "icon": "https://static.everythingmoe.com/icons/hentairead.png",
           "tags": [],
-          "rank": 24,
+          "rank": 23,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6725,7 +6720,7 @@
           "link": "https://imhentai.xxx/",
           "icon": "https://static.everythingmoe.com/icons/imhentai.png",
           "tags": [],
-          "rank": 25,
+          "rank": 24,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6758,7 +6753,7 @@
           "link": "https://hentai2.net/",
           "icon": "https://static.everythingmoe.com/icons/hentai2.png",
           "tags": [],
-          "rank": 26,
+          "rank": 25,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6787,7 +6782,7 @@
           "link": "https://myreadingmanga.info/",
           "icon": "https://static.everythingmoe.com/icons/myreadingmanga.png",
           "tags": [],
-          "rank": 27,
+          "rank": 26,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6820,7 +6815,7 @@
           "link": "https://hentaizap.com/",
           "icon": "https://static.everythingmoe.com/icons/hentaizap.png",
           "tags": [],
-          "rank": 28,
+          "rank": 27,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6843,7 +6838,7 @@
           "link": "https://caitlin.top/index.php?route=comic/list",
           "icon": "https://static.everythingmoe.com/icons/caitlin.png",
           "tags": [],
-          "rank": 29,
+          "rank": 28,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6867,7 +6862,7 @@
           "link": "https://www.hentaihug.com/",
           "icon": "https://static.everythingmoe.com/icons/hentaihug.png",
           "tags": [],
-          "rank": 30,
+          "rank": 29,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6885,7 +6880,7 @@
           "link": "https://hentai2read.com/",
           "icon": "https://static.everythingmoe.com/icons/hentai2read.png",
           "tags": [],
-          "rank": 31,
+          "rank": 30,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6909,7 +6904,7 @@
           "link": "https://yaoimangaonline.com/",
           "icon": "https://static.everythingmoe.com/icons/yaoimangaonline.png",
           "tags": [],
-          "rank": 32,
+          "rank": 31,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6934,7 +6929,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 33,
+          "rank": 32,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6958,7 +6953,7 @@
             "nsfw",
             "new"
           ],
-          "rank": 34,
+          "rank": 33,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6982,7 +6977,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 35,
+          "rank": 34,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7002,7 +6997,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 36,
+          "rank": 35,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7022,7 +7017,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 37,
+          "rank": 36,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7046,7 +7041,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 38,
+          "rank": 37,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7070,7 +7065,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 39,
+          "rank": 38,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7100,7 +7095,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 40,
+          "rank": 39,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7120,7 +7115,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 41,
+          "rank": 40,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7144,7 +7139,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 42,
+          "rank": 41,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7167,7 +7162,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 43,
+          "rank": 42,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7187,7 +7182,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 44,
+          "rank": 43,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7210,7 +7205,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 45,
+          "rank": 44,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7230,7 +7225,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 46,
+          "rank": 45,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7256,7 +7251,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 47,
+          "rank": 46,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7281,7 +7276,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 48,
+          "rank": 47,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7304,7 +7299,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 49,
+          "rank": 48,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7327,7 +7322,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 50,
+          "rank": 49,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7351,7 +7346,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 51,
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7371,7 +7366,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 52,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7389,7 +7384,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 53,
+          "rank": 52,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7411,7 +7406,7 @@
             "nsfw",
             "licensed"
           ],
-          "rank": 54,
+          "rank": 53,
           "is_licensed": true,
           "is_nsfw": true,
           "has_details": true,
@@ -7430,7 +7425,7 @@
             "nsfw",
             "licensed"
           ],
-          "rank": 55,
+          "rank": 54,
           "is_licensed": true,
           "is_nsfw": true,
           "has_details": true,
@@ -7652,7 +7647,8 @@
           "details": {
             "positives": [
               "Nice interface",
-              "Very Large library"
+              "Very Large library",
+              "Multi TL support"
             ],
             "negatives": [
               "New site"
@@ -7691,7 +7687,7 @@
                 "url": "https://readfreemanhwa.com/"
               }
             ],
-            "info": "note: Reupload from many websites. Multi TL supported except when official TL available.",
+            "info": "note: Reupload from many websites. Mostly official TL.",
             "ex-info": "note: Reupload from many websites. Using weebdex UI, but not related with weebdex."
           }
         },
@@ -8616,6 +8612,10 @@
               {
                 "name": "SaiyanManga",
                 "url": "https://saiyanmanga.com/"
+              },
+              {
+                "name": "MangaGoku",
+                "url": "https://mangagoku.com/"
               }
             ],
             "ex-altlinks": [
@@ -8670,10 +8670,6 @@
               {
                 "name": "katamanga",
                 "url": "https://www.katamanga.com/"
-              },
-              {
-                "name": "MangaGoku",
-                "url": "https://mangagoku.com/"
               }
             ],
             "info": "note: This is not the original <a href=\"/s/originalmanganato\">Manganato</a> (already shutdown). This site run by different people from <a href=\"/s/zinmanga\">Zinmanga</a>, this site also clones comick, bato, and many other sites.",
@@ -9522,7 +9518,7 @@
           "id": "mangascroll",
           "title": "MangaScroll",
           "link": "https://mangascroll.app/",
-          "icon": "https://static.everythingmoe.com/icons/default.png",
+          "icon": "https://static.everythingmoe.com/icons/mangascroll.png",
           "tags": [
             "Mostly Scans"
           ],
@@ -25555,12 +25551,34 @@
           }
         },
         {
+          "id": "aarecords",
+          "title": "Anime Akashic Records",
+          "link": "https://aarecords.tech/",
+          "icon": "https://static.everythingmoe.com/icons/aarecords.png",
+          "tags": [],
+          "rank": 15,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "utils",
+          "details": {
+            "positives": [
+              "Anime, Manga, LN, and VN AI search & recommendation",
+              "based on your anilist/mal account, vibe description, plot, specific episode / scene, etc."
+            ],
+            "negatives": [
+              "New site"
+            ]
+          }
+        },
+        {
           "id": "breader",
           "title": "Breader",
           "link": "https://breader.site/",
           "icon": "https://static.everythingmoe.com/icons/breader.png",
           "tags": [],
-          "rank": 15,
+          "rank": 16,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25576,7 +25594,7 @@
           "link": "https://onegai.moe/",
           "icon": "https://static.everythingmoe.com/icons/onegaimoe.png",
           "tags": [],
-          "rank": 16,
+          "rank": 17,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25598,22 +25616,6 @@
           "link": "https://tachibk.7he.dev/",
           "icon": "https://static.everythingmoe.com/icons/default.png",
           "tags": [],
-          "rank": 17,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "utils",
-          "details": {
-            "info": "Various anime/manga apps backup converter, to transfer backup of one anime/manga app to the other."
-          }
-        },
-        {
-          "id": "aarecords",
-          "title": "Anime Akashic Records",
-          "link": "https://aarecords.tech/",
-          "icon": "https://static.everythingmoe.com/icons/aarecords.png",
-          "tags": [],
           "rank": 18,
           "is_licensed": false,
           "is_nsfw": false,
@@ -25621,13 +25623,7 @@
           "status": "active",
           "section": "utils",
           "details": {
-            "positives": [
-              "Anime, Manga, LN, and VN AI search & recommendation",
-              "based on your anilist/mal account, vibe description, plot, specific episode / scene, etc."
-            ],
-            "negatives": [
-              "New site"
-            ]
+            "info": "Various anime/manga apps backup converter, to transfer backup of one anime/manga app to the other."
           }
         },
         {
@@ -35275,12 +35271,34 @@
       "lowcont_id": "",
       "sites": [
         {
+          "id": "hdoujin",
+          "title": "HDoujin",
+          "link": "https://hdoujin.org/",
+          "icon": "https://static.everythingmoe.com/icons/hdoujin.png",
+          "tags": [],
+          "rank": 1,
+          "is_licensed": false,
+          "is_nsfw": true,
+          "has_details": true,
+          "status": "graveyard",
+          "section": "hentairead",
+          "details": {
+            "positives": [
+              "Provides contents that removed on other site (Includes official licensed doujins)"
+            ],
+            "negatives": [
+              "Medium-small library"
+            ],
+            "info": "note: affilated with Schale Network"
+          }
+        },
+        {
           "id": "999hentai",
           "title": "AnimeH",
           "link": "https://animeh.to/manga-home?language=all",
           "icon": "https://static.everythingmoe.com/icons/animeh.png",
           "tags": [],
-          "rank": 1,
+          "rank": 2,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -35309,7 +35327,7 @@
           "link": "https://manytoon.com/home",
           "icon": "https://static.everythingmoe.com/icons/manytoon.png",
           "tags": [],
-          "rank": 2,
+          "rank": 3,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -35331,7 +35349,7 @@
           "link": "https://myreadingmanga.to/",
           "icon": "https://static.everythingmoe.com/icons/myreadingmangato.png",
           "tags": [],
-          "rank": 3,
+          "rank": 4,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -35353,7 +35371,7 @@
           "link": "https://www.tsumino.com/",
           "icon": "https://static.everythingmoe.com/icons/tsumino.png",
           "tags": [],
-          "rank": 4,
+          "rank": 5,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -35375,7 +35393,7 @@
           "link": "https://mangamonks.com/",
           "icon": "https://static.everythingmoe.com/icons/mangamonks.png",
           "tags": [],
-          "rank": 5,
+          "rank": 6,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -35397,7 +35415,7 @@
           "link": "http://hentai4manga.com/",
           "icon": "https://static.everythingmoe.com/icons/hentai4manga.png",
           "tags": [],
-          "rank": 6,
+          "rank": 7,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -35421,7 +35439,7 @@
           "link": "https://sukidesu.moe/",
           "icon": "https://static.everythingmoe.com/icons/sukidesumoe.png",
           "tags": [],
-          "rank": 7,
+          "rank": 8,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -35443,7 +35461,7 @@
           "link": "https://mangaspa.com/",
           "icon": "https://static.everythingmoe.com/icons/mangaspa.png",
           "tags": [],
-          "rank": 8,
+          "rank": 9,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -35465,7 +35483,7 @@
           "link": "https://xhentais.com/",
           "icon": "https://static.everythingmoe.com/icons/xhentais.png",
           "tags": [],
-          "rank": 9,
+          "rank": 10,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -35483,7 +35501,7 @@
           "link": "https://hentaipal.com/",
           "icon": "https://static.everythingmoe.com/icons/hentaipal.png",
           "tags": [],
-          "rank": 10,
+          "rank": 11,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -35507,7 +35525,7 @@
           "tags": [
             "MANHWA"
           ],
-          "rank": 11,
+          "rank": 12,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -35527,7 +35545,7 @@
           "link": "https://okhentai.net/",
           "icon": "https://static.everythingmoe.com/icons/default.png",
           "tags": [],
-          "rank": 12,
+          "rank": 13,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -41320,6 +41338,53 @@
         ]
       }
     },
+    "gotaku": {
+      "id": "gotaku",
+      "title": "Gotaku",
+      "link": "https://gotaku.to/",
+      "icon": "https://static.everythingmoe.com/icons/gotaku.png",
+      "tags": [
+        "Self-host",
+        "Modern interface",
+        "Easy download",
+        "Dub friendly",
+        "Hard-sub",
+        "NEW"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Very large library",
+          "Both hard & soft subtitles supported",
+          "Nice interface",
+          "Own encode and server",
+          "Fast stream",
+          "Actively updated"
+        ],
+        "altlinks": [
+          {
+            "name": ".ch",
+            "url": "https://gotaku.ch/"
+          },
+          {
+            "name": ".li",
+            "url": "https://gotaku.li/"
+          },
+          {
+            "name": "mirrors",
+            "url": "https://igotaku.to/"
+          }
+        ],
+        "negatives": [
+          "Add watermark"
+        ]
+      }
+    },
     "miruro": {
       "id": "miruro",
       "title": "Miruro",
@@ -41389,52 +41454,6 @@
             "name": "Git repo",
             "url": "https://github.com/Miruro-no-kuon/Miruro-no-Kuon"
           }
-        ]
-      }
-    },
-    "gotaku": {
-      "id": "gotaku",
-      "title": "Gotaku",
-      "link": "https://gotaku.to/",
-      "icon": "https://static.everythingmoe.com/icons/gotaku.png",
-      "tags": [
-        "Self-host",
-        "Modern interface",
-        "Easy download",
-        "Dub friendly",
-        "Hard-sub",
-        "NEW"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Very large library",
-          "Nice interface",
-          "Own encode and server",
-          "Fast stream",
-          "Actively updated"
-        ],
-        "altlinks": [
-          {
-            "name": ".ch",
-            "url": "https://gotaku.ch/"
-          },
-          {
-            "name": ".li",
-            "url": "https://gotaku.li/"
-          },
-          {
-            "name": "mirrors",
-            "url": "https://igotaku.to/"
-          }
-        ],
-        "negatives": [
-          "Add watermark"
         ]
       }
     },
@@ -44331,10 +44350,6 @@
             "url": "https://www.cihuynime.net/home"
           },
           {
-            "name": "Tenzora",
-            "url": "https://tenzora.top/home"
-          },
-          {
             "name": "gojolive.site",
             "url": "https://gojolive.site/"
           },
@@ -44361,10 +44376,6 @@
           {
             "name": "koianime",
             "url": "https://koianime.lol/"
-          },
-          {
-            "name": "Cove",
-            "url": "https://cove-ani.online/"
           },
           {
             "name": "AnimeHunter",
@@ -44401,6 +44412,10 @@
           {
             "name": "Rakumi",
             "url": "https://rakumi.net/"
+          },
+          {
+            "name": "animedownloader",
+            "url": "https://animedownloader.com/"
           }
         ],
         "info": "note: each made by different people, uses third party embed.",
@@ -44408,6 +44423,14 @@
           {
             "name": "ToonAnime",
             "url": "https://toonanimetv.com/"
+          },
+          {
+            "name": "Tenzora",
+            "url": "https://tenzora.top/home"
+          },
+          {
+            "name": "Cove",
+            "url": "https://cove-ani.online/"
           }
         ],
         "ex-info": "mostly TryEmbed api",
@@ -45374,9 +45397,13 @@
           {
             "name": "Kartoons",
             "url": "https://kartoons.to/home"
+          },
+          {
+            "name": "DesiDubAnime",
+            "url": "https://www.desidubanime.me/"
           }
         ],
-        "info": "note: Kartoons is unrelated but similar website"
+        "info": "note: Kartoons and DesiDubAnime is unrelated but similar website"
       }
     },
     "animekhor": {
@@ -47304,8 +47331,8 @@
     },
     "kskmoe": {
       "id": "kskmoe",
-      "title": "Schale Network",
-      "link": "https://schale.network/",
+      "title": "Koakuma",
+      "link": "https://koakuma.moe/",
       "icon": "https://static.everythingmoe.com/icons/niyaniya.png",
       "tags": [],
       "is_licensed": false,
@@ -47318,32 +47345,40 @@
         "positives": [
           "Ripping official licensed doujins",
           "Nice interface",
-          "Provides cbz download"
+          "Provides zip download",
+          "Provides contents that removed on other sites"
         ],
         "negatives": [
-          "Download require sign in",
-          "Medium-small library",
+          "Medium library",
           "No comments section"
         ],
-        "info": "note: Formerly known as Koushoku (ksk.moe), Anchira, and Koharu.",
+        "info": "note: Formerly known as Koushoku (ksk.moe), Anchira, Schale Network, and Koharu.",
         "altlinks": [
           {
-            "name": "shupogaki.moe",
-            "url": "https://shupogaki.moe/"
+            "name": ".si",
+            "url": "https://koakuma.si/"
           },
           {
-            "name": "niyaniya.moe",
+            "name": "mirrors",
             "url": "https://niyaniya.moe/"
-          },
-          {
-            "name": "All mirrors",
-            "url": "https://gitgud.io/Schale/schale-network"
           }
         ],
         "ex-altlinks": [
           {
             "name": "anchira",
             "url": "https://anchira.to/"
+          },
+          {
+            "name": "schale",
+            "url": "https://schale.network/"
+          },
+          {
+            "name": "shupogaki.moe",
+            "url": "https://shupogaki.moe/"
+          },
+          {
+            "name": "All mirrors",
+            "url": "https://gitgud.io/Schale/schale-network"
           }
         ]
       }
@@ -47548,28 +47583,6 @@
         "negatives": [
           "Medium library"
         ]
-      }
-    },
-    "hdoujin": {
-      "id": "hdoujin",
-      "title": "HDoujin",
-      "link": "https://hdoujin.org/",
-      "icon": "https://static.everythingmoe.com/icons/hdoujin.png",
-      "tags": [],
-      "is_licensed": false,
-      "is_nsfw": true,
-      "status": "active",
-      "sections": [
-        "hentairead"
-      ],
-      "details": {
-        "positives": [
-          "Provides contents that removed on other site (Includes official licensed doujins)"
-        ],
-        "negatives": [
-          "Medium-small library"
-        ],
-        "info": "note: affilated with Schale Network"
       }
     },
     "hentaihand": {
@@ -48789,7 +48802,8 @@
       "details": {
         "positives": [
           "Nice interface",
-          "Very Large library"
+          "Very Large library",
+          "Multi TL support"
         ],
         "negatives": [
           "New site"
@@ -48828,7 +48842,7 @@
             "url": "https://readfreemanhwa.com/"
           }
         ],
-        "info": "note: Reupload from many websites. Multi TL supported except when official TL available.",
+        "info": "note: Reupload from many websites. Mostly official TL.",
         "ex-info": "note: Reupload from many websites. Using weebdex UI, but not related with weebdex."
       }
     },
@@ -49753,6 +49767,10 @@
           {
             "name": "SaiyanManga",
             "url": "https://saiyanmanga.com/"
+          },
+          {
+            "name": "MangaGoku",
+            "url": "https://mangagoku.com/"
           }
         ],
         "ex-altlinks": [
@@ -49807,10 +49825,6 @@
           {
             "name": "katamanga",
             "url": "https://www.katamanga.com/"
-          },
-          {
-            "name": "MangaGoku",
-            "url": "https://mangagoku.com/"
           }
         ],
         "info": "note: This is not the original <a href=\"/s/originalmanganato\">Manganato</a> (already shutdown). This site run by different people from <a href=\"/s/zinmanga\">Zinmanga</a>, this site also clones comick, bato, and many other sites.",
@@ -50659,7 +50673,7 @@
       "id": "mangascroll",
       "title": "MangaScroll",
       "link": "https://mangascroll.app/",
-      "icon": "https://static.everythingmoe.com/icons/default.png",
+      "icon": "https://static.everythingmoe.com/icons/mangascroll.png",
       "tags": [
         "Mostly Scans"
       ],
@@ -66583,6 +66597,28 @@
         "info": "note: This is just a reader, you need to download the manga on your own."
       }
     },
+    "aarecords": {
+      "id": "aarecords",
+      "title": "Anime Akashic Records",
+      "link": "https://aarecords.tech/",
+      "icon": "https://static.everythingmoe.com/icons/aarecords.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "utils"
+      ],
+      "details": {
+        "positives": [
+          "Anime, Manga, LN, and VN AI search & recommendation",
+          "based on your anilist/mal account, vibe description, plot, specific episode / scene, etc."
+        ],
+        "negatives": [
+          "New site"
+        ]
+      }
+    },
     "breader": {
       "id": "breader",
       "title": "Breader",
@@ -66635,28 +66671,6 @@
       ],
       "details": {
         "info": "Various anime/manga apps backup converter, to transfer backup of one anime/manga app to the other."
-      }
-    },
-    "aarecords": {
-      "id": "aarecords",
-      "title": "Anime Akashic Records",
-      "link": "https://aarecords.tech/",
-      "icon": "https://static.everythingmoe.com/icons/aarecords.png",
-      "tags": [],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "utils"
-      ],
-      "details": {
-        "positives": [
-          "Anime, Manga, LN, and VN AI search & recommendation",
-          "based on your anilist/mal account, vibe description, plot, specific episode / scene, etc."
-        ],
-        "negatives": [
-          "New site"
-        ]
       }
     },
     "comikfind": {
@@ -76182,6 +76196,28 @@
             "url": "https://toonbaba.site/"
           }
         ]
+      }
+    },
+    "hdoujin": {
+      "id": "hdoujin",
+      "title": "HDoujin",
+      "link": "https://hdoujin.org/",
+      "icon": "https://static.everythingmoe.com/icons/hdoujin.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": true,
+      "status": "graveyard",
+      "sections": [
+        "hentairead"
+      ],
+      "details": {
+        "positives": [
+          "Provides contents that removed on other site (Includes official licensed doujins)"
+        ],
+        "negatives": [
+          "Medium-small library"
+        ],
+        "info": "note: affilated with Schale Network"
       }
     },
     "999hentai": {
