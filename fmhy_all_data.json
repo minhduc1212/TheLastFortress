@@ -3194,6 +3194,19 @@
                             ]
                         },
                         {
+                            "full_text": "Helium Browser - Privacy Chromium Browser /",
+                            "links": [
+                                {
+                                    "name": "Helium Browser",
+                                    "url": "https://helium.computer/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/imputnet/helium"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "Brave Browser - Privacy Chromium Browser / Debloat / Hardening / Origin (Linux) / /",
                             "links": [
                                 {
@@ -3215,19 +3228,6 @@
                                 {
                                     "name": "",
                                     "url": "https://github.com/brave/brave-browser"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Helium Browser - Privacy Chromium Browser /",
-                            "links": [
-                                {
-                                    "name": "Helium Browser",
-                                    "url": "https://helium.computer/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://github.com/imputnet/helium"
                                 }
                             ]
                         },
@@ -5948,16 +5948,7 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
-                            "full_text": "Google AI Mode - Gemini 4 Hydrogen (No Sign-Up)",
-                            "links": [
-                                {
-                                    "name": "Google AI Mode",
-                                    "url": "https://google.com/aimode"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Google AI Studio - Gemini 4 Hydrogen / Google Sign-Up / Add Features / /",
+                            "full_text": "Google AI Studio - Gemini 4 Hydrogen / Unlimited / No Sign-Up / Add Features / /",
                             "links": [
                                 {
                                     "name": "Google AI Studio",
@@ -5978,7 +5969,16 @@
                             ]
                         },
                         {
-                            "full_text": "Gemini - Gemini 4 Hydrogen / Google Sign-Up / Add Features / Limits / /",
+                            "full_text": "Google AI Mode - Gemini 4 Hydrogen / Unlimited / No Sign-Up",
+                            "links": [
+                                {
+                                    "name": "Google AI Mode",
+                                    "url": "https://google.com/aimode"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "Gemini - Gemini Helium / Gemini Flash / Google Sign-Up / Add Features / Limits / /",
                             "links": [
                                 {
                                     "name": "Gemini",
@@ -6003,32 +6003,11 @@
                             ]
                         },
                         {
-                            "full_text": "Meta AI - Muse Spark 1.3 / Muse Glimmer 30B / May Require Meta Account / Unlimited",
+                            "full_text": "Meta AI - Muse Spark 1.3 / Muse Glimmer 30B / Meta Sign-Up / Unlimited",
                             "links": [
                                 {
                                     "name": "Meta AI",
                                     "url": "https://www.meta.ai/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "DeepSeek - DeepSeek 4.1-Flash-1214 / Sign-Up / / /",
-                            "links": [
-                                {
-                                    "name": "DeepSeek",
-                                    "url": "https://chat.deepseek.com/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://www.reddit.com/r/DeepSeek/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.com/invite/Tc7c45Zzu5"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://github.com/deepseek-ai"
                                 }
                             ]
                         },
@@ -6054,20 +6033,41 @@
                             ]
                         },
                         {
-                            "full_text": "Tencent AI Studio - Hy4 / Unlimited / Sign-Up",
+                            "full_text": "DeepSeek - DeepSeek 4.1-Flash-1214 / Sign-Up / / /",
                             "links": [
                                 {
-                                    "name": "Tencent AI Studio",
-                                    "url": "https://aistudio.tencent.ai/"
+                                    "name": "DeepSeek",
+                                    "url": "https://chat.deepseek.com/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://www.reddit.com/r/DeepSeek/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.com/invite/Tc7c45Zzu5"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/deepseek-ai"
                                 }
                             ]
                         },
                         {
-                            "full_text": "⁠Ask Brave - Brave Leo",
+                            "full_text": "⁠Ask Brave - Brave Ask Ai / DeepResearch / No Sign-Up / Unlimited",
                             "links": [
                                 {
                                     "name": "⁠Ask Brave",
                                     "url": "https://search.brave.com/ask"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "Tencent AI Studio - Hy4 / Sign-Up",
+                            "links": [
+                                {
+                                    "name": "Tencent AI Studio",
+                                    "url": "https://aistudio.tencent.ai/"
                                 }
                             ]
                         },
@@ -6203,15 +6203,6 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Chat Motif - Motif 3 / Unlimited",
-                            "links": [
-                                {
-                                    "name": "⁠Chat Motif",
-                                    "url": "https://chat.motiftech.io/chat"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Microsoft Copilot - MAI / Sign-Up / Limits",
                             "links": [
                                 {
@@ -6221,6 +6212,24 @@
                                 {
                                     "name": "Limits",
                                     "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠StepFun - Step 5 / Sign-Up",
+                            "links": [
+                                {
+                                    "name": "⁠StepFun",
+                                    "url": "https://studio.stepfun.ai/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠Inception - Mercury 3 / No Sign-Up / Unlimited",
+                            "links": [
+                                {
+                                    "name": "⁠Inception",
+                                    "url": "https://chat.inceptionlabs.ai/"
                                 }
                             ]
                         },
@@ -6242,15 +6251,6 @@
                                 {
                                     "name": "",
                                     "url": "https://discord.gg/mistralai"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "⁠StepFun - Step 5",
-                            "links": [
-                                {
-                                    "name": "⁠StepFun",
-                                    "url": "https://studio.stepfun.ai/"
                                 }
                             ]
                         },
@@ -6292,19 +6292,6 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Ai2 Playground - Olmo 3.1 32B Think / No Sign-Up / Unlimited /",
-                            "links": [
-                                {
-                                    "name": "⁠Ai2 Playground",
-                                    "url": "https://playground.allenai.org/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/NE5xPufNwu"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "⁠Solar , 2 - Solar Pro 4 / No Sign-Up /",
                             "links": [
                                 {
@@ -6322,11 +6309,24 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Inception - Mercury 3 / Unlimited",
+                            "full_text": "⁠Chat Motif - Motif 3 / No Sign-Up / Unlimited",
                             "links": [
                                 {
-                                    "name": "⁠Inception",
-                                    "url": "https://chat.inceptionlabs.ai/"
+                                    "name": "⁠Chat Motif",
+                                    "url": "https://chat.motiftech.io/chat"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠Ai2 Playground - Olmo 3.1 32B Think / No Sign-Up / Unlimited /",
+                            "links": [
+                                {
+                                    "name": "⁠Ai2 Playground",
+                                    "url": "https://playground.allenai.org/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/NE5xPufNwu"
                                 }
                             ]
                         }
@@ -6351,7 +6351,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Together.ai - DeepSeek V4.1 Flash 1017 / Kimi K3.1 Pro / GLM 5.3 / Sign-Up / Up To 110 Daily /",
+                            "full_text": "⁠Together.ai - DeepSeek V4.1 Flash 1214/ Kimi K3.1 Pro / GLM 5.3 / Sign-Up / Up To 110 Daily /",
                             "links": [
                                 {
                                     "name": "⁠Together.ai",
@@ -6373,11 +6373,11 @@
                             ]
                         },
                         {
-                            "full_text": "Sarvam - GLM 5.3 / DeepSeek V4.1 Flash 1017 / Sign-Up",
+                            "full_text": "Sarvam - GLM 5.3 / DeepSeek V4.1 Flash 1214 / Sign-Up",
                             "links": [
                                 {
                                     "name": "Sarvam",
-                                    "url": "https://dashboard.sarvam.ai/chat"
+                                    "url": "https://indus.sarvam.ai/token-factory/models"
                                 }
                             ]
                         },
@@ -6408,11 +6408,15 @@
                             ]
                         },
                         {
-                            "full_text": "Arena - Multiple Models / Agent / Sign-Up / Limits / /",
+                            "full_text": "Arena / Web Seach - Multiple Models / Agent / Sign-Up / Limits / /",
                             "links": [
                                 {
                                     "name": "Arena",
                                     "url": "https://arena.ai/text/direct"
+                                },
+                                {
+                                    "name": "Web Seach",
+                                    "url": "https://arena.ai/search/direct"
                                 },
                                 {
                                     "name": "Limits",
@@ -6425,6 +6429,23 @@
                                 {
                                     "name": "",
                                     "url": "https://discord.com/invite/lmarena"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "Perplexity - Multiple Models / Enhancements /",
+                            "links": [
+                                {
+                                    "name": "Perplexity",
+                                    "url": "https://www.perplexity.ai/"
+                                },
+                                {
+                                    "name": "Enhancements",
+                                    "url": "https://www.cplx.app/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.com/invite/perplexity-ai"
                                 }
                             ]
                         },
@@ -6460,50 +6481,11 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Sakana Chat - Multiple Models",
+                            "full_text": "⁠Sakana Chat - Multiple Models /Namazu (No Sign-Up) and Fugu Max 1.0 (Sign-Up)",
                             "links": [
                                 {
                                     "name": "⁠Sakana Chat",
                                     "url": "https://chat.sakana.ai/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Perplexity - Multiple Models / Enhancements /",
-                            "links": [
-                                {
-                                    "name": "Perplexity",
-                                    "url": "https://www.perplexity.ai/"
-                                },
-                                {
-                                    "name": "Enhancements",
-                                    "url": "https://www.cplx.app/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.com/invite/perplexity-ai"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "⁠Exa - Multiple Models",
-                            "links": [
-                                {
-                                    "name": "⁠Exa",
-                                    "url": "https://exa.ai/search"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Vane - Multiple Models / Self-Hosted /",
-                            "links": [
-                                {
-                                    "name": "Vane",
-                                    "url": "https://github.com/ItzCrazyKns/Vane"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/26aArMy8tT"
                                 }
                             ]
                         }
@@ -6571,6 +6553,15 @@
                                 {
                                     "name": "Alphaxiv",
                                     "url": "https://www.alphaxiv.org/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠Exa - Research Chatbot",
+                            "links": [
+                                {
+                                    "name": "⁠Exa",
+                                    "url": "https://exa.ai/search"
                                 }
                             ]
                         },
@@ -7247,6 +7238,19 @@
                                     "url": "https://github.com/mudler/LocalAI"
                                 }
                             ]
+                        },
+                        {
+                            "full_text": "Vane - Self-Hosted /",
+                            "links": [
+                                {
+                                    "name": "Vane",
+                                    "url": "https://github.com/ItzCrazyKns/Vane"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/26aArMy8tT"
+                                }
+                            ]
                         }
                     ]
                 },
@@ -7649,11 +7653,11 @@
                             ]
                         },
                         {
-                            "full_text": "Wan AI - Wan 2.7 / Image to Video / 10 Credits Daily (Fast Credit Based, Slow Unlimited) /",
+                            "full_text": "Wan AI - Wan 3 / Image to Video / 10 Credits Daily (Fast Credit Based, Slow Unlimited) /",
                             "links": [
                                 {
                                     "name": "Wan AI",
-                                    "url": "https://create.wan.video/explore/video/generate?model=wan2.7"
+                                    "url": "https://create.wan.video/explore/video/generate?model=wan3.0"
                                 },
                                 {
                                     "name": "",
@@ -7662,7 +7666,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Klipy - Veo 3 / GIF Only / 4s-5s / 4 Daily / Sign-Up",
+                            "full_text": "⁠Klipy - Minimax H3 / GIF Only / 4s-5s / 4 Daily / Sign-Up",
                             "links": [
                                 {
                                     "name": "⁠Klipy",
@@ -7694,19 +7698,6 @@
                                 {
                                     "name": "ModelScope Video",
                                     "url": "https://modelscope.ai/civision/video-generation"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "PixVerse - 3 Daily /",
-                            "links": [
-                                {
-                                    "name": "PixVerse",
-                                    "url": "https://pixverse.ai/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.com/invite/MXHErdJHMg"
                                 }
                             ]
                         },
@@ -7971,19 +7962,6 @@
                             ]
                         },
                         {
-                            "full_text": "OpenSourceGen - Hunyuan Image 3.0 / Z-Image Turbo / 1500 Credits Per Day / Sign-Up /",
-                            "links": [
-                                {
-                                    "name": "OpenSourceGen",
-                                    "url": "https://opensourcegen.com/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/W4Svx2QhHb"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Recraft - 30 Daily / Sign-Up /",
                             "links": [
                                 {
@@ -8018,15 +7996,6 @@
                             ]
                         },
                         {
-                            "full_text": "⁠PhotoGPT - 8 Daily / Multiple Generators / Reset Limits w/ VPN",
-                            "links": [
-                                {
-                                    "name": "⁠PhotoGPT",
-                                    "url": "https://photogpt.io/"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Arena - Multiple Generators / Editing / 15 Daily / Sign-Up / /",
                             "links": [
                                 {
@@ -8053,11 +8022,24 @@
                             ]
                         },
                         {
-                            "full_text": "ModelScope Images - Qwen Image Edit / Z-Image Turbo / 100 Credits Daily / Model Cost Varies /",
+                            "full_text": "ModelScope Images - Qwen Image 2.1/ Z-Image Turbo / Krea-2-Turbo / 200 Credits Daily / Model Cost Varies /",
                             "links": [
                                 {
                                     "name": "ModelScope Images",
                                     "url": "https://modelscope.ai/civision/image-generation"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "AI Gallery / - Krea-2-Turbo / Z-Image Turbo / Unlimited / No Sign-Up",
+                            "links": [
+                                {
+                                    "name": "AI Gallery",
+                                    "url": "https://aigallery.app/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://t.me/aigalleryapp"
                                 }
                             ]
                         },
@@ -8114,7 +8096,7 @@
                             ]
                         },
                         {
-                            "full_text": "Mage / , ⁠Tater AI , Loras / / , AI Gallery / , or Art Genie - Flux Schnell",
+                            "full_text": "Mage / , Loras / - Flux Schnell",
                             "links": [
                                 {
                                     "name": "Mage",
@@ -8125,32 +8107,12 @@
                                     "url": "https://discord.com/invite/GT9bPgxyFP"
                                 },
                                 {
-                                    "name": "⁠Tater AI",
-                                    "url": "https://taterai.github.io/Text2Image-Generator.html"
-                                },
-                                {
                                     "name": "Loras",
                                     "url": "https://www.loras.dev/"
                                 },
                                 {
                                     "name": "",
-                                    "url": "https://x.com/tater_ai"
-                                },
-                                {
-                                    "name": "",
                                     "url": "https://github.com/Nutlope/loras-dev"
-                                },
-                                {
-                                    "name": "AI Gallery",
-                                    "url": "https://aigallery.app/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://t.me/aigalleryapp"
-                                },
-                                {
-                                    "name": "Art Genie",
-                                    "url": "https://artgenie.pages.dev/"
                                 }
                             ]
                         },
@@ -10484,27 +10446,6 @@
                     ],
                     "resource_items": [
                         {
-                            "full_text": "Vivarium , 2 or Sinya - 4K / Dual Audio / External Subs / Ad-Toggle /",
-                            "links": [
-                                {
-                                    "name": "Vivarium",
-                                    "url": "https://vivarium.st/"
-                                },
-                                {
-                                    "name": "2",
-                                    "url": "https://vivarium.cx/"
-                                },
-                                {
-                                    "name": "Sinya",
-                                    "url": "https://sinya.st/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/pxVxUdFxj5"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "ArrowTV , 2 or Cinezo , 2 - 4K / Dual Audio / External Subs / Ad-Toggle",
                             "links": [
                                 {
@@ -10642,15 +10583,11 @@
                             ]
                         },
                         {
-                            "full_text": "SweetFox , 2 or 111flix - 4K / Dual Audio / External Subs / Ad-Toggle",
+                            "full_text": "SweetFox or 111flix - 4K / Dual Audio / External Subs / Ad-Toggle",
                             "links": [
                                 {
                                     "name": "SweetFox",
                                     "url": "https://sweetfox.st/"
-                                },
-                                {
-                                    "name": "2",
-                                    "url": "http://sweetfox.app/"
                                 },
                                 {
                                     "name": "111flix",
@@ -10693,15 +10630,23 @@
                             ]
                         },
                         {
-                            "full_text": "dulo - 4K / External Subs / Ad-Toggle /",
+                            "full_text": "Vivarium , 2 or Sinya - 4K / Dual Audio / External Subs / Ad-Toggle /",
                             "links": [
                                 {
-                                    "name": "dulo",
-                                    "url": "https://dulo.mov/"
+                                    "name": "Vivarium",
+                                    "url": "https://vivarium.st/"
+                                },
+                                {
+                                    "name": "2",
+                                    "url": "https://vivarium.cx/"
+                                },
+                                {
+                                    "name": "Sinya",
+                                    "url": "https://sinya.st/"
                                 },
                                 {
                                     "name": "",
-                                    "url": "https://discord.gg/kSsqjhE2Sp"
+                                    "url": "https://discord.gg/pxVxUdFxj5"
                                 }
                             ]
                         },
@@ -10714,7 +10659,7 @@
                                 },
                                 {
                                     "name": "2",
-                                    "url": "./https//grand.spacedom.vip/"
+                                    "url": "https://grand.spacedom.vip/"
                                 },
                                 {
                                     "name": "3",
@@ -10798,11 +10743,11 @@
                             "links": [
                                 {
                                     "name": "moanatv.",
-                                    "url": "https://moanatv.lfmx.app/beta"
+                                    "url": "https://moanatv.live/"
                                 },
                                 {
                                     "name": "2",
-                                    "url": "https://moanatv.live/"
+                                    "url": "https://moanatv.lfmx.app/beta"
                                 },
                                 {
                                     "name": "Status",
@@ -10955,11 +10900,41 @@
                             ]
                         },
                         {
+                            "full_text": "dulo - 4K / External Subs / Ad-Toggle /",
+                            "links": [
+                                {
+                                    "name": "dulo",
+                                    "url": "https://dulo.mov/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/kSsqjhE2Sp"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "watched - 4K / Dual Audio / External Subs / Popup + Redirect Free",
                             "links": [
                                 {
                                     "name": "watched",
                                     "url": "https://watched.cx/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "Reeflix - 4K / Dual Audio / External Subs / Ad-Toggle / Mirrors /",
+                            "links": [
+                                {
+                                    "name": "Reeflix",
+                                    "url": "https://reeflix.st/"
+                                },
+                                {
+                                    "name": "Mirrors",
+                                    "url": "https://rentry.co/reeflix"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/29H2dUCS8"
                                 }
                             ]
                         },
@@ -11028,23 +11003,6 @@
                                 {
                                     "name": "",
                                     "url": "https://discord.gg/kZWYkvuGhM"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Reeflix - 4K / Dual Audio / External Subs / Ad-Toggle / Mirrors /",
-                            "links": [
-                                {
-                                    "name": "Reeflix",
-                                    "url": "https://reeflix.st/"
-                                },
-                                {
-                                    "name": "Mirrors",
-                                    "url": "https://rentry.co/reeflix"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/29H2dUCS8"
                                 }
                             ]
                         },
@@ -11641,7 +11599,7 @@
                             "links": [
                                 {
                                     "name": "Basement",
-                                    "url": "https://basement.rest/"
+                                    "url": "https://basementx.pro/"
                                 },
                                 {
                                     "name": "Status",
@@ -11770,15 +11728,6 @@
                             ]
                         },
                         {
-                            "full_text": "LE MOVIE - 4K / Dual Audio / Ad-Toggle",
-                            "links": [
-                                {
-                                    "name": "LE MOVIE",
-                                    "url": "https://lemovie.site/"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Bikiniflix - 4K / Dual Audio / External Subs",
                             "links": [
                                 {
@@ -11835,6 +11784,15 @@
                                 {
                                     "name": "Kinora",
                                     "url": "https://kinora.lol/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "LE MOVIE - 4K / Dual Audio",
+                            "links": [
+                                {
+                                    "name": "LE MOVIE",
+                                    "url": "https://lemovie.site/"
                                 }
                             ]
                         },
@@ -12070,15 +12028,6 @@
                                 {
                                     "name": "Downloads-Anymovies",
                                     "url": "https://www.downloads-anymovies.co/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Q62 - 1080p / Dual Audio / Popup + Redirect Free",
-                            "links": [
-                                {
-                                    "name": "Q62",
-                                    "url": "https://q62flix.ws/"
                                 }
                             ]
                         },
@@ -12329,7 +12278,7 @@
                             "links": [
                                 {
                                     "name": "Heartive",
-                                    "url": "https://heartivewatch.pages.dev/"
+                                    "url": "https://heartives.pages.dev/"
                                 }
                             ]
                         },
@@ -13888,7 +13837,7 @@
                                 },
                                 {
                                     "name": "",
-                                    "url": "https://discord.gg/52UrTJ3ytT"
+                                    "url": "https://discord.com/invite/6yeG3G654x"
                                 }
                             ]
                         },
@@ -15734,6 +15683,15 @@
                             ]
                         },
                         {
+                            "full_text": "⁠isLiberty New - TV",
+                            "links": [
+                                {
+                                    "name": "⁠isLiberty",
+                                    "url": "https://isliberty.org/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "⁠TVNow - TV / Sports",
                             "links": [
                                 {
@@ -16630,15 +16588,6 @@
                                 {
                                     "name": "Rerace",
                                     "url": "https://www.rerace.lol/sports/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "MainPortal66",
-                            "links": [
-                                {
-                                    "name": "MainPortal66",
-                                    "url": "https://mainportal66.com/"
                                 }
                             ]
                         },
@@ -17667,6 +17616,15 @@
                                 {
                                     "name": "HDHub4u",
                                     "url": "https://hdhub4u.fr/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "fs plus New - Movies / TV",
+                            "links": [
+                                {
+                                    "name": "fs plus",
+                                    "url": "https://rentry.co/FMHYB64#fs-plus"
                                 }
                             ]
                         },
@@ -19721,7 +19679,7 @@
                             "links": [
                                 {
                                     "name": "Heartive",
-                                    "url": "https://heartivewatch.pages.dev/"
+                                    "url": "https://heartives.pages.dev/"
                                 }
                             ]
                         },
@@ -20608,7 +20566,7 @@
                             ]
                         },
                         {
-                            "full_text": "SmartTube / / / or ⁠TizenTube Cobalt / / - Ad-Free Android TV / Firestick YouTube",
+                            "full_text": "SmartTube / / / , ⁠TizenTube Cobalt / / or ⁠Electric Eel New - Ad-Free Android TV / Firestick YouTube",
                             "links": [
                                 {
                                     "name": "SmartTube",
@@ -20637,6 +20595,10 @@
                                 {
                                     "name": "",
                                     "url": "https://t.me/tizentubecobaltofficial"
+                                },
+                                {
+                                    "name": "⁠Electric Eel",
+                                    "url": "https://github.com/cygnusx-1-org/electriceel"
                                 }
                             ]
                         },
@@ -21965,19 +21927,6 @@
                                 {
                                     "name": "Releases",
                                     "url": "https://www.releases.com/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "⁠Midloop - Streaming Service Release Calendar /",
-                            "links": [
-                                {
-                                    "name": "⁠Midloop",
-                                    "url": "https://midloop.net/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/AvUxR59Yv5"
                                 }
                             ]
                         },
@@ -29414,19 +29363,11 @@
                             ]
                         },
                         {
-                            "full_text": "Muspy , ⁠Midloop / , MusicButler or Brew.fm - Get Album Release Updates",
+                            "full_text": "Muspy , MusicButler or Brew.fm - Get Album Release Updates",
                             "links": [
                                 {
                                     "name": "Muspy",
                                     "url": "https://muspy.com/"
-                                },
-                                {
-                                    "name": "⁠Midloop",
-                                    "url": "https://midloop.net/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/AvUxR59Yv5"
                                 },
                                 {
                                     "name": "MusicButler",
@@ -41902,6 +41843,15 @@
                             ]
                         },
                         {
+                            "full_text": "⁠Awesome AI Game Platforms New - AI Game Platform Directory",
+                            "links": [
+                                {
+                                    "name": "⁠Awesome AI Game Platforms",
+                                    "url": "https://github.com/rarelygoeshere/awesome-ai-game-platforms"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "Cool Math Games - Educational Browser Games",
                             "links": [
                                 {
@@ -43875,6 +43825,15 @@
                             ]
                         },
                         {
+                            "full_text": "⁠Champion Island - Browser RPG",
+                            "links": [
+                                {
+                                    "name": "⁠Champion Island",
+                                    "url": "https://www.google.com/logos/2020/kitsune/rc7/kitsune20.html"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "Fallen London - Text-Based RPG",
                             "links": [
                                 {
@@ -43996,15 +43955,6 @@
                                 {
                                     "name": "Dungeon Crawl",
                                     "url": "https://crawl.develz.org/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "⁠Champion Island - Browser RPG",
-                            "links": [
-                                {
-                                    "name": "⁠Champion Island",
-                                    "url": "https://www.google.com/logos/2020/kitsune/rc7/kitsune20.html"
                                 }
                             ]
                         },
@@ -47131,23 +47081,6 @@
                                 {
                                     "name": "Google Play Books",
                                     "url": "https://play.google.com/books"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Anna’s Archive Reader , 2 , 3",
-                            "links": [
-                                {
-                                    "name": "Anna’s Archive Reader",
-                                    "url": "https://annas-archive.gl/view"
-                                },
-                                {
-                                    "name": "2",
-                                    "url": "https://annas-archive.pk/view"
-                                },
-                                {
-                                    "name": "3",
-                                    "url": "https://annas-archive.gd/view"
                                 }
                             ]
                         },
@@ -69508,15 +69441,6 @@
                             ]
                         },
                         {
-                            "full_text": "The Interactive Way To Go - Interactive Beginner Tutorial",
-                            "links": [
-                                {
-                                    "name": "The Interactive Way To Go",
-                                    "url": "https://playgo.to/en"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Josekipedia - Dictionary for Corner Openings",
                             "links": [
                                 {
@@ -76288,15 +76212,6 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Past Year Questions New - IPMAT & CUET Past Papers / Practice Questions",
-                            "links": [
-                                {
-                                    "name": "⁠Past Year Questions",
-                                    "url": "https://www.afterboards.in/past-year-question"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "nzqa.toasting - NZQA Past Papers / Practice Questions",
                             "links": [
                                 {
@@ -76457,15 +76372,6 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Bluebooky - SAT Practice Exams / Questions / Signup Required",
-                            "links": [
-                                {
-                                    "name": "⁠Bluebooky",
-                                    "url": "https://bluebooky.org/"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "SATArchive - Previous SAT Test Archive",
                             "links": [
                                 {
@@ -76566,6 +76472,15 @@
                                 {
                                     "name": "Lec.Branch",
                                     "url": "https://t.me/addlist/pgaJblpaVWIwYjFl"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠Past Year Questions New - IPMAT & CUET Past Papers / Practice Questions",
+                            "links": [
+                                {
+                                    "name": "⁠Past Year Questions",
+                                    "url": "https://www.afterboards.in/past-year-question"
                                 }
                             ]
                         },
@@ -86808,6 +86723,15 @@
                             ]
                         },
                         {
+                            "full_text": "Redomi - Cross-Platform Link Converter",
+                            "links": [
+                                {
+                                    "name": "Redomi",
+                                    "url": "https://github.com/acszo/Redomi/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "⁠LibrePods - Add AirPod Features to Android / Root Requirements",
                             "links": [
                                 {
@@ -87220,15 +87144,6 @@
                                 {
                                     "name": "",
                                     "url": "https://github.com/TeamNewPipe/NewPipe/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Redomi - Multi-Platform Streaming",
-                            "links": [
-                                {
-                                    "name": "Redomi",
-                                    "url": "https://github.com/acszo/Redomi/"
                                 }
                             ]
                         },
@@ -89547,7 +89462,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠WQFiles - Data Manager + Cache Cleaner / iOS 26 & 27",
+                            "full_text": "⁠WQFiles - Data Manager + Cache Cleaner / iOS 15=27",
                             "links": [
                                 {
                                     "name": "⁠WQFiles",
@@ -91078,6 +90993,19 @@
                             ]
                         },
                         {
+                            "full_text": "⁠NexSideloading - iOS Sideloading Tools / Web + Free Cert",
+                            "links": [
+                                {
+                                    "name": "⁠NexSideloading",
+                                    "url": "https://sideloading.net/guides/nexstore-free-cert/"
+                                },
+                                {
+                                    "name": "Web + Free Cert",
+                                    "url": "https://sideloading.net/guides/web-free-cert/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "LiveContainer , 2 - iOS App Container Launcher / /",
                             "links": [
                                 {
@@ -91100,19 +91028,6 @@
                                 {
                                     "name": "Sideloadly",
                                     "url": "https://sideloadly.io/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "⁠NexSideloading - iOS Sideloading Tools / Web + Free Cert",
-                            "links": [
-                                {
-                                    "name": "⁠NexSideloading",
-                                    "url": "https://sideloading.net/guides/nexstore-free-cert/"
-                                },
-                                {
-                                    "name": "Web + Free Cert",
-                                    "url": "https://sideloading.net/guides/web-free-cert/"
                                 }
                             ]
                         },
@@ -91575,10 +91490,10 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Alan's Gigantic Repo - Tweaked App Library /",
+                            "full_text": "⁠FastSign - Tweaked App Library /",
                             "links": [
                                 {
-                                    "name": "⁠Alan's Gigantic Repo",
+                                    "name": "⁠FastSign",
                                     "url": "https://fastsign.dev/"
                                 },
                                 {
@@ -92189,6 +92104,15 @@
                                 {
                                     "name": "",
                                     "url": "https://github.com/chatsen/chatsen"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠KickUnblock New - Kick Client",
+                            "links": [
+                                {
+                                    "name": "⁠KickUnblock",
+                                    "url": "https://github.com/ismaeltechwastaken/KickUnblock"
                                 }
                             ]
                         },
@@ -97949,7 +97873,7 @@
                             ]
                         },
                         {
-                            "full_text": "FileBrowser Quantum / or ⁠copyparty - Self-Hosted Web File Managers",
+                            "full_text": "FileBrowser Quantum / or ⁠copyparty / - Self-Hosted Web File Managers",
                             "links": [
                                 {
                                     "name": "FileBrowser Quantum",
@@ -97961,6 +97885,10 @@
                                 },
                                 {
                                     "name": "⁠copyparty",
+                                    "url": "https://copyparty.eu/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/9001/copyparty/"
                                 }
                             ]
@@ -99475,7 +99403,7 @@
                             "links": [
                                 {
                                     "name": "niri",
-                                    "url": "https://github.com/YaLTeR/niri"
+                                    "url": "https://github.com/niri-wm/niri"
                                 },
                                 {
                                     "name": "Config",
@@ -101949,7 +101877,7 @@
                             ]
                         },
                         {
-                            "full_text": "OpenDisplay / or ⁠BetterCast New - Use iOS Device as Secondary macOS Monitor",
+                            "full_text": "OpenDisplay / or ⁠BetterCast - Use iOS Device as Secondary macOS Monitor",
                             "links": [
                                 {
                                     "name": "OpenDisplay",
@@ -106248,7 +106176,7 @@
                             "links": [
                                 {
                                     "name": "⁠Loadix",
-                                    "url": "https://loadix.fun/"
+                                    "url": "https://loadix.cc/"
                                 }
                             ]
                         },
@@ -106649,7 +106577,7 @@
                             "links": [
                                 {
                                     "name": "anime-sama",
-                                    "url": "https://anime-sama.to/"
+                                    "url": "https://anime-sama.tv/"
                                 },
                                 {
                                     "name": "2",
@@ -107939,6 +107867,15 @@
                                 {
                                     "name": "filmezek",
                                     "url": "https://filmezek.com/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "Videa New - Movies / TV",
+                            "links": [
+                                {
+                                    "name": "Videa",
+                                    "url": "https://videa.hu/"
                                 }
                             ]
                         },
@@ -116784,15 +116721,6 @@
                                 {
                                     "name": "Forumvi",
                                     "url": "https://www.forumvi.com/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "MuaThongMinh - E-commerce Price Tracker",
-                            "links": [
-                                {
-                                    "name": "MuaThongMinh",
-                                    "url": "https://muathongminh.vn/"
                                 }
                             ]
                         }
@@ -136137,10 +136065,14 @@
                             ]
                         },
                         {
-                            "full_text": "⁠LenovoLegionToolkit - Lenovo Vantage + Hotkeys Replacement for Lenovo Legion Laptops",
+                            "full_text": "⁠LenovoLegionToolkit - Lenovo Vantage + Hotkeys Replacement for Lenovo Legion Laptops /",
                             "links": [
                                 {
                                     "name": "⁠LenovoLegionToolkit",
+                                    "url": "https://lenovolegiontoolkit-team.github.io/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit"
                                 }
                             ]
@@ -136768,15 +136700,6 @@
                                 {
                                     "name": "ChoEazyCopy",
                                     "url": "https://github.com/Cinchoo/ChoEazyCopy"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "MacroRecorder /",
-                            "links": [
-                                {
-                                    "name": "MacroRecorder",
-                                    "url": "https://www.macrorecorder.com/"
                                 }
                             ]
                         },
@@ -141754,7 +141677,7 @@
                             ]
                         },
                         {
-                            "full_text": "FileBrowser Quantum / or ⁠copyparty - Self-Hosted Web File Managers",
+                            "full_text": "FileBrowser Quantum / or ⁠copyparty / - Self-Hosted Web File Managers",
                             "links": [
                                 {
                                     "name": "FileBrowser Quantum",
@@ -141766,6 +141689,10 @@
                                 },
                                 {
                                     "name": "⁠copyparty",
+                                    "url": "https://copyparty.eu/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/9001/copyparty/"
                                 }
                             ]
@@ -141773,7 +141700,7 @@
                     ]
                 },
                 {
-                    "heading": "File Searching",
+                    "heading": "File Search",
                     "level": "h3",
                     "text_explanations": [],
                     "resource_items": [
@@ -141831,6 +141758,15 @@
                                 {
                                     "name": "AnyTXT",
                                     "url": "https://anytxt.net/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠Anything New - File Search Engine",
+                            "links": [
+                                {
+                                    "name": "⁠Anything",
+                                    "url": "https://github.com/prash-p/anything"
                                 }
                             ]
                         },
@@ -163133,6 +163069,19 @@
                             ]
                         },
                         {
+                            "full_text": "quiet.md New - Markdown Note-Taking / /",
+                            "links": [
+                                {
+                                    "name": "quiet.md",
+                                    "url": "https://quiet.md/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/s1dashu/quiet-md"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "Mochi Cards - Note-Taking / Study Tools / All Platforms",
                             "links": [
                                 {
@@ -167383,6 +167332,15 @@
                             ]
                         },
                         {
+                            "full_text": "⁠Allspeak New - Game Language Files",
+                            "links": [
+                                {
+                                    "name": "⁠Allspeak",
+                                    "url": "https://allspeak.space/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "Ghost Hunter Pro - Removes Leftover Game Files",
                             "links": [
                                 {
@@ -169790,7 +169748,7 @@
                             ]
                         },
                         {
-                            "full_text": "Incendar , gamereleases.gg or Midloop - Upcoming Game Releases / Release Calendars / Midloop Discord",
+                            "full_text": "Incendar or gamereleases.gg - Upcoming Game Releases / Release Calendars",
                             "links": [
                                 {
                                     "name": "Incendar",
@@ -169799,14 +169757,6 @@
                                 {
                                     "name": "gamereleases.gg",
                                     "url": "https://gamereleases.gg/"
-                                },
-                                {
-                                    "name": "Midloop",
-                                    "url": "https://midloop.net/"
-                                },
-                                {
-                                    "name": "Midloop Discord",
-                                    "url": "https://discord.gg/AvUxR59Yv5"
                                 }
                             ]
                         },
@@ -170407,6 +170357,27 @@
                             ]
                         },
                         {
+                            "full_text": "BetterSteamtools New or LuaTools / / - Steam Multi-Tools / Manifest Tools",
+                            "links": [
+                                {
+                                    "name": "BetterSteamtools",
+                                    "url": "https://rentry.co/FMHYB64#bettersteamtools"
+                                },
+                                {
+                                    "name": "LuaTools",
+                                    "url": "https://lua.tools/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/luatools"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/madoiscool/LuaTools"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "SDD GUI or DepotDownloader / - Steam Depot / Manifest Downloaders",
                             "links": [
                                 {
@@ -170522,23 +170493,6 @@
                                 {
                                     "name": "⁠VSThemes Steam",
                                     "url": "https://vsthemes.org/en/steam/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "LuaTools - Steam Multi-Tool / Manifest Tool / /",
-                            "links": [
-                                {
-                                    "name": "LuaTools",
-                                    "url": "https://lua.tools/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/luatools"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://github.com/madoiscool/LuaTools"
                                 }
                             ]
                         },
@@ -170920,6 +170874,15 @@
                                 {
                                     "name": "",
                                     "url": "https://github.com/madoiscool/LuaTools"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "BetterSteamtools New - Steam Game Unlocker w/ Multitool",
+                            "links": [
+                                {
+                                    "name": "BetterSteamtools",
+                                    "url": "https://rentry.co/FMHYB64#bettersteamtools"
                                 }
                             ]
                         },
@@ -174710,11 +174673,15 @@
                             ]
                         },
                         {
-                            "full_text": "⁠OneClient - Feature-Rich Launcher",
+                            "full_text": "⁠OneClient - Feature-Rich Launcher /",
                             "links": [
                                 {
                                     "name": "⁠OneClient",
                                     "url": "https://polyfrost.org/projects/oneclient"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/Polyfrost/OneLauncher"
                                 }
                             ]
                         },
@@ -179580,16 +179547,8 @@
                             ]
                         },
                         {
-                            "full_text": "GDDP / or GD Demon Ladder / - Practice & Improve Your Skills",
+                            "full_text": "GD Demon Ladder / or GDDP / - Practice & Improve Your Skills",
                             "links": [
-                                {
-                                    "name": "GDDP",
-                                    "url": "https://gddp.pro/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/gddp"
-                                },
                                 {
                                     "name": "GD Demon Ladder",
                                     "url": "https://gdladder.com/"
@@ -179597,6 +179556,14 @@
                                 {
                                     "name": "",
                                     "url": "https://discord.gg/gddl"
+                                },
+                                {
+                                    "name": "GDDP",
+                                    "url": "https://gddp.pro/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/gddp"
                                 }
                             ]
                         },
@@ -182628,7 +182595,7 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Madden GIFerator New - Madden + CFB GIF Maker",
+                            "full_text": "⁠Madden GIFerator - Madden + CFB GIF Maker",
                             "links": [
                                 {
                                     "name": "⁠Madden GIFerator",
@@ -189686,7 +189653,7 @@
                                 },
                                 {
                                     "name": "⁠Ascent",
-                                    "url": "https://www.tryascent.gg/"
+                                    "url": "https://www.ascent.gg/"
                                 },
                                 {
                                     "name": "Vice",
@@ -200690,19 +200657,11 @@
                             ]
                         },
                         {
-                            "full_text": "Muspy , ⁠Midloop / , MusicButler or Brew.fm - Get Album Release Updates",
+                            "full_text": "Muspy , MusicButler or Brew.fm - Get Album Release Updates",
                             "links": [
                                 {
                                     "name": "Muspy",
                                     "url": "https://muspy.com/"
-                                },
-                                {
-                                    "name": "⁠Midloop",
-                                    "url": "https://midloop.net/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/AvUxR59Yv5"
                                 },
                                 {
                                     "name": "MusicButler",
@@ -215923,15 +215882,6 @@
                             ]
                         },
                         {
-                            "full_text": "The Interactive Way To Go - Interactive Beginner Tutorial",
-                            "links": [
-                                {
-                                    "name": "The Interactive Way To Go",
-                                    "url": "https://playgo.to/en"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Josekipedia - Dictionary for Corner Openings",
                             "links": [
                                 {
@@ -222703,15 +222653,6 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Past Year Questions New - IPMAT & CUET Past Papers / Practice Questions",
-                            "links": [
-                                {
-                                    "name": "⁠Past Year Questions",
-                                    "url": "https://www.afterboards.in/past-year-question"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "nzqa.toasting - NZQA Past Papers / Practice Questions",
                             "links": [
                                 {
@@ -222872,15 +222813,6 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Bluebooky - SAT Practice Exams / Questions / Signup Required",
-                            "links": [
-                                {
-                                    "name": "⁠Bluebooky",
-                                    "url": "https://bluebooky.org/"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "SATArchive - Previous SAT Test Archive",
                             "links": [
                                 {
@@ -222981,6 +222913,15 @@
                                 {
                                     "name": "Lec.Branch",
                                     "url": "https://t.me/addlist/pgaJblpaVWIwYjFl"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠Past Year Questions New - IPMAT & CUET Past Papers / Practice Questions",
+                            "links": [
+                                {
+                                    "name": "⁠Past Year Questions",
+                                    "url": "https://www.afterboards.in/past-year-question"
                                 }
                             ]
                         },
@@ -227137,15 +227078,6 @@
                             ]
                         },
                         {
-                            "full_text": "Command Not Found - Install Missing Commands",
-                            "links": [
-                                {
-                                    "name": "Command Not Found",
-                                    "url": "https://command-not-found.com/"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Atuin - Sync, Search and Backup Shell History",
                             "links": [
                                 {
@@ -227890,6 +227822,15 @@
                                 {
                                     "name": "Quaternius",
                                     "url": "https://quaternius.com/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠Fab New - Free Game Assets",
+                            "links": [
+                                {
+                                    "name": "⁠Fab",
+                                    "url": "https://www.fab.com/search?is_free=1"
                                 }
                             ]
                         },
@@ -237689,15 +237630,6 @@
                             ]
                         },
                         {
-                            "full_text": "Symphony - / GitHub · fc77488",
-                            "links": [
-                                {
-                                    "name": "fc77488",
-                                    "url": "https://github.com/fmhy/edit/commit/fc77488d3f9bdee4d952a72e5a870e78890e46a6#diff-70ef219ed39d3a187e87d76c31c6c414448b35e05d608c6723ce469aaba56710L931"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Octave - Streaming / Lossless / Requires Discord / Discord · f3542c5",
                             "links": [
                                 {
@@ -237875,11 +237807,15 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
-                            "full_text": "Arena - Multiple Models / Sign-Up / X / Discord · c5465ad",
+                            "full_text": "Sarvam - GLM 5.3 / DeepSeek V4.1 Flash 1017 / Sign-Up · PR #7984 · 768f07d",
                             "links": [
                                 {
-                                    "name": "c5465ad",
-                                    "url": "https://github.com/fmhy/edit/commit/c5465ad3c14b92af6eb5936fa949f2dffacaf3ee#diff-6a1a64f5717fb7bc99f50864bca0091295db3edf026d0ca93ead863f0fb585d8L55"
+                                    "name": "PR #7984",
+                                    "url": "https://github.com/fmhy/edit/pull/7984"
+                                },
+                                {
+                                    "name": "768f07d",
+                                    "url": "https://github.com/fmhy/edit/commit/768f07da9eefe7dfccb8cdbd31ebedb324dfd672#diff-6a1a64f5717fb7bc99f50864bca0091295db3edf026d0ca93ead863f0fb585d8L46"
                                 }
                             ]
                         },
@@ -237943,6 +237879,58 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
+                            "full_text": "OpenSourceGen - Hunyuan Image 3.0 / Z-Image Turbo / 1500 Credits Per Day / Sign-Up / Discord · PR #7984 · 768f07d",
+                            "links": [
+                                {
+                                    "name": "PR #7984",
+                                    "url": "https://github.com/fmhy/edit/pull/7984"
+                                },
+                                {
+                                    "name": "768f07d",
+                                    "url": "https://github.com/fmhy/edit/commit/768f07da9eefe7dfccb8cdbd31ebedb324dfd672#diff-6a1a64f5717fb7bc99f50864bca0091295db3edf026d0ca93ead863f0fb585d8L193"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠PhotoGPT - 8 Daily / Multiple Generators / Reset Limits w/ VPN · PR #7984 · 768f07d",
+                            "links": [
+                                {
+                                    "name": "PR #7984",
+                                    "url": "https://github.com/fmhy/edit/pull/7984"
+                                },
+                                {
+                                    "name": "768f07d",
+                                    "url": "https://github.com/fmhy/edit/commit/768f07da9eefe7dfccb8cdbd31ebedb324dfd672#diff-6a1a64f5717fb7bc99f50864bca0091295db3edf026d0ca93ead863f0fb585d8L196"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠Tater AI - Flux Schnell · PR #7984 · 768f07d",
+                            "links": [
+                                {
+                                    "name": "PR #7984",
+                                    "url": "https://github.com/fmhy/edit/pull/7984"
+                                },
+                                {
+                                    "name": "768f07d",
+                                    "url": "https://github.com/fmhy/edit/commit/768f07da9eefe7dfccb8cdbd31ebedb324dfd672#diff-6a1a64f5717fb7bc99f50864bca0091295db3edf026d0ca93ead863f0fb585d8L204"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "Art Genie - Flux Schnell · PR #7984 · 768f07d",
+                            "links": [
+                                {
+                                    "name": "PR #7984",
+                                    "url": "https://github.com/fmhy/edit/pull/7984"
+                                },
+                                {
+                                    "name": "768f07d",
+                                    "url": "https://github.com/fmhy/edit/commit/768f07da9eefe7dfccb8cdbd31ebedb324dfd672#diff-6a1a64f5717fb7bc99f50864bca0091295db3edf026d0ca93ead863f0fb585d8L204"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "Z-GEN TURBO - Z-Image Turbo · f3542c5",
                             "links": [
                                 {
@@ -237967,6 +237955,32 @@
                     "level": "h3",
                     "text_explanations": [],
                     "resource_items": [
+                        {
+                            "full_text": "Wan AI - Wan 2.7 / Image to Video / 10 Credits Daily (Fast Credit Based, Slow Unlimited) / GitHub · PR #7984 · 768f07d",
+                            "links": [
+                                {
+                                    "name": "PR #7984",
+                                    "url": "https://github.com/fmhy/edit/pull/7984"
+                                },
+                                {
+                                    "name": "768f07d",
+                                    "url": "https://github.com/fmhy/edit/commit/768f07da9eefe7dfccb8cdbd31ebedb324dfd672#diff-6a1a64f5717fb7bc99f50864bca0091295db3edf026d0ca93ead863f0fb585d8L165"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "PixVerse - 3 Daily / Discord · PR #7984 · 768f07d",
+                            "links": [
+                                {
+                                    "name": "PR #7984",
+                                    "url": "https://github.com/fmhy/edit/pull/7984"
+                                },
+                                {
+                                    "name": "768f07d",
+                                    "url": "https://github.com/fmhy/edit/commit/768f07da9eefe7dfccb8cdbd31ebedb324dfd672#diff-6a1a64f5717fb7bc99f50864bca0091295db3edf026d0ca93ead863f0fb585d8L170"
+                                }
+                            ]
+                        },
                         {
                             "full_text": "Arena - 2 Daily / Sign-Up / Random Models / End-Watermark / X / Discord · 1562f5e",
                             "links": [
@@ -238052,6 +238066,15 @@
                     "level": "h3",
                     "text_explanations": [],
                     "resource_items": [
+                        {
+                            "full_text": "Anna’s Archive Reader - , 2, 3 · b064154",
+                            "links": [
+                                {
+                                    "name": "b064154",
+                                    "url": "https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de#diff-ebbfa2400cefcba56833139cdbdd27ca8562c07b38555a9c409e666124636891L128"
+                                }
+                            ]
+                        },
                         {
                             "full_text": "PDFCookie - Books · 9999b47",
                             "links": [
@@ -238200,6 +238223,15 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
+                            "full_text": "Command Not Found - Install Missing Commands · 42436f5",
+                            "links": [
+                                {
+                                    "name": "42436f5",
+                                    "url": "https://github.com/fmhy/edit/commit/42436f5c4213ea171486ad2b327b7185f113b8e1#diff-84d0aa5875154e226f7b9b3324ad571f29f4ff02e856e8dfd627bb3bacaf6bceL259"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "For the Badge - Custom GitHub Badges · dff3c68",
                             "links": [
                                 {
@@ -238248,22 +238280,6 @@
                                 {
                                     "name": "dff3c68",
                                     "url": "https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8#diff-84d0aa5875154e226f7b9b3324ad571f29f4ff02e856e8dfd627bb3bacaf6bceL1032"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "heading": "IDEs / Code Editors",
-                    "level": "h3",
-                    "text_explanations": [],
-                    "resource_items": [
-                        {
-                            "full_text": "Blazepack - Development Environments · fc77488",
-                            "links": [
-                                {
-                                    "name": "fc77488",
-                                    "url": "https://github.com/fmhy/edit/commit/fc77488d3f9bdee4d952a72e5a870e78890e46a6#diff-84d0aa5875154e226f7b9b3324ad571f29f4ff02e856e8dfd627bb3bacaf6bceL404"
                                 }
                             ]
                         }
@@ -238451,11 +238467,11 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
-                            "full_text": "DoubtNut - Exam / Solutions / Help / Ad-Bypass · c8f5f2d",
+                            "full_text": "⁠Bluebooky - SAT Practice Exams / Questions / Signup Required · 42436f5",
                             "links": [
                                 {
-                                    "name": "c8f5f2d",
-                                    "url": "https://github.com/fmhy/edit/commit/c8f5f2de534e9ed49184f43b242ed8e004eefaa9#diff-746b6166ea508f55865eb08106648e1232da9268205e87f0578d081d8d18373dL1783"
+                                    "name": "42436f5",
+                                    "url": "https://github.com/fmhy/edit/commit/42436f5c4213ea171486ad2b327b7185f113b8e1#diff-746b6166ea508f55865eb08106648e1232da9268205e87f0578d081d8d18373dL1825"
                                 }
                             ]
                         }
@@ -238481,15 +238497,6 @@
                                 {
                                     "name": "b033ec6",
                                     "url": "https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36#diff-746b6166ea508f55865eb08106648e1232da9268205e87f0578d081d8d18373dL1265"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "jidoujisho - Learn Japanese via Books · fc77488",
-                            "links": [
-                                {
-                                    "name": "fc77488",
-                                    "url": "https://github.com/fmhy/edit/commit/fc77488d3f9bdee4d952a72e5a870e78890e46a6#diff-746b6166ea508f55865eb08106648e1232da9268205e87f0578d081d8d18373dL1256"
                                 }
                             ]
                         },
@@ -238534,6 +238541,15 @@
                     "level": "h3",
                     "text_explanations": [],
                     "resource_items": [
+                        {
+                            "full_text": "The Interactive Way To Go - Interactive Beginner Tutorial · 42436f5",
+                            "links": [
+                                {
+                                    "name": "42436f5",
+                                    "url": "https://github.com/fmhy/edit/commit/42436f5c4213ea171486ad2b327b7185f113b8e1#diff-746b6166ea508f55865eb08106648e1232da9268205e87f0578d081d8d18373dL1117"
+                                }
+                            ]
+                        },
                         {
                             "full_text": "Teoria - Music Theory Learning · 9119963",
                             "links": [
@@ -239180,15 +239196,6 @@
                             ]
                         },
                         {
-                            "full_text": "Native HLS - Allows HLS & MPEG-Dash native playback · c850011",
-                            "links": [
-                                {
-                                    "name": "c850011",
-                                    "url": "https://github.com/fmhy/edit/commit/c85001129c0fbc8e051188f733da796762fad5a6#diff-b64a22c87e29bacceea9082dfa1587bbb47711c33d8a8e8e392c28aa8ff36be0L756"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "⁠Pinterest Power Menu - Pinterest Improvement Script · c5b3faa",
                             "links": [
                                 {
@@ -239359,24 +239366,6 @@
                     "level": "h3",
                     "text_explanations": [],
                     "resource_items": [
-                        {
-                            "full_text": "mentalillnessmouse - Mental Health Resources · bbcc729",
-                            "links": [
-                                {
-                                    "name": "bbcc729",
-                                    "url": "https://github.com/fmhy/edit/commit/bbcc72965ffd2b1067630f4334a37cdd3c9578d0#diff-06cdd5e1cf37350ee983e13a4661be168e6a4c0244540e78e4c750072eb85f1fL779"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Nomie - Wellbeing Apps / Journals · bbcc729",
-                            "links": [
-                                {
-                                    "name": "bbcc729",
-                                    "url": "https://github.com/fmhy/edit/commit/bbcc72965ffd2b1067630f4334a37cdd3c9578d0#diff-06cdd5e1cf37350ee983e13a4661be168e6a4c0244540e78e4c750072eb85f1fL785"
-                                }
-                            ]
-                        },
                         {
                             "full_text": "Unconsenting Media - Find SFW Movies · 9e19368",
                             "links": [
@@ -239608,6 +239597,15 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
+                            "full_text": "MainPortal66 · f449c67",
+                            "links": [
+                                {
+                                    "name": "f449c67",
+                                    "url": "https://github.com/fmhy/edit/commit/f449c6795dc86c291c2d625fea195397ab493c34#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL586"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "Cinevid - / Status · 9119963",
                             "links": [
                                 {
@@ -239804,15 +239802,6 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Kazora - Sub / Dub / Auto-Next / Discord · fc77488",
-                            "links": [
-                                {
-                                    "name": "fc77488",
-                                    "url": "https://github.com/fmhy/edit/commit/fc77488d3f9bdee4d952a72e5a870e78890e46a6#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL322"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Silent Hall of Fame - Silent Films / Rare Films · 9e19368",
                             "links": [
                                 {
@@ -239890,11 +239879,11 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
-                            "full_text": "SoapGo - 1080p · fc77488",
+                            "full_text": "Q62 - 1080p / Dual Audio / Popup + Redirect Free · b064154",
                             "links": [
                                 {
-                                    "name": "fc77488",
-                                    "url": "https://github.com/fmhy/edit/commit/fc77488d3f9bdee4d952a72e5a870e78890e46a6#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL119"
+                                    "name": "b064154",
+                                    "url": "https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL143"
                                 }
                             ]
                         },
@@ -239949,24 +239938,6 @@
                                 {
                                     "name": "ce8a8d7",
                                     "url": "https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL168"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Anixtv - 11 Sources / Popup + Redirect Free / Discord · fc77488",
-                            "links": [
-                                {
-                                    "name": "fc77488",
-                                    "url": "https://github.com/fmhy/edit/commit/fc77488d3f9bdee4d952a72e5a870e78890e46a6#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL145"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "WatchSeries - 8 Sources / Ad-Toggle / Mirrors · fc77488",
-                            "links": [
-                                {
-                                    "name": "fc77488",
-                                    "url": "https://github.com/fmhy/edit/commit/fc77488d3f9bdee4d952a72e5a870e78890e46a6#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL157"
                                 }
                             ]
                         },
@@ -240185,6 +240156,22 @@
                     ]
                 },
                 {
+                    "heading": "Tracking / Databases",
+                    "level": "h3",
+                    "text_explanations": [],
+                    "resource_items": [
+                        {
+                            "full_text": "⁠Midloop - Get Album Release Updates · 42436f5",
+                            "links": [
+                                {
+                                    "name": "42436f5",
+                                    "url": "https://github.com/fmhy/edit/commit/42436f5c4213ea171486ad2b327b7185f113b8e1#diff-a8c7bad18f39342e1e7f8a3c2c3b35b17c4bd1d98c1bea6b67af92f85ed26892L698"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
                     "heading": "Non-English",
                     "level": "h2",
                     "text_explanations": [],
@@ -240387,15 +240374,6 @@
                                     "url": "https://github.com/fmhy/edit/commit/edec9cd231035591c5d68965a221ab8872fc368c#diff-6eea4919f81ab0504b7334ce05d6ae08bf3fb4332847bb15871e37b4b05bcf03L1652"
                                 }
                             ]
-                        },
-                        {
-                            "full_text": "Kral Bozguncu - Talk and watch football. · fc77488",
-                            "links": [
-                                {
-                                    "name": "fc77488",
-                                    "url": "https://github.com/fmhy/edit/commit/fc77488d3f9bdee4d952a72e5a870e78890e46a6#diff-6eea4919f81ab0504b7334ce05d6ae08bf3fb4332847bb15871e37b4b05bcf03L1671"
-                                }
-                            ]
                         }
                     ]
                 },
@@ -240404,6 +240382,15 @@
                     "level": "h3",
                     "text_explanations": [],
                     "resource_items": [
+                        {
+                            "full_text": "MuaThongMinh - E-commerce Price Tracker · b064154",
+                            "links": [
+                                {
+                                    "name": "b064154",
+                                    "url": "https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de#diff-6eea4919f81ab0504b7334ce05d6ae08bf3fb4332847bb15871e37b4b05bcf03L1762"
+                                }
+                            ]
+                        },
                         {
                             "full_text": "Unity_Cheat_Sheet - Unity Game Engine Cheat Sheet · 450c6b3",
                             "links": [
@@ -240459,15 +240446,6 @@
                                 {
                                     "name": "9e19368",
                                     "url": "https://github.com/fmhy/edit/commit/9e19368dc2839eef74be9766f641041fd226835a#diff-9480ab175ff35e9dd52bbb9315abc844fd57affb9bd39f958ea64f963c5a56c1L19"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "fmhy.vercel.app - Original Style · fc77488",
-                            "links": [
-                                {
-                                    "name": "fc77488",
-                                    "url": "https://github.com/fmhy/edit/commit/fc77488d3f9bdee4d952a72e5a870e78890e46a6#diff-9480ab175ff35e9dd52bbb9315abc844fd57affb9bd39f958ea64f963c5a56c1L30"
                                 }
                             ]
                         }
@@ -240711,6 +240689,15 @@
                                     "url": "https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b#diff-b35ef55ca61a4c86623997efc3296e00f7eae488e1cd3409d4645c8f8d355cf5L57"
                                 }
                             ]
+                        },
+                        {
+                            "full_text": "MacroRecorder - / Windows, macOS · 42436f5",
+                            "links": [
+                                {
+                                    "name": "42436f5",
+                                    "url": "https://github.com/fmhy/edit/commit/42436f5c4213ea171486ad2b327b7185f113b8e1#diff-b35ef55ca61a4c86623997efc3296e00f7eae488e1cd3409d4645c8f8d355cf5L94"
+                                }
+                            ]
                         }
                     ]
                 },
@@ -240731,22 +240718,6 @@
                                 {
                                     "name": "1562f5e",
                                     "url": "https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472#diff-22677cf783b082896ee54428761a2137c7e8e2b6385dee44f986c2f72194e222L481"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "heading": "Text Editors",
-                    "level": "h3",
-                    "text_explanations": [],
-                    "resource_items": [
-                        {
-                            "full_text": "Manuskript - Writing Organizer / Planner · fc77488",
-                            "links": [
-                                {
-                                    "name": "fc77488",
-                                    "url": "https://github.com/fmhy/edit/commit/fc77488d3f9bdee4d952a72e5a870e78890e46a6#diff-22677cf783b082896ee54428761a2137c7e8e2b6385dee44f986c2f72194e222L386"
                                 }
                             ]
                         }
@@ -240785,15 +240756,6 @@
                                 {
                                     "name": "ce8a8d7",
                                     "url": "https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6#diff-0a2b098c65369f9d8199ca389cf876db0e18de3d9c02a5ad677cd806c2a3ac85L90"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "⁠Magnet.diy - 2.5GB · fc77488",
-                            "links": [
-                                {
-                                    "name": "fc77488",
-                                    "url": "https://github.com/fmhy/edit/commit/fc77488d3f9bdee4d952a72e5a870e78890e46a6#diff-0a2b098c65369f9d8199ca389cf876db0e18de3d9c02a5ad677cd806c2a3ac85L128"
                                 }
                             ]
                         }
@@ -242415,7 +242377,7 @@
                     "heading": "SMS Verification Sites",
                     "level": "h2",
                     "text_explanations": [
-                        "TemporaryNumber,TextNow,GetFreeSMSNUmber,Receive SMS Live,Smser,Receive SMS Online,temporary-phone-number,storytrain,Temp Number,receive-smss,receive-sms-free,quackr,smsnator,anonymsms,receivesmsonline,7sim,yunjiema,yunduanxin,free-sms-receive,receivefreesms,smspinverify,receivefreesms.net,smspool,⁠eSIM Plus,receivesms,PVAPins,⁠OnlineSim,⁠ReceiveSMSFast,Receive-SMS,⁠Verify SMS,⁠TempSMSOnline,SMSReceiveFree,⁠Sanalonay,⁠Text Verification,⁠Online Sim,⁠FreePhone,⁠FreeReceiveSMS,ZUSMS,PVAcodes,Anosim,⁠Receive SMS,⁠Online Sim,⁠GetSMS,⁠DogeSMS,indiannumber,⁠SMSS,⁠Cloakmobile,⁠asms"
+                        "⁠Google Voice,TemporaryNumber,TextNow,GetFreeSMSNUmber,Receive SMS Live,Smser,Receive SMS Online,temporary-phone-number,storytrain,Temp Number,receive-smss,receive-sms-free,quackr,smsnator,anonymsms,receivesmsonline,7sim,yunjiema,yunduanxin,free-sms-receive,receivefreesms,smspinverify,receivefreesms.net,smspool,⁠eSIM Plus,receivesms,PVAPins,⁠OnlineSim,⁠ReceiveSMSFast,Receive-SMS,⁠Verify SMS,⁠TempSMSOnline,SMSReceiveFree,⁠Sanalonay,⁠Text Verification,⁠Online Sim,⁠FreePhone,⁠FreeReceiveSMS,ZUSMS,PVAcodes,Anosim,⁠Receive SMS,⁠Online Sim,⁠GetSMS,⁠DogeSMS,indiannumber,⁠SMSS,⁠Cloakmobile,⁠asms"
                     ],
                     "resource_items": [
                         {
@@ -242464,6 +242426,19 @@
                                 {
                                     "name": "⁠SMSOnline",
                                     "url": "https://www.smsonline.cloud/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠TextPlus New or ⁠Talkatone New - SMS Verification Mobile Apps",
+                            "links": [
+                                {
+                                    "name": "⁠TextPlus",
+                                    "url": "https://textplus.com/en/"
+                                },
+                                {
+                                    "name": "⁠Talkatone",
+                                    "url": "https://www.talkatone.com/"
                                 }
                             ]
                         }
