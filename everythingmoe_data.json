@@ -1256,6 +1256,40 @@
           }
         },
         {
+          "id": "kototv",
+          "title": "KotoTV",
+          "link": "https://kototv.to/",
+          "icon": "https://static.everythingmoe.com/icons/kototv.png",
+          "tags": [
+            "Self-host",
+            "Soft-sub",
+            "Hard-sub"
+          ],
+          "rank": 28,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Reupload Anikoto videos",
+              "Fast stream"
+            ],
+            "negatives": [
+              "Sometimes broken"
+            ],
+            "altlinks": [
+              {
+                "name": "other sites",
+                "url": "https://hianime.help/"
+              }
+            ],
+            "info": "note: unrelated with original <a href=\"/s/anikoto\">Anikoto</a>. Possible it's just proxies, but more likely it's reuploaded.",
+            "domains": "hls.hiasian.to"
+          }
+        },
+        {
           "id": "animestreamio",
           "title": "AniHQ",
           "link": "https://anihq.cc/home/",
@@ -1267,7 +1301,7 @@
             "Hard-sub",
             "Soft-sub"
           ],
-          "rank": 28,
+          "rank": 29,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1315,7 +1349,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 29,
+          "rank": 30,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1364,7 +1398,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 30,
+          "rank": 31,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1399,7 +1433,7 @@
             "Soft-sub",
             "new"
           ],
-          "rank": 31,
+          "rank": 32,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1415,39 +1449,6 @@
             ],
             "info": "note: Reupload anikoto videos, slowly replacing it with their own",
             "domains": "animepapa.cyou#also related with AnimeX & Vumeto"
-          }
-        },
-        {
-          "id": "kototv",
-          "title": "KotoTV",
-          "link": "https://kototv.to/",
-          "icon": "https://static.everythingmoe.com/icons/kototv.png",
-          "tags": [
-            "Self-host",
-            "Soft-sub",
-            "Hard-sub"
-          ],
-          "rank": 32,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Reupload Anikoto videos"
-            ],
-            "negatives": [
-              "New site"
-            ],
-            "altlinks": [
-              {
-                "name": "other sites",
-                "url": "https://hianime.help/"
-              }
-            ],
-            "info": "note: unrelated with original <a href=\"/s/anikoto\">Anikoto</a>. Possible it's just proxies, but more likely it's reuploaded.",
-            "domains": "hls.hiasian.to"
           }
         },
         {
@@ -3287,6 +3288,10 @@
               {
                 "name": "YORU",
                 "url": "https://yoru.quest/home"
+              },
+              {
+                "name": "AMStream",
+                "url": "https://www.amstream.site/"
               }
             ],
             "info": "note: each made by different people, uses third party embed.",
@@ -12382,15 +12387,16 @@
         },
         {
           "id": "freemanhwanet",
-          "title": "FreeManhwa",
-          "link": "https://freemanhwa.net/",
+          "title": "OniManga",
+          "link": "https://onimanga.top/",
           "icon": "https://static.everythingmoe.com/icons/freemanhwa.png",
           "tags": [
-            "Mostly Scans"
+            "Mostly Scans",
+            "nsfw"
           ],
           "rank": 64,
           "is_licensed": false,
-          "is_nsfw": false,
+          "is_nsfw": true,
           "has_details": true,
           "status": "active",
           "section": "manhwa",
@@ -12400,6 +12406,12 @@
             ],
             "negatives": [
               "Very small library"
+            ],
+            "altlinks": [
+              {
+                "name": "FreeManhwa",
+                "url": "https://freemanhwa.net/"
+              }
             ],
             "info": "site is fast. ui is decent. Basic reader features."
           }
@@ -28546,12 +28558,28 @@
           }
         },
         {
+          "id": "paimonmoe",
+          "title": "Paimon.moe",
+          "link": "https://paimon.moe/",
+          "icon": "https://static.everythingmoe.com/icons/paimon.png",
+          "tags": [],
+          "rank": 14,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "gacha",
+          "details": {
+            "info": "Genshin Impact companion tools. Ascension calculator, todo list, and a wish counter"
+          }
+        },
+        {
           "id": "appsample",
           "title": "Genshin Interactive Map",
           "link": "https://genshin-impact-map.appsample.com/",
           "icon": "https://static.everythingmoe.com/icons/genshin.png",
           "tags": [],
-          "rank": 14,
+          "rank": 15,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -28577,7 +28605,7 @@
           "link": "https://gongeo.us/",
           "icon": "https://static.everythingmoe.com/icons/gongeous.png",
           "tags": [],
-          "rank": 15,
+          "rank": 16,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -28593,7 +28621,7 @@
           "link": "https://ennead.cc/projects",
           "icon": "https://static.everythingmoe.com/icons/ennead.png",
           "tags": [],
-          "rank": 16,
+          "rank": 17,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -28609,7 +28637,7 @@
           "link": "https://akasha.cv/",
           "icon": "https://static.everythingmoe.com/icons/akasha.png",
           "tags": [],
-          "rank": 17,
+          "rank": 18,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -28625,7 +28653,7 @@
           "link": "https://mygachalist.com/",
           "icon": "https://static.everythingmoe.com/icons/mygachalist.png",
           "tags": [],
-          "rank": 18,
+          "rank": 19,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -28641,7 +28669,7 @@
           "link": "https://twintaillauncher.app/",
           "icon": "https://static.everythingmoe.com/icons/twintaillauncher.png",
           "tags": [],
-          "rank": 19,
+          "rank": 20,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -28663,7 +28691,7 @@
           "link": "https://collapselauncher.com/",
           "icon": "https://static.everythingmoe.com/icons/collapselauncher.png",
           "tags": [],
-          "rank": 20,
+          "rank": 21,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -28685,7 +28713,7 @@
           "link": "https://launcher.moe/",
           "icon": "https://static.everythingmoe.com/icons/default.png",
           "tags": [],
-          "rank": 21,
+          "rank": 22,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -42670,6 +42698,40 @@
         ]
       }
     },
+    "kototv": {
+      "id": "kototv",
+      "title": "KotoTV",
+      "link": "https://kototv.to/",
+      "icon": "https://static.everythingmoe.com/icons/kototv.png",
+      "tags": [
+        "Self-host",
+        "Soft-sub",
+        "Hard-sub"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Reupload Anikoto videos",
+          "Fast stream"
+        ],
+        "negatives": [
+          "Sometimes broken"
+        ],
+        "altlinks": [
+          {
+            "name": "other sites",
+            "url": "https://hianime.help/"
+          }
+        ],
+        "info": "note: unrelated with original <a href=\"/s/anikoto\">Anikoto</a>. Possible it's just proxies, but more likely it's reuploaded.",
+        "domains": "hls.hiasian.to"
+      }
+    },
     "animestreamio": {
       "id": "animestreamio",
       "title": "AniHQ",
@@ -42830,39 +42892,6 @@
         ],
         "info": "note: Reupload anikoto videos, slowly replacing it with their own",
         "domains": "animepapa.cyou#also related with AnimeX & Vumeto"
-      }
-    },
-    "kototv": {
-      "id": "kototv",
-      "title": "KotoTV",
-      "link": "https://kototv.to/",
-      "icon": "https://static.everythingmoe.com/icons/kototv.png",
-      "tags": [
-        "Self-host",
-        "Soft-sub",
-        "Hard-sub"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Reupload Anikoto videos"
-        ],
-        "negatives": [
-          "New site"
-        ],
-        "altlinks": [
-          {
-            "name": "other sites",
-            "url": "https://hianime.help/"
-          }
-        ],
-        "info": "note: unrelated with original <a href=\"/s/anikoto\">Anikoto</a>. Possible it's just proxies, but more likely it's reuploaded.",
-        "domains": "hls.hiasian.to"
       }
     },
     "anidap": {
@@ -44702,6 +44731,10 @@
           {
             "name": "YORU",
             "url": "https://yoru.quest/home"
+          },
+          {
+            "name": "AMStream",
+            "url": "https://www.amstream.site/"
           }
         ],
         "info": "note: each made by different people, uses third party embed.",
@@ -53752,14 +53785,15 @@
     },
     "freemanhwanet": {
       "id": "freemanhwanet",
-      "title": "FreeManhwa",
-      "link": "https://freemanhwa.net/",
+      "title": "OniManga",
+      "link": "https://onimanga.top/",
       "icon": "https://static.everythingmoe.com/icons/freemanhwa.png",
       "tags": [
-        "Mostly Scans"
+        "Mostly Scans",
+        "nsfw"
       ],
       "is_licensed": false,
-      "is_nsfw": false,
+      "is_nsfw": true,
       "status": "active",
       "sections": [
         "manhwa"
@@ -53770,6 +53804,12 @@
         ],
         "negatives": [
           "Very small library"
+        ],
+        "altlinks": [
+          {
+            "name": "FreeManhwa",
+            "url": "https://freemanhwa.net/"
+          }
         ],
         "info": "site is fast. ui is decent. Basic reader features."
       }
@@ -69760,6 +69800,22 @@
       ],
       "details": {
         "info": "Subreddit for gacha gaming, also list of other related subreddit."
+      }
+    },
+    "paimonmoe": {
+      "id": "paimonmoe",
+      "title": "Paimon.moe",
+      "link": "https://paimon.moe/",
+      "icon": "https://static.everythingmoe.com/icons/paimon.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "gacha"
+      ],
+      "details": {
+        "info": "Genshin Impact companion tools. Ascension calculator, todo list, and a wish counter"
       }
     },
     "appsample": {
