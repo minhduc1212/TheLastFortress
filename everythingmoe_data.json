@@ -1923,6 +1923,10 @@
               {
                 "name": "aniwatchtv.ws",
                 "url": "https://aniwatchtv.ws/home"
+              },
+              {
+                "name": "API",
+                "url": "https://zokoanime.video/"
               }
             ],
             "ex-altlinks": [
@@ -1931,7 +1935,7 @@
                 "url": "https://zokoanime.video/"
               }
             ],
-            "info": "note: unrelated with original <a href=\"/s/Aniwatch\">HiAnime</a>."
+            "info": "note: Also known as ZokoAnime. Unrelated with original <a href=\"/s/Aniwatch\">HiAnime</a>."
           }
         },
         {
@@ -2942,6 +2946,40 @@
           }
         },
         {
+          "id": "animefoxto",
+          "title": "AnimeFox",
+          "link": "https://animefox.to/home",
+          "icon": "https://static.everythingmoe.com/icons/animefoxto.png",
+          "tags": [
+            "mult"
+          ],
+          "rank": 79,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Multiple source options"
+            ],
+            "negatives": [
+              "Most of the content depends on the websites it scrapes"
+            ],
+            "info": "note: Also self host some anime",
+            "altlinks": [
+              {
+                "name": ".lol",
+                "url": "https://animefox.lol/home"
+              },
+              {
+                "name": "mirrors",
+                "url": "https://animefox.me/"
+              }
+            ]
+          }
+        },
+        {
           "id": "kyren",
           "title": "Kyren",
           "link": "https://kyren.moe/",
@@ -2952,7 +2990,7 @@
             "Hard-sub",
             "mult"
           ],
-          "rank": 79,
+          "rank": 80,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2978,7 +3016,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 80,
+          "rank": 81,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3004,7 +3042,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 81,
+          "rank": 82,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3031,7 +3069,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 82,
+          "rank": 83,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3055,7 +3093,7 @@
           "tags": [
             "Self-host"
           ],
-          "rank": 83,
+          "rank": 84,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3128,7 +3166,7 @@
             "Soft-sub",
             "licensed"
           ],
-          "rank": 84,
+          "rank": 85,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -3157,7 +3195,7 @@
             "Soft-sub",
             "licensed"
           ],
-          "rank": 85,
+          "rank": 86,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -3186,7 +3224,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 86,
+          "rank": 87,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3323,7 +3361,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 87,
+          "rank": 88,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3350,7 +3388,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 88,
+          "rank": 89,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3375,7 +3413,7 @@
             "Soft-sub",
             "koto"
           ],
-          "rank": 89,
+          "rank": 90,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3498,7 +3536,7 @@
             "Hard-sub",
             "mult"
           ],
-          "rank": 90,
+          "rank": 91,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3525,7 +3563,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 91,
+          "rank": 92,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3552,7 +3590,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 92,
+          "rank": 93,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3578,7 +3616,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 93,
+          "rank": 94,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3601,7 +3639,7 @@
           "tags": [
             "mult"
           ],
-          "rank": 94,
+          "rank": 95,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3626,7 +3664,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 95,
+          "rank": 96,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3658,7 +3696,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 96,
+          "rank": 97,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3683,7 +3721,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 97,
+          "rank": 98,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3730,7 +3768,7 @@
             "Hard-sub",
             "koto"
           ],
-          "rank": 98,
+          "rank": 99,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3786,7 +3824,7 @@
             "Soft-sub",
             "licensed"
           ],
-          "rank": 99,
+          "rank": 100,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -3812,7 +3850,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 100,
+          "rank": 101,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3839,7 +3877,7 @@
             "Hard-sub",
             "mult"
           ],
-          "rank": 101,
+          "rank": 102,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3873,7 +3911,7 @@
             "Soft-sub",
             "koto"
           ],
-          "rank": 102,
+          "rank": 103,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3914,7 +3952,7 @@
             "Soft-sub",
             "koto"
           ],
-          "rank": 103,
+          "rank": 104,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3949,7 +3987,7 @@
           "link": "https://toonplay.in/",
           "icon": "https://static.everythingmoe.com/icons/toonplay.png",
           "tags": [],
-          "rank": 104,
+          "rank": 105,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -3975,7 +4013,7 @@
             "Self-host",
             "Soft-sub"
           ],
-          "rank": 105,
+          "rank": 106,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4003,7 +4041,7 @@
             "Scraper",
             "Hard-sub"
           ],
-          "rank": 106,
+          "rank": 107,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4037,7 +4075,7 @@
           "link": "https://watchanimeworld.one/",
           "icon": "https://static.everythingmoe.com/icons/animeworldin.png",
           "tags": [],
-          "rank": 107,
+          "rank": 108,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4114,7 +4152,7 @@
           "link": "https://animedekho.tv/home",
           "icon": "https://static.everythingmoe.com/icons/animedekho.png",
           "tags": [],
-          "rank": 108,
+          "rank": 109,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4185,7 +4223,7 @@
             "Third-party",
             "Soft-sub"
           ],
-          "rank": 109,
+          "rank": 110,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -11670,7 +11708,7 @@
         {
           "id": "blacktoon",
           "title": "Blacktoon",
-          "link": "https://url.blacktoonclub.com/",
+          "link": "https://blackurls.com/",
           "icon": "https://static.everythingmoe.com/icons/blacktoon.png",
           "tags": [
             "Raws",
@@ -11689,12 +11727,16 @@
             ],
             "altlinks": [
               {
+                "name": "blacktoonclub",
+                "url": "https://blacktoonclub.com/"
+              },
+              {
                 "name": "telegram",
                 "url": "https://t.me/s/blacktoonlink"
               },
               {
-                "name": "571",
-                "url": "https://blacktoon571.com/"
+                "name": "573",
+                "url": "https://001.blacktoon573.com/"
               }
             ],
             "ex-altlinks": [
@@ -24649,7 +24691,7 @@
           "section": "database",
           "details": {
             "positives": [
-              "Anime Tracker + Database",
+              "Anime, Manga, LN Tracker + DB",
               "Nice API"
             ],
             "negatives": [
@@ -28595,6 +28637,10 @@
               {
                 "name": "Honkai Star Rail",
                 "url": "https://star-rail-map.appsample.com/"
+              },
+              {
+                "name": "other maps",
+                "url": "https://www.appsample.com/"
               }
             ]
           }
@@ -43366,6 +43412,10 @@
           {
             "name": "aniwatchtv.ws",
             "url": "https://aniwatchtv.ws/home"
+          },
+          {
+            "name": "API",
+            "url": "https://zokoanime.video/"
           }
         ],
         "ex-altlinks": [
@@ -43374,7 +43424,7 @@
             "url": "https://zokoanime.video/"
           }
         ],
-        "info": "note: unrelated with original <a href=\"/s/Aniwatch\">HiAnime</a>."
+        "info": "note: Also known as ZokoAnime. Unrelated with original <a href=\"/s/Aniwatch\">HiAnime</a>."
       }
     },
     "databasegdriveplayer": {
@@ -44381,6 +44431,40 @@
         ],
         "negatives": [
           "Content depends on the websites it scrapes"
+        ]
+      }
+    },
+    "animefoxto": {
+      "id": "animefoxto",
+      "title": "AnimeFox",
+      "link": "https://animefox.to/home",
+      "icon": "https://static.everythingmoe.com/icons/animefoxto.png",
+      "tags": [
+        "mult"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Multiple source options"
+        ],
+        "negatives": [
+          "Most of the content depends on the websites it scrapes"
+        ],
+        "info": "note: Also self host some anime",
+        "altlinks": [
+          {
+            "name": ".lol",
+            "url": "https://animefox.lol/home"
+          },
+          {
+            "name": "mirrors",
+            "url": "https://animefox.me/"
+          }
         ]
       }
     },
@@ -53068,7 +53152,7 @@
     "blacktoon": {
       "id": "blacktoon",
       "title": "Blacktoon",
-      "link": "https://url.blacktoonclub.com/",
+      "link": "https://blackurls.com/",
       "icon": "https://static.everythingmoe.com/icons/blacktoon.png",
       "tags": [
         "Raws",
@@ -53087,12 +53171,16 @@
         ],
         "altlinks": [
           {
+            "name": "blacktoonclub",
+            "url": "https://blacktoonclub.com/"
+          },
+          {
             "name": "telegram",
             "url": "https://t.me/s/blacktoonlink"
           },
           {
-            "name": "571",
-            "url": "https://blacktoon571.com/"
+            "name": "573",
+            "url": "https://001.blacktoon573.com/"
           }
         ],
         "ex-altlinks": [
@@ -65975,7 +66063,7 @@
       ],
       "details": {
         "positives": [
-          "Anime Tracker + Database",
+          "Anime, Manga, LN Tracker + DB",
           "Nice API"
         ],
         "negatives": [
@@ -69840,6 +69928,10 @@
           {
             "name": "Honkai Star Rail",
             "url": "https://star-rail-map.appsample.com/"
+          },
+          {
+            "name": "other maps",
+            "url": "https://www.appsample.com/"
           }
         ]
       }
