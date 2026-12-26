@@ -58,9 +58,9 @@
         },
         {
           "id": "anikoto",
-          "title": "AniKoto",
-          "link": "https://anikototv.bz/home",
-          "icon": "https://static.everythingmoe.com/icons/animoe.png",
+          "title": "Aniyan",
+          "link": "https://aniyan.to/home",
+          "icon": "https://static.everythingmoe.com/icons/aniyan.png",
           "tags": [
             "Self-host",
             "Modern interface",
@@ -84,15 +84,11 @@
             "negatives": [
               "Bad ads"
             ],
-            "info": "note: it has many alt domain and brand names. Older library from hianime, slowly replacing it with their own.",
+            "info": "note: it has many alt domain and brand names. Also known as AniKoto. Older library from hianime, slowly replacing it with their own.",
             "altlinks": [
               {
-                "name": "mirrors",
-                "url": "https://anikoto.site/"
-              },
-              {
-                "name": "Aniyan",
-                "url": "https://aniyan.to/home"
+                "name": "AniKoto",
+                "url": "https://anikototv.bz/home"
               },
               {
                 "name": "Anichi",
@@ -847,8 +843,7 @@
             "Scraper",
             "Self-host",
             "Modern interface",
-            "Soft-sub",
-            "NEW"
+            "Soft-sub"
           ],
           "rank": 17,
           "is_licensed": false,
@@ -987,7 +982,7 @@
           "tags": [
             "Self-host",
             "Soft-sub",
-            "new"
+            "NEW"
           ],
           "rank": 21,
           "is_licensed": false,
@@ -997,14 +992,13 @@
           "section": "anime",
           "details": {
             "positives": [
-              "Self hosted server",
               "Large library",
               "Soft subtitles (multi language supported)",
-              "Reliable stream"
+              "Reliable & fast stream"
             ],
             "negatives": [
-              "No recently airing anime yet",
-              "Relatively new"
+              "Relatively new",
+              "Basic subtitle formatting"
             ],
             "altlinks": [
               {
@@ -1028,7 +1022,7 @@
                 "url": "https://9anime.news/"
               }
             ],
-            "info": "note: Unrelated with any other brand used.",
+            "info": "note: Unrelated with any other brand used. Reupload videos from other websites, mostly anikoto.",
             "domains": "xanivsrc10.org"
           }
         },
@@ -1133,6 +1127,34 @@
           }
         },
         {
+          "id": "anichan",
+          "title": "AniChan",
+          "link": "https://anichan.to/",
+          "icon": "https://static.everythingmoe.com/icons/anichan.png",
+          "tags": [
+            "Self-host",
+            "Modern interface",
+            "Soft-sub",
+            "new"
+          ],
+          "rank": 24,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Multiple sources options",
+              "Very large library"
+            ],
+            "negatives": [
+              "Relatively new site"
+            ],
+            "info": "note: Self-hosted but also provide scraper server options."
+          }
+        },
+        {
           "id": "AnimeHeaven",
           "title": "AnimeHeaven",
           "link": "https://animeheaven.me/",
@@ -1142,7 +1164,7 @@
             "Easy download",
             "Hard-sub"
           ],
-          "rank": 24,
+          "rank": 25,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1171,7 +1193,7 @@
             "Soft-sub",
             "koto"
           ],
-          "rank": 25,
+          "rank": 26,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1200,7 +1222,7 @@
             "Dub friendly",
             "Hard-sub"
           ],
-          "rank": 26,
+          "rank": 27,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1231,7 +1253,7 @@
             "Soft-sub",
             "Easy download"
           ],
-          "rank": 27,
+          "rank": 28,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1265,7 +1287,7 @@
             "Soft-sub",
             "Hard-sub"
           ],
-          "rank": 28,
+          "rank": 29,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1301,7 +1323,7 @@
             "Hard-sub",
             "Soft-sub"
           ],
-          "rank": 29,
+          "rank": 30,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1349,7 +1371,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 30,
+          "rank": 31,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1398,7 +1420,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 31,
+          "rank": 32,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1433,7 +1455,7 @@
             "Soft-sub",
             "new"
           ],
-          "rank": 32,
+          "rank": 33,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1461,7 +1483,7 @@
             "Modern interface",
             "Soft-sub"
           ],
-          "rank": 33,
+          "rank": 34,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1488,7 +1510,7 @@
             "Dub friendly",
             "Hard-sub"
           ],
-          "rank": 34,
+          "rank": 35,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1525,7 +1547,7 @@
             "Soft-sub",
             "new"
           ],
-          "rank": 35,
+          "rank": 36,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1553,7 +1575,7 @@
             "Soft-sub",
             "new"
           ],
-          "rank": 36,
+          "rank": 37,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1578,33 +1600,6 @@
                 "url": "https://weebtube.cc/"
               }
             ]
-          }
-        },
-        {
-          "id": "anichan",
-          "title": "AniChan",
-          "link": "https://anichan.to/",
-          "icon": "https://static.everythingmoe.com/icons/anichan.png",
-          "tags": [
-            "Self-host",
-            "Modern interface",
-            "Soft-sub"
-          ],
-          "rank": 37,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Multiple sources options",
-              "Large library"
-            ],
-            "negatives": [
-              "Relatively new site"
-            ],
-            "info": "note: Reupload anikoto videos."
           }
         },
         {
@@ -2663,6 +2658,10 @@
               {
                 "name": "FlixNeox",
                 "url": "https://flixneox.ch"
+              },
+              {
+                "name": "dimi.lol",
+                "url": "https://dimi.lol/"
               }
             ],
             "info": "note: Each sites made by different people."
@@ -4069,6 +4068,38 @@
           }
         },
         {
+          "id": "showanime",
+          "title": "Showanime",
+          "link": "https://showanime.live/home",
+          "icon": "https://static.everythingmoe.com/icons/showanime.png",
+          "tags": [
+            "Scraper",
+            "Soft-sub",
+            "koto"
+          ],
+          "rank": 108,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "use Anikoto stream"
+            ],
+            "negatives": [
+              "Content depends on Anikoto"
+            ],
+            "ex-info": "note: Only some recent release proxy HiAnime.",
+            "ex-altlinks": [
+              {
+                "name": ".in",
+                "url": "https://showanime.in/"
+              }
+            ]
+          }
+        },
+        {
           "id": "animedunya",
           "title": "Anime-Dunya",
           "link": "https://anime-dunya.com/",
@@ -4077,7 +4108,7 @@
             "Self-host",
             "Soft-sub"
           ],
-          "rank": 108,
+          "rank": 109,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4105,7 +4136,7 @@
             "Scraper",
             "Hard-sub"
           ],
-          "rank": 109,
+          "rank": 110,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4139,7 +4170,7 @@
           "link": "https://watchanimeworld.one/",
           "icon": "https://static.everythingmoe.com/icons/animeworldin.png",
           "tags": [],
-          "rank": 110,
+          "rank": 111,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4216,7 +4247,7 @@
           "link": "https://animedekho.tv/home",
           "icon": "https://static.everythingmoe.com/icons/animedekho.png",
           "tags": [],
-          "rank": 111,
+          "rank": 112,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -4287,7 +4318,7 @@
             "Third-party",
             "Soft-sub"
           ],
-          "rank": 112,
+          "rank": 113,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34578,35 +34609,6 @@
           }
         },
         {
-          "id": "showanime",
-          "title": "Showanime",
-          "link": "https://showanime.in/",
-          "icon": "https://static.everythingmoe.com/icons/showanime.png",
-          "tags": [
-            "Scraper",
-            "Soft-sub",
-            "Hard-sub",
-            "hia"
-          ],
-          "rank": 157,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "graveyard",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Proxy HiAnime video",
-              "Reupload some to own server"
-            ],
-            "negatives": [
-              "Small library",
-              "Short track record"
-            ],
-            "info": "note: Only some recent release proxy HiAnime."
-          }
-        },
-        {
           "id": "aniwatchorglv",
           "title": "aniwatchorglv",
           "link": "https://aniwatch.org.lv/",
@@ -34616,7 +34618,7 @@
             "Soft-sub",
             "hia"
           ],
-          "rank": 158,
+          "rank": 157,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34665,7 +34667,7 @@
             "Self-host",
             "Hard-sub"
           ],
-          "rank": 159,
+          "rank": 158,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34692,7 +34694,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 160,
+          "rank": 159,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34720,7 +34722,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 161,
+          "rank": 160,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34745,7 +34747,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 162,
+          "rank": 161,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34772,7 +34774,7 @@
             "Third party",
             "Hard-sub"
           ],
-          "rank": 163,
+          "rank": 162,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34809,7 +34811,7 @@
           "link": "https://toonstream.vip/home/",
           "icon": "https://static.everythingmoe.com/icons/toonstreamday.png",
           "tags": [],
-          "rank": 164,
+          "rank": 163,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34840,7 +34842,7 @@
             "Third-party",
             "Hard-sub"
           ],
-          "rank": 165,
+          "rank": 164,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34865,7 +34867,7 @@
             "Dub friendly",
             "Hard-sub"
           ],
-          "rank": 166,
+          "rank": 165,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -34897,7 +34899,7 @@
           "link": "#comments",
           "icon": "https://static.everythingmoe.com/icons/9ani.png",
           "tags": [],
-          "rank": 167,
+          "rank": 166,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -41616,9 +41618,9 @@
     },
     "anikoto": {
       "id": "anikoto",
-      "title": "AniKoto",
-      "link": "https://anikototv.bz/home",
-      "icon": "https://static.everythingmoe.com/icons/animoe.png",
+      "title": "Aniyan",
+      "link": "https://aniyan.to/home",
+      "icon": "https://static.everythingmoe.com/icons/aniyan.png",
       "tags": [
         "Self-host",
         "Modern interface",
@@ -41642,15 +41644,11 @@
         "negatives": [
           "Bad ads"
         ],
-        "info": "note: it has many alt domain and brand names. Older library from hianime, slowly replacing it with their own.",
+        "info": "note: it has many alt domain and brand names. Also known as AniKoto. Older library from hianime, slowly replacing it with their own.",
         "altlinks": [
           {
-            "name": "mirrors",
-            "url": "https://anikoto.site/"
-          },
-          {
-            "name": "Aniyan",
-            "url": "https://aniyan.to/home"
+            "name": "AniKoto",
+            "url": "https://anikototv.bz/home"
           },
           {
             "name": "Anichi",
@@ -42405,8 +42403,7 @@
         "Scraper",
         "Self-host",
         "Modern interface",
-        "Soft-sub",
-        "NEW"
+        "Soft-sub"
       ],
       "is_licensed": false,
       "is_nsfw": false,
@@ -42545,7 +42542,7 @@
       "tags": [
         "Self-host",
         "Soft-sub",
-        "new"
+        "NEW"
       ],
       "is_licensed": false,
       "is_nsfw": false,
@@ -42555,14 +42552,13 @@
       ],
       "details": {
         "positives": [
-          "Self hosted server",
           "Large library",
           "Soft subtitles (multi language supported)",
-          "Reliable stream"
+          "Reliable & fast stream"
         ],
         "negatives": [
-          "No recently airing anime yet",
-          "Relatively new"
+          "Relatively new",
+          "Basic subtitle formatting"
         ],
         "altlinks": [
           {
@@ -42586,7 +42582,7 @@
             "url": "https://9anime.news/"
           }
         ],
-        "info": "note: Unrelated with any other brand used.",
+        "info": "note: Unrelated with any other brand used. Reupload videos from other websites, mostly anikoto.",
         "domains": "xanivsrc10.org"
       }
     },
@@ -42688,6 +42684,34 @@
           }
         ],
         "domains": "playeng.animeapps.top,nukitashith.top"
+      }
+    },
+    "anichan": {
+      "id": "anichan",
+      "title": "AniChan",
+      "link": "https://anichan.to/",
+      "icon": "https://static.everythingmoe.com/icons/anichan.png",
+      "tags": [
+        "Self-host",
+        "Modern interface",
+        "Soft-sub",
+        "new"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Multiple sources options",
+          "Very large library"
+        ],
+        "negatives": [
+          "Relatively new site"
+        ],
+        "info": "note: Self-hosted but also provide scraper server options."
       }
     },
     "AnimeHeaven": {
@@ -43136,33 +43160,6 @@
             "url": "https://weebtube.cc/"
           }
         ]
-      }
-    },
-    "anichan": {
-      "id": "anichan",
-      "title": "AniChan",
-      "link": "https://anichan.to/",
-      "icon": "https://static.everythingmoe.com/icons/anichan.png",
-      "tags": [
-        "Self-host",
-        "Modern interface",
-        "Soft-sub"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Multiple sources options",
-          "Large library"
-        ],
-        "negatives": [
-          "Relatively new site"
-        ],
-        "info": "note: Reupload anikoto videos."
       }
     },
     "anicore": {
@@ -44221,6 +44218,10 @@
           {
             "name": "FlixNeox",
             "url": "https://flixneox.ch"
+          },
+          {
+            "name": "dimi.lol",
+            "url": "https://dimi.lol/"
           }
         ],
         "info": "note: Each sites made by different people."
@@ -45624,6 +45625,38 @@
           "Relatively new"
         ],
         "info": "note: Default audio is Hindi"
+      }
+    },
+    "showanime": {
+      "id": "showanime",
+      "title": "Showanime",
+      "link": "https://showanime.live/home",
+      "icon": "https://static.everythingmoe.com/icons/showanime.png",
+      "tags": [
+        "Scraper",
+        "Soft-sub",
+        "koto"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "use Anikoto stream"
+        ],
+        "negatives": [
+          "Content depends on Anikoto"
+        ],
+        "ex-info": "note: Only some recent release proxy HiAnime.",
+        "ex-altlinks": [
+          {
+            "name": ".in",
+            "url": "https://showanime.in/"
+          }
+        ]
       }
     },
     "animedunya": {
@@ -75897,35 +75930,6 @@
           "Content depends on HiAnime",
           "Buggy website"
         ]
-      }
-    },
-    "showanime": {
-      "id": "showanime",
-      "title": "Showanime",
-      "link": "https://showanime.in/",
-      "icon": "https://static.everythingmoe.com/icons/showanime.png",
-      "tags": [
-        "Scraper",
-        "Soft-sub",
-        "Hard-sub",
-        "hia"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "graveyard",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Proxy HiAnime video",
-          "Reupload some to own server"
-        ],
-        "negatives": [
-          "Small library",
-          "Short track record"
-        ],
-        "info": "note: Only some recent release proxy HiAnime."
       }
     },
     "aniwatchorglv": {
