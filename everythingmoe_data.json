@@ -220,7 +220,7 @@
             "altlinks": [
               {
                 "name": "new ui",
-                "url": "https://www.miruro.cx/"
+                "url": "https://miruro.cx/"
               },
               {
                 "name": "anivault",
@@ -1446,34 +1446,6 @@
           }
         },
         {
-          "id": "hinatatv",
-          "title": "HinataTV",
-          "link": "https://hinatatv.site/",
-          "icon": "https://static.everythingmoe.com/icons/hinatatv.png",
-          "tags": [
-            "Self-host",
-            "Soft-sub",
-            "new"
-          ],
-          "rank": 33,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Large library",
-              "Nice interface"
-            ],
-            "negatives": [
-              "Very new site"
-            ],
-            "info": "note: Reupload anikoto videos, slowly replacing it with their own",
-            "domains": "animepapa.cyou#also related with AnimeX & Vumeto"
-          }
-        },
-        {
           "id": "anidap",
           "title": "Anidap",
           "link": "https://anidap.lol/home",
@@ -1483,7 +1455,7 @@
             "Modern interface",
             "Soft-sub"
           ],
-          "rank": 34,
+          "rank": 33,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1510,7 +1482,7 @@
             "Dub friendly",
             "Hard-sub"
           ],
-          "rank": 35,
+          "rank": 34,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1547,7 +1519,7 @@
             "Soft-sub",
             "new"
           ],
-          "rank": 36,
+          "rank": 35,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1575,7 +1547,7 @@
             "Soft-sub",
             "new"
           ],
-          "rank": 37,
+          "rank": 36,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1613,7 +1585,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 38,
+          "rank": 37,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1649,7 +1621,7 @@
             "Hard-sub",
             "mult"
           ],
-          "rank": 39,
+          "rank": 38,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1677,7 +1649,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 40,
+          "rank": 39,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -1693,6 +1665,34 @@
               "Videos depends on the websites it scrapes"
             ],
             "info": "note: Spiritual sucessor of <a href=\"/s/Animelon\">Animelon</a> (not related)"
+          }
+        },
+        {
+          "id": "hinatatv",
+          "title": "HinataTV",
+          "link": "https://hinatatv.site/",
+          "icon": "https://static.everythingmoe.com/icons/hinatatv.png",
+          "tags": [
+            "Self-host",
+            "Soft-sub",
+            "new"
+          ],
+          "rank": 40,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Large library",
+              "Nice interface"
+            ],
+            "negatives": [
+              "Very new site"
+            ],
+            "info": "note: Reupload anikoto videos, slowly replacing it with their own",
+            "domains": "animepapa.cyou#also related with AnimeX & Vumeto"
           }
         },
         {
@@ -2715,10 +2715,46 @@
               "Multiple source options"
             ],
             "negatives": [
-              "Sometimes slow / broken",
-              "New site"
+              "Content depends on the websites it scrapes"
             ],
             "ex-info": "note: Self-hosted but also provide third party embeds."
+          }
+        },
+        {
+          "id": "anixo",
+          "title": "AniXo",
+          "link": "https://anixo.live/home",
+          "icon": "https://static.everythingmoe.com/icons/anixo.png",
+          "tags": [
+            "Scraper",
+            "Soft-sub",
+            "mult"
+          ],
+          "rank": 71,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "anime",
+          "details": {
+            "positives": [
+              "Multiple source options"
+            ],
+            "negatives": [
+              "Most content depends on the websites it scrapes"
+            ],
+            "info": "note: Scraper but also self-host on some server",
+            "altlinks": [
+              {
+                "name": ".cfd",
+                "url": "https://anixo.cfd/home"
+              },
+              {
+                "name": ".online",
+                "url": "https://anixo.online/home"
+              }
+            ],
+            "domains": "anixo.buzz, vidcloud.sbs"
           }
         },
         {
@@ -2732,7 +2768,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 71,
+          "rank": 72,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2765,7 +2801,7 @@
             "Soft-sub",
             "mult"
           ],
-          "rank": 72,
+          "rank": 73,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -2778,43 +2814,6 @@
             "negatives": [
               "Content depends on the websites it scrapes"
             ]
-          }
-        },
-        {
-          "id": "anixo",
-          "title": "AniXo",
-          "link": "https://anixo.live/home",
-          "icon": "https://static.everythingmoe.com/icons/anixo.png",
-          "tags": [
-            "Scraper",
-            "Soft-sub",
-            "mult"
-          ],
-          "rank": 73,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "anime",
-          "details": {
-            "positives": [
-              "Multiple source options"
-            ],
-            "negatives": [
-              "Most content depends on the websites it scrapes"
-            ],
-            "ex-info": "note: Scraper but also self-host on some server",
-            "altlinks": [
-              {
-                "name": ".cfd",
-                "url": "https://anixo.cfd/home"
-              },
-              {
-                "name": ".online",
-                "url": "https://anixo.online/home"
-              }
-            ],
-            "domains": "anixo.buzz, vidcloud.sbs"
           }
         },
         {
@@ -3365,6 +3364,10 @@
               {
                 "name": "AMStream",
                 "url": "https://www.amstream.site/"
+              },
+              {
+                "name": "animeworld.stream",
+                "url": "https://www.animeworld.stream/"
               }
             ],
             "info": "note: each made by different people, uses third party embed.",
@@ -5837,6 +5840,30 @@
           }
         },
         {
+          "id": "hentailandtv",
+          "title": "HentaiLand.tv",
+          "link": "https://hentailand.tv/",
+          "icon": "https://static.everythingmoe.com/icons/hentailandtv.png",
+          "tags": [
+            "nsfw"
+          ],
+          "rank": 38,
+          "is_licensed": false,
+          "is_nsfw": true,
+          "has_details": true,
+          "status": "active",
+          "section": "hentai",
+          "details": {
+            "positives": [
+              "Large library"
+            ],
+            "negatives": [
+              "Bad ads",
+              "Relatively new"
+            ]
+          }
+        },
+        {
           "id": "hentaitubehd",
           "title": "HentaiTubeHD",
           "link": "https://hentaitubehd.com/",
@@ -5845,7 +5872,7 @@
             "nsfw",
             "mult"
           ],
-          "rank": 38,
+          "rank": 39,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5868,7 +5895,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 39,
+          "rank": 40,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5902,7 +5929,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 40,
+          "rank": 41,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5930,7 +5957,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 41,
+          "rank": 42,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5953,7 +5980,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 42,
+          "rank": 43,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5984,7 +6011,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 43,
+          "rank": 44,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6008,7 +6035,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 44,
+          "rank": 45,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6026,7 +6053,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 45,
+          "rank": 46,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6052,7 +6079,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 46,
+          "rank": 47,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6078,7 +6105,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 47,
+          "rank": 48,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6111,7 +6138,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 48,
+          "rank": 49,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6134,7 +6161,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 49,
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6157,7 +6184,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 50,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6187,7 +6214,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 51,
+          "rank": 52,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6209,7 +6236,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 52,
+          "rank": 53,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7480,6 +7507,28 @@
           }
         },
         {
+          "id": "hentaireadws",
+          "title": "HentaiRead.ws",
+          "link": "https://hentairead.ws/",
+          "icon": "https://static.everythingmoe.com/icons/hentaireadws.png",
+          "tags": [
+            "replace"
+          ],
+          "rank": 49,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "hentairead",
+          "details": {
+            "negatives": [
+              "Small library",
+              "New site"
+            ],
+            "info": "note: Not related with <a href=\"/s/hentairead\">hentairead</a>"
+          }
+        },
+        {
           "id": "mangamaniacs",
           "title": "Mangamaniacs",
           "link": "https://mangamaniacs.org/",
@@ -7487,7 +7536,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 49,
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7510,7 +7559,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 50,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7533,7 +7582,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 51,
+          "rank": 52,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7557,7 +7606,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 52,
+          "rank": 53,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7577,24 +7626,6 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 53,
-          "is_licensed": false,
-          "is_nsfw": true,
-          "has_details": true,
-          "status": "active",
-          "section": "hentairead",
-          "details": {
-            "info": "note: no review yet"
-          }
-        },
-        {
-          "id": "hentailand",
-          "title": "Hentailand",
-          "link": "https://hentailand.fun/",
-          "icon": "https://static.everythingmoe.com/icons/hentailand.png",
-          "tags": [
-            "nsfw"
-          ],
           "rank": 54,
           "is_licensed": false,
           "is_nsfw": true,
@@ -7602,10 +7633,7 @@
           "status": "active",
           "section": "hentairead",
           "details": {
-            "negatives": [
-              "Shortlink ads",
-              "Viewer using mega"
-            ]
+            "info": "note: no review yet"
           }
         },
         {
@@ -14567,6 +14595,31 @@
           }
         },
         {
+          "id": "inkserial",
+          "title": "Inkserial",
+          "link": "https://inkserial.live/",
+          "icon": "https://static.everythingmoe.com/icons/inkserial.png",
+          "tags": [
+            "MTL"
+          ],
+          "rank": 62,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "novel",
+          "details": {
+            "positives": [
+              "LLM translation"
+            ],
+            "negatives": [
+              "Machine Translation",
+              "Small library",
+              "Relatively new"
+            ]
+          }
+        },
+        {
           "id": "requiemtls",
           "title": "Requiem Translations",
           "link": "https://requiemtls.com/",
@@ -14574,7 +14627,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 62,
+          "rank": 63,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14595,7 +14648,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 63,
+          "rank": 64,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14619,7 +14672,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 64,
+          "rank": 65,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -17391,6 +17444,10 @@
                 "url": "https://github.com/Seguaz/Nekoyomi"
               },
               {
+                "name": "Fork 5",
+                "url": "https://github.com/SA-San49/Hikaru"
+              },
+              {
                 "name": "Anime Extensions",
                 "url": "https://everythingmoe.com/post/aniyomirepo.html"
               },
@@ -17970,6 +18027,56 @@
           }
         },
         {
+          "id": "dantotsu",
+          "title": "Dantotsu",
+          "link": "https://git.rebelonion.dev/rebelonion/Dantotsu/src/branch/dev",
+          "icon": "https://static.everythingmoe.com/icons/dantotsu.png",
+          "tags": [
+            "Android",
+            "Anime",
+            "Manga",
+            "Light Novel"
+          ],
+          "rank": 29,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Support both anime, manga, and novel",
+              "Many extension sources are available",
+              "Nice user interface",
+              "Open source"
+            ],
+            "negatives": [
+              "Android only",
+              "Need to install an extension to use",
+              "Extensions installed separately"
+            ],
+            "altlinks": [
+              {
+                "name": "Release",
+                "url": "https://github.com/itsmechinmoy/dantotsu-updater/releases/latest"
+              },
+              {
+                "name": "Fork",
+                "url": "https://github.com/AsrOfficialDev/ReDantotsu"
+              },
+              {
+                "name": "Anime Extensions",
+                "url": "https://everythingmoe.com/post/aniyomirepo.html"
+              },
+              {
+                "name": "Manga Extensions",
+                "url": "https://keiyoushi.github.io/"
+              }
+            ],
+            "info": "notes: This app use same extension as aniyomi, tachiyomi (mihon), and also lnreader. interface are similar with Saikou."
+          }
+        },
+        {
           "id": "zangetsu",
           "title": "Zangetsu",
           "link": "https://zangetsu.online/",
@@ -17982,7 +18089,7 @@
             "Manga",
             "Light Novel"
           ],
-          "rank": 29,
+          "rank": 30,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18027,7 +18134,7 @@
             "Android",
             "Light Novel"
           ],
-          "rank": 30,
+          "rank": 31,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18055,17 +18162,22 @@
           }
         },
         {
-          "id": "dantotsu",
-          "title": "Dantotsu",
-          "link": "https://git.rebelonion.dev/rebelonion/Dantotsu/src/branch/dev",
-          "icon": "https://static.everythingmoe.com/icons/dantotsu.png",
+          "id": "scancore",
+          "title": "scancore",
+          "link": "https://scancore.onl/",
+          "icon": "https://static.everythingmoe.com/icons/scancore.png",
           "tags": [
             "Android",
+            "Windows",
+            "iOS",
+            "MacOS",
+            "Linux",
             "Anime",
             "Manga",
-            "Light Novel"
+            "Light Novel",
+            "new"
           ],
-          "rank": 31,
+          "rank": 32,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18073,35 +18185,25 @@
           "section": "apps",
           "details": {
             "positives": [
-              "Support both anime, manga, and novel",
-              "Many extension sources are available",
-              "Nice user interface",
-              "Open source"
+              "Manga, LN, Anime watching app",
+              "Open source",
+              "Cross platform (Android, iOS, Mac, Windows, Linux)"
             ],
             "negatives": [
-              "Android only",
               "Need to install an extension to use",
-              "Extensions installed separately"
+              "New app"
             ],
             "altlinks": [
               {
                 "name": "Release",
-                "url": "https://github.com/itsmechinmoy/dantotsu-updater/releases/latest"
+                "url": "https://github.com/medium-gh/scancore/releases/latest"
               },
               {
-                "name": "Fork",
-                "url": "https://github.com/AsrOfficialDev/ReDantotsu"
-              },
-              {
-                "name": "Anime Extensions",
-                "url": "https://everythingmoe.com/post/aniyomirepo.html"
-              },
-              {
-                "name": "Manga Extensions",
-                "url": "https://keiyoushi.github.io/"
+                "name": "Git repo",
+                "url": "https://github.com/medium-gh/scancore"
               }
             ],
-            "info": "notes: This app use same extension as aniyomi, tachiyomi (mihon), and also lnreader. interface are similar with Saikou."
+            "info": "note: Support Mihon, anioymi, cloudstream, stremio, echo extensions"
           }
         },
         {
@@ -18115,7 +18217,7 @@
             "Manga",
             "new"
           ],
-          "rank": 32,
+          "rank": 33,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18151,7 +18253,7 @@
             "Manga",
             "new"
           ],
-          "rank": 33,
+          "rank": 34,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18202,7 +18304,7 @@
             "Novel",
             "new"
           ],
-          "rank": 34,
+          "rank": 35,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18241,7 +18343,7 @@
             "Manga",
             "licensed"
           ],
-          "rank": 35,
+          "rank": 36,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -18281,7 +18383,7 @@
             "Manga",
             "licensed"
           ],
-          "rank": 36,
+          "rank": 37,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -18322,7 +18424,7 @@
             "Manga",
             "licensed"
           ],
-          "rank": 37,
+          "rank": 38,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -18364,7 +18466,7 @@
             "Manga",
             "universal"
           ],
-          "rank": 38,
+          "rank": 39,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18409,7 +18511,7 @@
             "Manga",
             "Novel"
           ],
-          "rank": 39,
+          "rank": 40,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18455,7 +18557,7 @@
             "Linux",
             "Anime"
           ],
-          "rank": 40,
+          "rank": 41,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18494,7 +18596,7 @@
             "Linux",
             "Anime"
           ],
-          "rank": 41,
+          "rank": 42,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18547,7 +18649,7 @@
             "Linux",
             "Light Novel"
           ],
-          "rank": 42,
+          "rank": 43,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18584,7 +18686,7 @@
             "Linux",
             "Manga"
           ],
-          "rank": 43,
+          "rank": 44,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18620,7 +18722,7 @@
             "MacOS",
             "Anime"
           ],
-          "rank": 44,
+          "rank": 45,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18661,7 +18763,7 @@
             "Android",
             "Manga"
           ],
-          "rank": 45,
+          "rank": 46,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18723,7 +18825,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 46,
+          "rank": 47,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18750,7 +18852,7 @@
             "iOS",
             "Manga"
           ],
-          "rank": 47,
+          "rank": 48,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18789,7 +18891,7 @@
             "Anime",
             "Manga"
           ],
-          "rank": 48,
+          "rank": 49,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18830,7 +18932,7 @@
             "iOS",
             "Anime"
           ],
-          "rank": 49,
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18878,7 +18980,7 @@
             "iOS",
             "Anime"
           ],
-          "rank": 50,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18919,7 +19021,7 @@
             "Andoid",
             "Manga"
           ],
-          "rank": 51,
+          "rank": 52,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18961,7 +19063,7 @@
             "Andoid",
             "Manga"
           ],
-          "rank": 52,
+          "rank": 53,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19006,7 +19108,7 @@
             "Light Novel",
             "universal"
           ],
-          "rank": 53,
+          "rank": 54,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19051,7 +19153,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 54,
+          "rank": 55,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19096,7 +19198,7 @@
             "Android",
             "Manga"
           ],
-          "rank": 55,
+          "rank": 56,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19142,7 +19244,7 @@
             "Android",
             "Light Novel"
           ],
-          "rank": 56,
+          "rank": 57,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19176,7 +19278,7 @@
             "Manga",
             "licensed"
           ],
-          "rank": 57,
+          "rank": 58,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -19216,7 +19318,7 @@
             "Manga",
             "licensed"
           ],
-          "rank": 58,
+          "rank": 59,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -19255,7 +19357,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 59,
+          "rank": 60,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19290,7 +19392,7 @@
             "Anime",
             "desktop"
           ],
-          "rank": 60,
+          "rank": 61,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19326,7 +19428,7 @@
             "iOS",
             "Manga"
           ],
-          "rank": 61,
+          "rank": 62,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19362,7 +19464,7 @@
             "iOS",
             "Manga"
           ],
-          "rank": 62,
+          "rank": 63,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19405,7 +19507,7 @@
             "iOS",
             "Manga"
           ],
-          "rank": 63,
+          "rank": 64,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19445,7 +19547,7 @@
             "iOS",
             "Anime"
           ],
-          "rank": 64,
+          "rank": 65,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19483,7 +19585,7 @@
             "Windows",
             "Anime"
           ],
-          "rank": 65,
+          "rank": 66,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19522,7 +19624,7 @@
             "Light Novel",
             "universal"
           ],
-          "rank": 66,
+          "rank": 67,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19562,7 +19664,7 @@
             "Android",
             "Light Novel"
           ],
-          "rank": 67,
+          "rank": 68,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19597,7 +19699,7 @@
             "Anime",
             "Manga"
           ],
-          "rank": 68,
+          "rank": 69,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19637,7 +19739,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 69,
+          "rank": 70,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19665,7 +19767,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 70,
+          "rank": 71,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19700,7 +19802,7 @@
             "Linux",
             "desktop"
           ],
-          "rank": 71,
+          "rank": 72,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19731,7 +19833,7 @@
             "iOS",
             "Manga"
           ],
-          "rank": 72,
+          "rank": 73,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19774,7 +19876,7 @@
             "Manga",
             "Light Novel"
           ],
-          "rank": 73,
+          "rank": 74,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19808,7 +19910,7 @@
             "Linux",
             "Anime"
           ],
-          "rank": 74,
+          "rank": 75,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19852,7 +19954,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 75,
+          "rank": 76,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19887,7 +19989,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 76,
+          "rank": 77,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19928,7 +20030,7 @@
             "desktop",
             "abandoned"
           ],
-          "rank": 77,
+          "rank": 78,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19966,7 +20068,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 78,
+          "rank": 79,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20012,7 +20114,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 79,
+          "rank": 80,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20046,7 +20148,7 @@
             "Android",
             "Imageboard"
           ],
-          "rank": 80,
+          "rank": 81,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20079,7 +20181,7 @@
             "Anime",
             "abandoned"
           ],
-          "rank": 81,
+          "rank": 82,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20119,7 +20221,7 @@
             "iOS",
             "Anime"
           ],
-          "rank": 82,
+          "rank": 83,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20159,7 +20261,7 @@
             "iOS",
             "Manga"
           ],
-          "rank": 83,
+          "rank": 84,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20195,7 +20297,7 @@
             "Anime",
             "Manga"
           ],
-          "rank": 84,
+          "rank": 85,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20239,7 +20341,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 85,
+          "rank": 86,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20280,7 +20382,7 @@
             "Anime",
             "desktop"
           ],
-          "rank": 86,
+          "rank": 87,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20315,7 +20417,7 @@
             "Android",
             "Light Novel"
           ],
-          "rank": 87,
+          "rank": 88,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20351,7 +20453,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 88,
+          "rank": 89,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20390,7 +20492,7 @@
             "Manga",
             "Light Novel"
           ],
-          "rank": 89,
+          "rank": 90,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20436,7 +20538,7 @@
             "Anime",
             "abandoned"
           ],
-          "rank": 90,
+          "rank": 91,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20473,7 +20575,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 91,
+          "rank": 92,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24778,6 +24880,29 @@
           }
         },
         {
+          "id": "ann",
+          "title": "AnimeNewsNetwork",
+          "link": "https://www.animenewsnetwork.com/encyclopedia/anime.php?list=A",
+          "icon": "https://static.everythingmoe.com/icons/ann.png",
+          "tags": [
+            "Anime",
+            "Manga"
+          ],
+          "rank": 47,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "database",
+          "details": {
+            "positives": [
+              "Anime & Manga database",
+              "Detailed staff & news"
+            ],
+            "info": "note: Primarily news website"
+          }
+        },
+        {
           "id": "notify",
           "title": "Notify.moe",
           "link": "https://notify.moe/",
@@ -24785,7 +24910,7 @@
           "tags": [
             "Anime"
           ],
-          "rank": 47,
+          "rank": 48,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24803,7 +24928,7 @@
           "tags": [
             "Anime"
           ],
-          "rank": 48,
+          "rank": 49,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24821,22 +24946,25 @@
           }
         },
         {
-          "id": "ann",
-          "title": "AnimeNewsNetwork",
-          "link": "https://www.animenewsnetwork.com/encyclopedia/anime.php?list=A",
-          "icon": "https://static.everythingmoe.com/icons/ann.png",
-          "tags": [
-            "Anime",
-            "Manga"
-          ],
-          "rank": 49,
+          "id": "asunatracks",
+          "title": "AsunaTracks",
+          "link": "https://asunatracks.space/",
+          "icon": "https://static.everythingmoe.com/icons/asunatracks.png",
+          "tags": [],
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
           "status": "active",
           "section": "database",
           "details": {
-            "info": "note: no review yet"
+            "info": "Anime, Manga, LN Tracker + DB. Also provide streaming but login locked.",
+            "altlinks": [
+              {
+                "name": "streaming",
+                "url": "https://streaming.asunatracks.space/"
+              }
+            ]
           }
         },
         {
@@ -24848,7 +24976,7 @@
             "Char",
             "char"
           ],
-          "rank": 50,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24864,7 +24992,7 @@
           "link": "https://absoluteterritory.moe/",
           "icon": "https://static.everythingmoe.com/icons/absoluteterritory.png",
           "tags": [],
-          "rank": 51,
+          "rank": 52,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -35784,6 +35912,25 @@
             ],
             "info": "note: no review yet"
           }
+        },
+        {
+          "id": "hentailand",
+          "title": "Hentailand",
+          "link": "https://hentailand.fun/",
+          "icon": "https://static.everythingmoe.com/icons/hentailand.png",
+          "tags": [],
+          "rank": 14,
+          "is_licensed": false,
+          "is_nsfw": true,
+          "has_details": true,
+          "status": "graveyard",
+          "section": "hentairead",
+          "details": {
+            "negatives": [
+              "Shortlink ads",
+              "Viewer using mega"
+            ]
+          }
         }
       ]
     },
@@ -38933,9 +39080,7 @@
           "title": "lightnovel.to",
           "link": "https://lightnovel.to/",
           "icon": "https://static.everythingmoe.com/icons/lightnovelto.png",
-          "tags": [
-            "NEW"
-          ],
+          "tags": [],
           "rank": 8,
           "is_licensed": false,
           "is_nsfw": false,
@@ -41780,7 +41925,7 @@
         "altlinks": [
           {
             "name": "new ui",
-            "url": "https://www.miruro.cx/"
+            "url": "https://miruro.cx/"
           },
           {
             "name": "anivault",
@@ -43005,34 +43150,6 @@
         "info": "note: Similar with <a href=\"/s/bettermelon\">bettermelon</a> and <a href=\"/s/Animelon\">Animelon</a>. More AI features."
       }
     },
-    "hinatatv": {
-      "id": "hinatatv",
-      "title": "HinataTV",
-      "link": "https://hinatatv.site/",
-      "icon": "https://static.everythingmoe.com/icons/hinatatv.png",
-      "tags": [
-        "Self-host",
-        "Soft-sub",
-        "new"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Large library",
-          "Nice interface"
-        ],
-        "negatives": [
-          "Very new site"
-        ],
-        "info": "note: Reupload anikoto videos, slowly replacing it with their own",
-        "domains": "animepapa.cyou#also related with AnimeX & Vumeto"
-      }
-    },
     "anidap": {
       "id": "anidap",
       "title": "Anidap",
@@ -43253,6 +43370,34 @@
           "Videos depends on the websites it scrapes"
         ],
         "info": "note: Spiritual sucessor of <a href=\"/s/Animelon\">Animelon</a> (not related)"
+      }
+    },
+    "hinatatv": {
+      "id": "hinatatv",
+      "title": "HinataTV",
+      "link": "https://hinatatv.site/",
+      "icon": "https://static.everythingmoe.com/icons/hinatatv.png",
+      "tags": [
+        "Self-host",
+        "Soft-sub",
+        "new"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Large library",
+          "Nice interface"
+        ],
+        "negatives": [
+          "Very new site"
+        ],
+        "info": "note: Reupload anikoto videos, slowly replacing it with their own",
+        "domains": "animepapa.cyou#also related with AnimeX & Vumeto"
       }
     },
     "hidive": {
@@ -44275,10 +44420,46 @@
           "Multiple source options"
         ],
         "negatives": [
-          "Sometimes slow / broken",
-          "New site"
+          "Content depends on the websites it scrapes"
         ],
         "ex-info": "note: Self-hosted but also provide third party embeds."
+      }
+    },
+    "anixo": {
+      "id": "anixo",
+      "title": "AniXo",
+      "link": "https://anixo.live/home",
+      "icon": "https://static.everythingmoe.com/icons/anixo.png",
+      "tags": [
+        "Scraper",
+        "Soft-sub",
+        "mult"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "anime"
+      ],
+      "details": {
+        "positives": [
+          "Multiple source options"
+        ],
+        "negatives": [
+          "Most content depends on the websites it scrapes"
+        ],
+        "info": "note: Scraper but also self-host on some server",
+        "altlinks": [
+          {
+            "name": ".cfd",
+            "url": "https://anixo.cfd/home"
+          },
+          {
+            "name": ".online",
+            "url": "https://anixo.online/home"
+          }
+        ],
+        "domains": "anixo.buzz, vidcloud.sbs"
       }
     },
     "fanime": {
@@ -44338,43 +44519,6 @@
         "negatives": [
           "Content depends on the websites it scrapes"
         ]
-      }
-    },
-    "anixo": {
-      "id": "anixo",
-      "title": "AniXo",
-      "link": "https://anixo.live/home",
-      "icon": "https://static.everythingmoe.com/icons/anixo.png",
-      "tags": [
-        "Scraper",
-        "Soft-sub",
-        "mult"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "anime"
-      ],
-      "details": {
-        "positives": [
-          "Multiple source options"
-        ],
-        "negatives": [
-          "Most content depends on the websites it scrapes"
-        ],
-        "ex-info": "note: Scraper but also self-host on some server",
-        "altlinks": [
-          {
-            "name": ".cfd",
-            "url": "https://anixo.cfd/home"
-          },
-          {
-            "name": ".online",
-            "url": "https://anixo.online/home"
-          }
-        ],
-        "domains": "anixo.buzz, vidcloud.sbs"
       }
     },
     "last1234": {
@@ -44925,6 +45069,10 @@
           {
             "name": "AMStream",
             "url": "https://www.amstream.site/"
+          },
+          {
+            "name": "animeworld.stream",
+            "url": "https://www.animeworld.stream/"
           }
         ],
         "info": "note: each made by different people, uses third party embed.",
@@ -47378,6 +47526,30 @@
         "info": "Site originally from HentaiFox.com manga/doujin site. Likely also related with Hentai.tv"
       }
     },
+    "hentailandtv": {
+      "id": "hentailandtv",
+      "title": "HentaiLand.tv",
+      "link": "https://hentailand.tv/",
+      "icon": "https://static.everythingmoe.com/icons/hentailandtv.png",
+      "tags": [
+        "nsfw"
+      ],
+      "is_licensed": false,
+      "is_nsfw": true,
+      "status": "active",
+      "sections": [
+        "hentai"
+      ],
+      "details": {
+        "positives": [
+          "Large library"
+        ],
+        "negatives": [
+          "Bad ads",
+          "Relatively new"
+        ]
+      }
+    },
     "hentaitubehd": {
       "id": "hentaitubehd",
       "title": "HentaiTubeHD",
@@ -49012,6 +49184,28 @@
         "info": "note: Not related with <a href=\"/s/hentairead\">hentairead</a>"
       }
     },
+    "hentaireadws": {
+      "id": "hentaireadws",
+      "title": "HentaiRead.ws",
+      "link": "https://hentairead.ws/",
+      "icon": "https://static.everythingmoe.com/icons/hentaireadws.png",
+      "tags": [
+        "replace"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "hentairead"
+      ],
+      "details": {
+        "negatives": [
+          "Small library",
+          "New site"
+        ],
+        "info": "note: Not related with <a href=\"/s/hentairead\">hentairead</a>"
+      }
+    },
     "mangamaniacs": {
       "id": "mangamaniacs",
       "title": "Mangamaniacs",
@@ -49118,27 +49312,6 @@
       ],
       "details": {
         "info": "note: no review yet"
-      }
-    },
-    "hentailand": {
-      "id": "hentailand",
-      "title": "Hentailand",
-      "link": "https://hentailand.fun/",
-      "icon": "https://static.everythingmoe.com/icons/hentailand.png",
-      "tags": [
-        "nsfw"
-      ],
-      "is_licensed": false,
-      "is_nsfw": true,
-      "status": "active",
-      "sections": [
-        "hentairead"
-      ],
-      "details": {
-        "negatives": [
-          "Shortlink ads",
-          "Viewer using mega"
-        ]
       }
     },
     "fakku": {
@@ -56072,6 +56245,31 @@
         "info": "note: Chinese novels"
       }
     },
+    "inkserial": {
+      "id": "inkserial",
+      "title": "Inkserial",
+      "link": "https://inkserial.live/",
+      "icon": "https://static.everythingmoe.com/icons/inkserial.png",
+      "tags": [
+        "MTL"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "novel"
+      ],
+      "details": {
+        "positives": [
+          "LLM translation"
+        ],
+        "negatives": [
+          "Machine Translation",
+          "Small library",
+          "Relatively new"
+        ]
+      }
+    },
     "requiemtls": {
       "id": "requiemtls",
       "title": "Requiem Translations",
@@ -58870,6 +59068,10 @@
             "url": "https://github.com/Seguaz/Nekoyomi"
           },
           {
+            "name": "Fork 5",
+            "url": "https://github.com/SA-San49/Hikaru"
+          },
+          {
             "name": "Anime Extensions",
             "url": "https://everythingmoe.com/post/aniyomirepo.html"
           },
@@ -59448,6 +59650,56 @@
         ]
       }
     },
+    "dantotsu": {
+      "id": "dantotsu",
+      "title": "Dantotsu",
+      "link": "https://git.rebelonion.dev/rebelonion/Dantotsu/src/branch/dev",
+      "icon": "https://static.everythingmoe.com/icons/dantotsu.png",
+      "tags": [
+        "Android",
+        "Anime",
+        "Manga",
+        "Light Novel"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Support both anime, manga, and novel",
+          "Many extension sources are available",
+          "Nice user interface",
+          "Open source"
+        ],
+        "negatives": [
+          "Android only",
+          "Need to install an extension to use",
+          "Extensions installed separately"
+        ],
+        "altlinks": [
+          {
+            "name": "Release",
+            "url": "https://github.com/itsmechinmoy/dantotsu-updater/releases/latest"
+          },
+          {
+            "name": "Fork",
+            "url": "https://github.com/AsrOfficialDev/ReDantotsu"
+          },
+          {
+            "name": "Anime Extensions",
+            "url": "https://everythingmoe.com/post/aniyomirepo.html"
+          },
+          {
+            "name": "Manga Extensions",
+            "url": "https://keiyoushi.github.io/"
+          }
+        ],
+        "info": "notes: This app use same extension as aniyomi, tachiyomi (mihon), and also lnreader. interface are similar with Saikou."
+      }
+    },
     "zangetsu": {
       "id": "zangetsu",
       "title": "Zangetsu",
@@ -59533,16 +59785,21 @@
         ]
       }
     },
-    "dantotsu": {
-      "id": "dantotsu",
-      "title": "Dantotsu",
-      "link": "https://git.rebelonion.dev/rebelonion/Dantotsu/src/branch/dev",
-      "icon": "https://static.everythingmoe.com/icons/dantotsu.png",
+    "scancore": {
+      "id": "scancore",
+      "title": "scancore",
+      "link": "https://scancore.onl/",
+      "icon": "https://static.everythingmoe.com/icons/scancore.png",
       "tags": [
         "Android",
+        "Windows",
+        "iOS",
+        "MacOS",
+        "Linux",
         "Anime",
         "Manga",
-        "Light Novel"
+        "Light Novel",
+        "new"
       ],
       "is_licensed": false,
       "is_nsfw": false,
@@ -59552,35 +59809,25 @@
       ],
       "details": {
         "positives": [
-          "Support both anime, manga, and novel",
-          "Many extension sources are available",
-          "Nice user interface",
-          "Open source"
+          "Manga, LN, Anime watching app",
+          "Open source",
+          "Cross platform (Android, iOS, Mac, Windows, Linux)"
         ],
         "negatives": [
-          "Android only",
           "Need to install an extension to use",
-          "Extensions installed separately"
+          "New app"
         ],
         "altlinks": [
           {
             "name": "Release",
-            "url": "https://github.com/itsmechinmoy/dantotsu-updater/releases/latest"
+            "url": "https://github.com/medium-gh/scancore/releases/latest"
           },
           {
-            "name": "Fork",
-            "url": "https://github.com/AsrOfficialDev/ReDantotsu"
-          },
-          {
-            "name": "Anime Extensions",
-            "url": "https://everythingmoe.com/post/aniyomirepo.html"
-          },
-          {
-            "name": "Manga Extensions",
-            "url": "https://keiyoushi.github.io/"
+            "name": "Git repo",
+            "url": "https://github.com/medium-gh/scancore"
           }
         ],
-        "info": "notes: This app use same extension as aniyomi, tachiyomi (mihon), and also lnreader. interface are similar with Saikou."
+        "info": "note: Support Mihon, anioymi, cloudstream, stremio, echo extensions"
       }
     },
     "hikari": {
@@ -66220,6 +66467,29 @@
         "info": "note: no review yet"
       }
     },
+    "ann": {
+      "id": "ann",
+      "title": "AnimeNewsNetwork",
+      "link": "https://www.animenewsnetwork.com/encyclopedia/anime.php?list=A",
+      "icon": "https://static.everythingmoe.com/icons/ann.png",
+      "tags": [
+        "Anime",
+        "Manga"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "database"
+      ],
+      "details": {
+        "positives": [
+          "Anime & Manga database",
+          "Detailed staff & news"
+        ],
+        "info": "note: Primarily news website"
+      }
+    },
     "notify": {
       "id": "notify",
       "title": "Notify.moe",
@@ -66263,15 +66533,12 @@
         ]
       }
     },
-    "ann": {
-      "id": "ann",
-      "title": "AnimeNewsNetwork",
-      "link": "https://www.animenewsnetwork.com/encyclopedia/anime.php?list=A",
-      "icon": "https://static.everythingmoe.com/icons/ann.png",
-      "tags": [
-        "Anime",
-        "Manga"
-      ],
+    "asunatracks": {
+      "id": "asunatracks",
+      "title": "AsunaTracks",
+      "link": "https://asunatracks.space/",
+      "icon": "https://static.everythingmoe.com/icons/asunatracks.png",
+      "tags": [],
       "is_licensed": false,
       "is_nsfw": false,
       "status": "active",
@@ -66279,7 +66546,13 @@
         "database"
       ],
       "details": {
-        "info": "note: no review yet"
+        "info": "Anime, Manga, LN Tracker + DB. Also provide streaming but login locked.",
+        "altlinks": [
+          {
+            "name": "streaming",
+            "url": "https://streaming.asunatracks.space/"
+          }
+        ]
       }
     },
     "animecharactersdb": {
@@ -77082,6 +77355,25 @@
         "info": "note: no review yet"
       }
     },
+    "hentailand": {
+      "id": "hentailand",
+      "title": "Hentailand",
+      "link": "https://hentailand.fun/",
+      "icon": "https://static.everythingmoe.com/icons/hentailand.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": true,
+      "status": "graveyard",
+      "sections": [
+        "hentairead"
+      ],
+      "details": {
+        "negatives": [
+          "Shortlink ads",
+          "Viewer using mega"
+        ]
+      }
+    },
     "comick": {
       "id": "comick",
       "title": "ComicK",
@@ -80203,9 +80495,7 @@
       "title": "lightnovel.to",
       "link": "https://lightnovel.to/",
       "icon": "https://static.everythingmoe.com/icons/lightnovelto.png",
-      "tags": [
-        "NEW"
-      ],
+      "tags": [],
       "is_licensed": false,
       "is_nsfw": false,
       "status": "graveyard",
