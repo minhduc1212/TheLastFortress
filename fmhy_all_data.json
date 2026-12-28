@@ -2150,7 +2150,7 @@
                             "links": [
                                 {
                                     "name": "Self-Destructing Notes",
-                                    "url": "https://fmhy.net/storage/#self-destructing-notes"
+                                    "url": "https://fmhy.net/storage/#self-destructing-messages"
                                 }
                             ]
                         },
@@ -9508,6 +9508,15 @@
                             ]
                         },
                         {
+                            "full_text": "⁠Vouy New - General Purpose Agent",
+                            "links": [
+                                {
+                                    "name": "⁠Vouy",
+                                    "url": "https://vo.uy/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "Goose - General Purpose Agent /",
                             "links": [
                                 {
@@ -10423,19 +10432,6 @@
                     ],
                     "resource_items": [
                         {
-                            "full_text": "Atlantic or fprime - 4K / Dual Audio / External Subs / Ad-Toggle",
-                            "links": [
-                                {
-                                    "name": "Atlantic",
-                                    "url": "https://atlantic.st/"
-                                },
-                                {
-                                    "name": "fprime",
-                                    "url": "https://fprime.at/"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "ShuttleTV , 2 - 4K / Dual Audio / External Subs / Ad-Toggle /",
                             "links": [
                                 {
@@ -10581,7 +10577,7 @@
                             "links": [
                                 {
                                     "name": "7Movies",
-                                    "url": "https://7movies.mn/"
+                                    "url": "https://7movies.la/"
                                 },
                                 {
                                     "name": "2",
@@ -10589,7 +10585,7 @@
                                 },
                                 {
                                     "name": "3",
-                                    "url": "https://7movies.la/"
+                                    "url": "https://7movies.mn/"
                                 },
                                 {
                                     "name": "Mirrors",
@@ -10645,20 +10641,28 @@
                             ]
                         },
                         {
-                            "full_text": "P-Stream Forks - 4K / Dual Audio / External Subs",
+                            "full_text": "Atlantic or fprime - 4K / Dual Audio / External Subs / Ad-Toggle",
                             "links": [
                                 {
-                                    "name": "P-Stream Forks",
-                                    "url": "https://fmhy.net/video/#p-stream-forks"
+                                    "name": "Atlantic",
+                                    "url": "https://atlantic.st/"
+                                },
+                                {
+                                    "name": "fprime",
+                                    "url": "https://fprime.at/"
                                 }
                             ]
                         },
                         {
-                            "full_text": "Sleepy - 4K / External Subs / Pop up + Redirect Free /",
+                            "full_text": "Sleepy - 4K / External Subs / Pop up + Redirect Free / Status /",
                             "links": [
                                 {
                                     "name": "Sleepy",
                                     "url": "https://sleepy.lat/"
+                                },
+                                {
+                                    "name": "Status",
+                                    "url": "https://rentry.co/ypeels"
                                 },
                                 {
                                     "name": "",
@@ -10831,11 +10835,15 @@
                             ]
                         },
                         {
-                            "full_text": "Daoban - 4K / Dual Audio / External Subs / Popup + Redirect Free /",
+                            "full_text": "Daoban , 2 - 4K / Dual Audio / External Subs / Popup + Redirect Free /",
                             "links": [
                                 {
                                     "name": "Daoban",
                                     "url": "https://daoban.lol/"
+                                },
+                                {
+                                    "name": "2",
+                                    "url": "https://daoban.mom/"
                                 },
                                 {
                                     "name": "",
@@ -10844,19 +10852,27 @@
                             ]
                         },
                         {
-                            "full_text": "moanatv. , 2 - 4K / Dual Audio / External Subs / Ad-Toggle / Status /",
+                            "full_text": "moanatv. , 2 , 3 - 4K / Dual Audio / External Subs / Ad-Toggle / Status / /",
                             "links": [
                                 {
                                     "name": "moanatv.",
-                                    "url": "https://moanatv.live/"
+                                    "url": "https://moana.st/"
                                 },
                                 {
                                     "name": "2",
-                                    "url": "https://moanatv.lfmx.app/beta"
+                                    "url": "https://moanatv.live"
+                                },
+                                {
+                                    "name": "3",
+                                    "url": "https://moanatv.lfmx.app/new"
                                 },
                                 {
                                     "name": "Status",
                                     "url": "https://rentry.co/moanatv"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://t.me/moanatv"
                                 },
                                 {
                                     "name": "",
@@ -10928,6 +10944,36 @@
                                 {
                                     "name": "Status",
                                     "url": "https://rentry.co/rivestream"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "Bingr , 2 or SnugTV - 4k / Dual Audio / External Subs / Ad-Toggle /",
+                            "links": [
+                                {
+                                    "name": "Bingr",
+                                    "url": "https://bingr.st/home"
+                                },
+                                {
+                                    "name": "2",
+                                    "url": "https://bingr.ac/home"
+                                },
+                                {
+                                    "name": "SnugTV",
+                                    "url": "https://snugtv.one/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.com/invite/Dxq6bFv4FP"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "P-Stream Forks - 4K / Dual Audio / External Subs",
+                            "links": [
+                                {
+                                    "name": "P-Stream Forks",
+                                    "url": "https://fmhy.net/video/#p-stream-forks"
                                 }
                             ]
                         },
@@ -11010,27 +11056,6 @@
                             ]
                         },
                         {
-                            "full_text": "Bingr , 2 or SnugTV - 4k / Dual Audio / External Subs / Ad-Toggle /",
-                            "links": [
-                                {
-                                    "name": "Bingr",
-                                    "url": "https://bingr.st/home"
-                                },
-                                {
-                                    "name": "2",
-                                    "url": "https://bingr.ac/home"
-                                },
-                                {
-                                    "name": "SnugTV",
-                                    "url": "https://snugtv.one/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.com/invite/Dxq6bFv4FP"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "CinemaOS , 2 , 3 , 4 - 4K / Dual Audio / External Subs / Ad-Toggle /",
                             "links": [
                                 {
@@ -11073,10 +11098,10 @@
                             ]
                         },
                         {
-                            "full_text": "4Movie - 4K / Dual Audio / Ad-Toggle / External Subs / /",
+                            "full_text": "4movie - 4K / Dual Audio / Ad-Toggle / External Subs / /",
                             "links": [
                                 {
-                                    "name": "4Movie",
+                                    "name": "4movie",
                                     "url": "https://4movie.in/"
                                 },
                                 {
@@ -11216,19 +11241,6 @@
                             ]
                         },
                         {
-                            "full_text": "StreamlyFun New - 4K / Popup + Redirect Free /",
-                            "links": [
-                                {
-                                    "name": "StreamlyFun",
-                                    "url": "https://streamlyfun.nl/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.com/invite/ChSGjQrcek"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Bowd - 1080p / Dual Audio / Pop up + Redirect Free",
                             "links": [
                                 {
@@ -11309,6 +11321,19 @@
                                 {
                                     "name": "",
                                     "url": "https://discord.gg/2JhNGEQdQB"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "StreamlyFun New - 4K /",
+                            "links": [
+                                {
+                                    "name": "StreamlyFun",
+                                    "url": "https://streamlyfun.nl/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.com/invite/ChSGjQrcek"
                                 }
                             ]
                         },
@@ -11542,7 +11567,7 @@
                             ]
                         },
                         {
-                            "full_text": "Aether , 2 , 3 - 4K / Dual Audio / External Subs / Ad-Toggle / Status /",
+                            "full_text": "Aether , 2 , 3 , 4 - 4K / Dual Audio / External Subs / Ad-Toggle / Status /",
                             "links": [
                                 {
                                     "name": "Aether",
@@ -11555,6 +11580,10 @@
                                 {
                                     "name": "3",
                                     "url": "https://aether.ist/"
+                                },
+                                {
+                                    "name": "4",
+                                    "url": "https://aether.bar/"
                                 },
                                 {
                                     "name": "Status",
@@ -12073,6 +12102,23 @@
                             ]
                         },
                         {
+                            "full_text": "AuroraScreen , 2 - 4 Sources /",
+                            "links": [
+                                {
+                                    "name": "AuroraScreen",
+                                    "url": "https://www.aurorascreen.mov/"
+                                },
+                                {
+                                    "name": "2",
+                                    "url": "https://www.aurorascreen.org/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.com/invite/kPUWwAQCzk"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "Primeshows , NetShows , YouShows - 9 Sources / Ad-Toggle /",
                             "links": [
                                 {
@@ -12108,23 +12154,6 @@
                                 {
                                     "name": "Fireflix",
                                     "url": "https://fireflix4.pages.dev/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "AuroraScreen , 2 - 4 Sources /",
-                            "links": [
-                                {
-                                    "name": "AuroraScreen",
-                                    "url": "https://www.aurorascreen.mov/"
-                                },
-                                {
-                                    "name": "2",
-                                    "url": "https://www.aurorascreen.org/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.com/invite/kPUWwAQCzk"
                                 }
                             ]
                         },
@@ -13209,7 +13238,7 @@
                             ]
                         },
                         {
-                            "full_text": "Vimeo , Viddsee , Shortverse , ⁠VFlix , Short of the Week or Argo - Short Films",
+                            "full_text": "Vimeo , Viddsee , Shortverse , ⁠VFlix , Short of the Week , Cinelet New or Argo - Short Films",
                             "links": [
                                 {
                                     "name": "Vimeo",
@@ -13230,6 +13259,10 @@
                                 {
                                     "name": "Short of the Week",
                                     "url": "https://www.shortoftheweek.com/"
+                                },
+                                {
+                                    "name": "Cinelet",
+                                    "url": "https://cinelet.com/"
                                 },
                                 {
                                     "name": "Argo",
@@ -13661,7 +13694,7 @@
                             ]
                         },
                         {
-                            "full_text": "Ani.pm , 2 , 3 - Sub / Dub / Status /",
+                            "full_text": "Ani.pm , 2 , 3 , 4 - Sub / Dub / Status /",
                             "links": [
                                 {
                                     "name": "Ani.pm",
@@ -13674,6 +13707,10 @@
                                 {
                                     "name": "3",
                                     "url": "https://ani.vg/"
+                                },
+                                {
+                                    "name": "4",
+                                    "url": "https://ani.pm"
                                 },
                                 {
                                     "name": "Status",
@@ -13764,11 +13801,15 @@
                             ]
                         },
                         {
-                            "full_text": "⁠AniChan - Sub / Dub",
+                            "full_text": "⁠AniChan - Sub / Dub /",
                             "links": [
                                 {
                                     "name": "⁠AniChan",
                                     "url": "https://anichan.to/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/VTJeDw75Kb"
                                 }
                             ]
                         },
@@ -14812,7 +14853,7 @@
                             "links": [
                                 {
                                     "name": "DramaHQ",
-                                    "url": "https://dramahq.tv/"
+                                    "url": "https://dramahq.to/"
                                 },
                                 {
                                     "name": "",
@@ -14848,6 +14889,15 @@
                                 {
                                     "name": "KissAsian",
                                     "url": "https://kissasian.com.gr/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠Amasian New - TV / Movies",
+                            "links": [
+                                {
+                                    "name": "⁠Amasian",
+                                    "url": "https://amasian.tv/"
                                 }
                             ]
                         },
@@ -16079,11 +16129,19 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Full90",
+                            "full_text": "⁠Full90 / /",
                             "links": [
                                 {
                                     "name": "⁠Full90",
                                     "url": "https://full90.org/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://t.me/full90org"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/nZAqgx85y"
                                 }
                             ]
                         },
@@ -16239,6 +16297,15 @@
                                 {
                                     "name": "⁠Cinevid",
                                     "url": "https://cinevid.link/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠StreamUltras New",
+                            "links": [
+                                {
+                                    "name": "⁠StreamUltras",
+                                    "url": "https://streamultrashq.com/"
                                 }
                             ]
                         },
@@ -19435,6 +19502,19 @@
                             ]
                         },
                         {
+                            "full_text": "⁠PenguPlay New - Multi-Source Addon + Live Sports /",
+                            "links": [
+                                {
+                                    "name": "⁠PenguPlay",
+                                    "url": "https://pengu.uk/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.com/invite/hhBs3ezNE3"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "⁠AIOMetadata - Multi-Source Metadata & Catalogs Addon / Public Instances",
                             "links": [
                                 {
@@ -19576,15 +19656,6 @@
                                 {
                                     "name": "Status",
                                     "url": "https://rentry.co/rivestream"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "EZTV - TV / Anime",
-                            "links": [
-                                {
-                                    "name": "EZTV",
-                                    "url": "https://eztvx.to/"
                                 }
                             ]
                         },
@@ -23004,6 +23075,15 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
+                            "full_text": "⁠Sidefind New - Music App Directory",
+                            "links": [
+                                {
+                                    "name": "⁠Sidefind",
+                                    "url": "https://sidefind-music.vercel.app/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "/music streaming/ or Wiki Comparisons - Streaming Service Comparisons",
                             "links": [
                                 {
@@ -23073,7 +23153,7 @@
                                 },
                                 {
                                     "name": "",
-                                    "url": "https://github.com/grapedjuice/ytm-rs"
+                                    "url": "https://github.com/grapedjuice/aeri"
                                 }
                             ]
                         },
@@ -23390,16 +23470,20 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Fantastic New - Browser Music / ALAC / Atmos",
+                            "full_text": "⁠Fantastic New - Browser Music / ALAC / Atmos /",
                             "links": [
                                 {
                                     "name": "⁠Fantastic",
                                     "url": "https://music.1412520.xyz/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/Fantastic-Music/Fantastic"
                                 }
                             ]
                         },
                         {
-                            "full_text": "⁠am-hook , 2 - Browser Music / Apple Music / ALAC / Atmos / /",
+                            "full_text": "⁠am-hook , 2 - Browser Music / ALAC / Atmos / /",
                             "links": [
                                 {
                                     "name": "⁠am-hook",
@@ -26814,6 +26898,15 @@
                             ]
                         },
                         {
+                            "full_text": "⁠SaveDrop New - Multi-Site / 320kb MP3",
+                            "links": [
+                                {
+                                    "name": "⁠SaveDrop",
+                                    "url": "https://savedrop.net/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "vdwn.cloud , 2 , 3 , 4 - Multi-Site / 320kb MP3",
                             "links": [
                                 {
@@ -26884,6 +26977,15 @@
                             ]
                         },
                         {
+                            "full_text": "squid.wtf - KHInsider / JioSaavn / FLAC",
+                            "links": [
+                                {
+                                    "name": "squid.wtf",
+                                    "url": "https://squid.wtf/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "YTiz - SoundCloud / Bandcamp / 128kb AAC",
                             "links": [
                                 {
@@ -26931,11 +27033,11 @@
                             ]
                         },
                         {
-                            "full_text": "squid.wtf - KHInsider / JioSaavn / FLAC",
+                            "full_text": "⁠NetEaseDL New - NetEase / MP3",
                             "links": [
                                 {
-                                    "name": "squid.wtf",
-                                    "url": "https://squid.wtf/"
+                                    "name": "⁠NetEaseDL",
+                                    "url": "https://ncm.squid.wtf/"
                                 }
                             ]
                         },
@@ -35325,7 +35427,7 @@
                             ]
                         },
                         {
-                            "full_text": "** Game Decomps That Aren't Vibe Coded - Game Decompilations / Ports",
+                            "full_text": "Game Decomps That Aren't Vibe Coded - Game Decompilations / Ports",
                             "links": [
                                 {
                                     "name": "Game Decomps That Aren't Vibe Coded",
@@ -47762,15 +47864,6 @@
                             ]
                         },
                         {
-                            "full_text": "NovelCool - Online Reading",
-                            "links": [
-                                {
-                                    "name": "NovelCool",
-                                    "url": "https://www.novelcool.com/"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "WuxiaClick - Online Reading /",
                             "links": [
                                 {
@@ -49192,6 +49285,15 @@
                                 {
                                     "name": "",
                                     "url": "https://t.me/+0Fcqxn4BK4Q1NzM1"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "Read Comics Online",
+                            "links": [
+                                {
+                                    "name": "Read Comics Online",
+                                    "url": "https://readcomicsonline.ru/"
                                 }
                             ]
                         },
@@ -53296,6 +53398,15 @@
                                 {
                                     "name": "Parliament Archives",
                                     "url": "https://www.parliament.uk/business/publications/archives/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠EPA Archive Mirror New - Environmental Protection Agency Document Archive",
+                            "links": [
+                                {
+                                    "name": "⁠EPA Archive Mirror",
+                                    "url": "https://lil.law.harvard.edu/epa-archive-mirror/"
                                 }
                             ]
                         },
@@ -58889,6 +59000,15 @@
                             ]
                         },
                         {
+                            "full_text": "⁠Deskemy New - Course Video Player / Manager /",
+                            "links": [
+                                {
+                                    "name": "⁠Deskemy",
+                                    "url": "https://github.com/NFRohan/Deskemy"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "OpenLearn - Courses",
                             "links": [
                                 {
@@ -62525,8 +62645,12 @@
                             ]
                         },
                         {
-                            "full_text": "Get Body Smart , Kenhub or University of Michigan Anatomy - Anatomy Guides",
+                            "full_text": "⁠The Open Anatomy Project New , Get Body Smart , Kenhub or University of Michigan Anatomy - Anatomy Guides / Atlases",
                             "links": [
+                                {
+                                    "name": "⁠The Open Anatomy Project",
+                                    "url": "https://www.openanatomy.org/"
+                                },
                                 {
                                     "name": "Get Body Smart",
                                     "url": "https://www.getbodysmart.com/"
@@ -65116,6 +65240,15 @@
                                 {
                                     "name": "Behind the Name",
                                     "url": "https://www.behindthename.com/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠The Berlin Wall Reconstructed New - Digital Reconstruction of Berlin Wall",
+                            "links": [
+                                {
+                                    "name": "⁠The Berlin Wall Reconstructed",
+                                    "url": "https://mackgrenfell.com/berlin-wall"
                                 }
                             ]
                         }
@@ -76482,12 +76615,8 @@
                             ]
                         },
                         {
-                            "full_text": "RateMyDorm or :) - College Dorm Reviews",
+                            "full_text": ":) - College Dorm Reviews",
                             "links": [
-                                {
-                                    "name": "RateMyDorm",
-                                    "url": "https://ratemydorm.com"
-                                },
                                 {
                                     "name": ":)",
                                     "url": "https://docs.google.com/document/d/14Mn1CrA-CV5YZAkOZtrMKTmn2O4oL-2EhIXhzXZbO0A/edit#"
@@ -81757,7 +81886,7 @@
                             ]
                         },
                         {
-                            "full_text": "GrapheneOS - Security & Privacy Hardened Android / Select Pixel + Motorola Devices Only / Bank App Compatibility / Matrix / / /",
+                            "full_text": "GrapheneOS - Security & Privacy Hardened Android / Select Devices Only / Bank App Compatibility / Matrix / / /",
                             "links": [
                                 {
                                     "name": "GrapheneOS",
@@ -84044,7 +84173,7 @@
                             ]
                         },
                         {
-                            "full_text": "SD Maid SE - File Manager / Cleaner / /",
+                            "full_text": "SD Maid SE - File Cleaner / /",
                             "links": [
                                 {
                                     "name": "SD Maid SE",
@@ -90901,15 +91030,23 @@
                             ]
                         },
                         {
-                            "full_text": "TrollStore - Non-Appstore Apps / Semi-Jailbreak / 14.0 - 16.6.1, 16.7 RC, 17.0 / External Repos / Decrypt / Guide / Web App",
+                            "full_text": "TrollStore / Lite - Non-Appstore Apps / Semi-Jailbreak / 14.0 - 16.6.1, 16.7 RC, 17.0 / External Repos , 2 / Decrypt / Guide",
                             "links": [
                                 {
                                     "name": "TrollStore",
                                     "url": "https://github.com/opa334/TrollStore"
                                 },
                                 {
+                                    "name": "Lite",
+                                    "url": "https://havoc.app/package/trollstorelite"
+                                },
+                                {
                                     "name": "External Repos",
                                     "url": "https://github.com/TheResonanceTeam/TrollApps/"
+                                },
+                                {
+                                    "name": "2",
+                                    "url": "https://theresonanceteam.github.io/trollapps-web/"
                                 },
                                 {
                                     "name": "Decrypt",
@@ -90918,10 +91055,6 @@
                                 {
                                     "name": "Guide",
                                     "url": "https://ios.cfw.guide/installing-trollstore/"
-                                },
-                                {
-                                    "name": "Web App",
-                                    "url": "https://theresonanceteam.github.io/trollapps-web/"
                                 }
                             ]
                         },
@@ -102796,6 +102929,15 @@
                                     "url": "https://alfehrest.org/"
                                 }
                             ]
+                        },
+                        {
+                            "full_text": "⁠Menasy New - Sign Language Dictionary",
+                            "links": [
+                                {
+                                    "name": "⁠Menasy",
+                                    "url": "https://www.menasy.com/"
+                                }
+                            ]
                         }
                     ]
                 },
@@ -102868,6 +103010,19 @@
                                 {
                                     "name": "Anime3rb",
                                     "url": "https://anime3rb.com/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "KuroToon New - Cartoons / YouTube",
+                            "links": [
+                                {
+                                    "name": "KuroToon",
+                                    "url": "https://t.me/Kuro_Toon"
+                                },
+                                {
+                                    "name": "YouTube",
+                                    "url": "https://youtube.com/@kurotoon"
                                 }
                             ]
                         },
@@ -106232,20 +106387,11 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
-                            "full_text": "⁠FlixVison - Movies / TV / Anime",
+                            "full_text": "zagziv New , 2 - Movies / TV / Anime",
                             "links": [
                                 {
-                                    "name": "⁠FlixVison",
-                                    "url": "https://flixvision.xyz/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "yablom , 2 - Movies / TV / Anime",
-                            "links": [
-                                {
-                                    "name": "yablom",
-                                    "url": "https://pirvab.com/"
+                                    "name": "zagziv",
+                                    "url": "https://zagziv.com/"
                                 },
                                 {
                                     "name": "2",
@@ -106271,10 +106417,14 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Purstream - Movies / TV / Anime",
+                            "full_text": "⁠Purstream - Movies / TV / Anime / Status",
                             "links": [
                                 {
                                     "name": "⁠Purstream",
+                                    "url": "https://purstream.bot/"
+                                },
+                                {
+                                    "name": "Status",
                                     "url": "https://purstream.wiki/"
                                 }
                             ]
@@ -106301,7 +106451,7 @@
                             "links": [
                                 {
                                     "name": "frembed",
-                                    "url": "https://frembed.uno/"
+                                    "url": "https://frembed.blog/"
                                 }
                             ]
                         },
@@ -106310,12 +106460,12 @@
                             "links": [
                                 {
                                     "name": "Movix",
-                                    "url": "https://movix.online/"
+                                    "url": "https://movix.ninja/"
                                 }
                             ]
                         },
                         {
-                            "full_text": "Miaw , 2 - Movies / TV / Anime",
+                            "full_text": "Miaw , 2 - Movies / TV / Anime /",
                             "links": [
                                 {
                                     "name": "Miaw",
@@ -106324,6 +106474,10 @@
                                 {
                                     "name": "2",
                                     "url": "https://miaw.info/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/miawtv"
                                 }
                             ]
                         },
@@ -108299,19 +108453,6 @@
                             ]
                         },
                         {
-                            "full_text": "Kartoons - Cartoons /",
-                            "links": [
-                                {
-                                    "name": "Kartoons",
-                                    "url": "https://kartoons.to/home"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.com/invite/5fKH3TYVmE"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "PirateXPlay - Cartoons / Anime / Mirrors",
                             "links": [
                                 {
@@ -108674,6 +108815,19 @@
                                 {
                                     "name": "desitv",
                                     "url": "https://www.desitv.to/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "Kartoons - Cartoons / Requires Discord Login /",
+                            "links": [
+                                {
+                                    "name": "Kartoons",
+                                    "url": "https://kartoons.to/home"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.com/invite/5fKH3TYVmE"
                                 }
                             ]
                         },
@@ -114549,6 +114703,27 @@
                             ]
                         },
                         {
+                            "full_text": "[ Aether , 2 - Movies / TV / Anime / Auto-Next / Status /",
+                            "links": [
+                                {
+                                    "name": "Aether",
+                                    "url": "https://aether.ist/"
+                                },
+                                {
+                                    "name": "2",
+                                    "url": "https://aether.cx/"
+                                },
+                                {
+                                    "name": "Status",
+                                    "url": "https://rentry.co/aetherdomains"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/MadMF7xb5q"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "AnimeAV1 - Anime",
                             "links": [
                                 {
@@ -114650,27 +114825,6 @@
                                 {
                                     "name": "hackstore2",
                                     "url": "https://hackstore2.com/"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Aether , 2 - Movies / TV / Anime / Auto-Next / Status /",
-                            "links": [
-                                {
-                                    "name": "Aether",
-                                    "url": "https://aether.ist/"
-                                },
-                                {
-                                    "name": "2",
-                                    "url": "https://aether.cx/"
-                                },
-                                {
-                                    "name": "Status",
-                                    "url": "https://rentry.co/aetherdomains"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://discord.gg/MadMF7xb5q"
                                 }
                             ]
                         },
@@ -121259,6 +121413,15 @@
                                 {
                                     "name": "⁠ADSB.im",
                                     "url": "https://adsb.im/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠SpottersGuide New - Plane Spotting Guide / Community Images",
+                            "links": [
+                                {
+                                    "name": "⁠SpottersGuide",
+                                    "url": "https://www.spotterguide.net/"
                                 }
                             ]
                         }
@@ -134302,15 +134465,6 @@
                             ]
                         },
                         {
-                            "full_text": "⁠GomiTier - Create Custom Anime Tier Lists w/ AniList or Mal Account",
-                            "links": [
-                                {
-                                    "name": "⁠GomiTier",
-                                    "url": "https://www.gomitier.tech/"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Pushing Pixels - Imaginary UI from Movies",
                             "links": [
                                 {
@@ -141736,7 +141890,7 @@
                             ]
                         },
                         {
-                            "full_text": "AstroGrep , grepWin or dnGrep - Windows GUI Grep Utilities",
+                            "full_text": "AstroGrep , grepWin or dnGrep / - Windows GUI Grep Utilities",
                             "links": [
                                 {
                                     "name": "AstroGrep",
@@ -141749,14 +141903,22 @@
                                 {
                                     "name": "dnGrep",
                                     "url": "https://dngrep.github.io/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/dnGrep/dnGrep"
                                 }
                             ]
                         },
                         {
-                            "full_text": "fselect - SQL-like Search Engine",
+                            "full_text": "fselect - SQL-like Search Engine /",
                             "links": [
                                 {
                                     "name": "fselect",
+                                    "url": "https://fselect.rocks/"
+                                },
+                                {
+                                    "name": "",
                                     "url": "https://github.com/jhspetersson/fselect"
                                 }
                             ]
@@ -148786,15 +148948,6 @@
                             ]
                         },
                         {
-                            "full_text": "T.LY - t.ly/qqH6",
-                            "links": [
-                                {
-                                    "name": "T.LY",
-                                    "url": "https://t.ly/"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "is.gd - is.gd/9dkISG",
                             "links": [
                                 {
@@ -150683,11 +150836,15 @@
                             ]
                         },
                         {
-                            "full_text": "Bonjourr /",
+                            "full_text": "Bonjourr / /",
                             "links": [
                                 {
                                     "name": "Bonjourr",
                                     "url": "https://bonjourr.fr/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.gg/CCAR9J4qVg"
                                 },
                                 {
                                     "name": "",
@@ -156910,11 +157067,15 @@
                             ]
                         },
                         {
-                            "full_text": "vidIQ - YouTube Viewership Data",
+                            "full_text": "vidIQ - YouTube Viewership Data /",
                             "links": [
                                 {
                                     "name": "vidIQ",
                                     "url": "https://vidiq.com/extension/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.com/invite/vidiq"
                                 }
                             ]
                         },
@@ -157919,11 +158080,15 @@
                             ]
                         },
                         {
-                            "full_text": "⁠YT1s - Online YT-DL Downloader",
+                            "full_text": "⁠YT1s or AudioFetcher (MP4) New - Online YT-DL Downloaders",
                             "links": [
                                 {
                                     "name": "⁠YT1s",
                                     "url": "https://yt1s.com.co/"
+                                },
+                                {
+                                    "name": "AudioFetcher (MP4)",
+                                    "url": "https://audiofetcher.com/"
                                 }
                             ]
                         },
@@ -164040,7 +164205,7 @@
                             "links": [
                                 {
                                     "name": "Self-Destructing Notes",
-                                    "url": "https://fmhy.net/storage/#self-destructing-notes"
+                                    "url": "https://fmhy.net/storage/#self-destructing-messages"
                                 }
                             ]
                         }
@@ -168703,7 +168868,7 @@
                                 },
                                 {
                                     "name": "Features",
-                                    "url": "https://rentry.co/FMHYB64#wemod"
+                                    "url": "https://rentry.co/FMHYB64#impulse"
                                 },
                                 {
                                     "name": "2",
@@ -176901,6 +177066,15 @@
                                 {
                                     "name": "",
                                     "url": "https://discord.gg/cqaUXGm"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠Autochart New - Create Charts for YARG + Clone Hero",
+                            "links": [
+                                {
+                                    "name": "⁠Autochart",
+                                    "url": "https://github.com/dvar0/autochart/"
                                 }
                             ]
                         },
@@ -190454,11 +190628,15 @@
                             ]
                         },
                         {
-                            "full_text": "VDO Ninja - Live Stream Collaboration Tool",
+                            "full_text": "VDO Ninja - Live Stream Collaboration Tool /",
                             "links": [
                                 {
                                     "name": "VDO Ninja",
                                     "url": "https://vdo.ninja/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://discord.com/invite/cKkj5nN8pH"
                                 }
                             ]
                         },
@@ -192558,6 +192736,15 @@
                             ]
                         },
                         {
+                            "full_text": "⁠SaveDrop New - Multi-Site / Online",
+                            "links": [
+                                {
+                                    "name": "⁠SaveDrop",
+                                    "url": "https://savedrop.net/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "⁠YT-DLP Online , 2 - Multi-Site / Online",
                             "links": [
                                 {
@@ -193662,8 +193849,20 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Autograph , OpenToonz / , Friction / , Blender / Forums / , Wick Editor , Tixl / / , Clipnote Studio , ⁠Touch Designer or Pencil2D - Motion Graphics Editors / Animation Tools",
+                            "full_text": "Blender / Forums / , ⁠Autograph , OpenToonz / , Friction / , Wick Editor , Tixl / / , Clipnote Studio , ⁠Touch Designer or Pencil2D - Motion Graphics Editors / Animation Tools",
                             "links": [
+                                {
+                                    "name": "Blender",
+                                    "url": "https://www.blender.org/"
+                                },
+                                {
+                                    "name": "Forums",
+                                    "url": "https://blenderartists.org/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://projects.blender.org/blender/blender"
+                                },
                                 {
                                     "name": "⁠Autograph",
                                     "url": "https://www.maxon.net/en/autograph"
@@ -193683,18 +193882,6 @@
                                 {
                                     "name": "",
                                     "url": "https://github.com/friction2d/friction"
-                                },
-                                {
-                                    "name": "Blender",
-                                    "url": "https://www.blender.org/"
-                                },
-                                {
-                                    "name": "Forums",
-                                    "url": "https://blenderartists.org/"
-                                },
-                                {
-                                    "name": "",
-                                    "url": "https://projects.blender.org/blender/blender"
                                 },
                                 {
                                     "name": "Wick Editor",
@@ -194311,6 +194498,15 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
+                            "full_text": "⁠Sidefind New - Music App Directory",
+                            "links": [
+                                {
+                                    "name": "⁠Sidefind",
+                                    "url": "https://sidefind-music.vercel.app/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "/music streaming/ or Wiki Comparisons - Streaming Service Comparisons",
                             "links": [
                                 {
@@ -194380,7 +194576,7 @@
                                 },
                                 {
                                     "name": "",
-                                    "url": "https://github.com/grapedjuice/ytm-rs"
+                                    "url": "https://github.com/grapedjuice/aeri"
                                 }
                             ]
                         },
@@ -194697,16 +194893,20 @@
                             ]
                         },
                         {
-                            "full_text": "⁠Fantastic New - Browser Music / ALAC / Atmos",
+                            "full_text": "⁠Fantastic New - Browser Music / ALAC / Atmos /",
                             "links": [
                                 {
                                     "name": "⁠Fantastic",
                                     "url": "https://music.1412520.xyz/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/Fantastic-Music/Fantastic"
                                 }
                             ]
                         },
                         {
-                            "full_text": "⁠am-hook , 2 - Browser Music / Apple Music / ALAC / Atmos / /",
+                            "full_text": "⁠am-hook , 2 - Browser Music / ALAC / Atmos / /",
                             "links": [
                                 {
                                     "name": "⁠am-hook",
@@ -198121,6 +198321,15 @@
                             ]
                         },
                         {
+                            "full_text": "⁠SaveDrop New - Multi-Site / 320kb MP3",
+                            "links": [
+                                {
+                                    "name": "⁠SaveDrop",
+                                    "url": "https://savedrop.net/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "vdwn.cloud , 2 , 3 , 4 - Multi-Site / 320kb MP3",
                             "links": [
                                 {
@@ -198191,6 +198400,15 @@
                             ]
                         },
                         {
+                            "full_text": "squid.wtf - KHInsider / JioSaavn / FLAC",
+                            "links": [
+                                {
+                                    "name": "squid.wtf",
+                                    "url": "https://squid.wtf/"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "YTiz - SoundCloud / Bandcamp / 128kb AAC",
                             "links": [
                                 {
@@ -198238,11 +198456,11 @@
                             ]
                         },
                         {
-                            "full_text": "squid.wtf - KHInsider / JioSaavn / FLAC",
+                            "full_text": "⁠NetEaseDL New - NetEase / MP3",
                             "links": [
                                 {
-                                    "name": "squid.wtf",
-                                    "url": "https://squid.wtf/"
+                                    "name": "⁠NetEaseDL",
+                                    "url": "https://ncm.squid.wtf/"
                                 }
                             ]
                         },
@@ -205402,6 +205620,15 @@
                             ]
                         },
                         {
+                            "full_text": "⁠Deskemy New - Course Video Player / Manager /",
+                            "links": [
+                                {
+                                    "name": "⁠Deskemy",
+                                    "url": "https://github.com/NFRohan/Deskemy"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "OpenLearn - Courses",
                             "links": [
                                 {
@@ -209038,8 +209265,12 @@
                             ]
                         },
                         {
-                            "full_text": "Get Body Smart , Kenhub or University of Michigan Anatomy - Anatomy Guides",
+                            "full_text": "⁠The Open Anatomy Project New , Get Body Smart , Kenhub or University of Michigan Anatomy - Anatomy Guides / Atlases",
                             "links": [
+                                {
+                                    "name": "⁠The Open Anatomy Project",
+                                    "url": "https://www.openanatomy.org/"
+                                },
                                 {
                                     "name": "Get Body Smart",
                                     "url": "https://www.getbodysmart.com/"
@@ -211629,6 +211860,15 @@
                                 {
                                     "name": "Behind the Name",
                                     "url": "https://www.behindthename.com/"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠The Berlin Wall Reconstructed New - Digital Reconstruction of Berlin Wall",
+                            "links": [
+                                {
+                                    "name": "⁠The Berlin Wall Reconstructed",
+                                    "url": "https://mackgrenfell.com/berlin-wall"
                                 }
                             ]
                         }
@@ -222995,12 +223235,8 @@
                             ]
                         },
                         {
-                            "full_text": "RateMyDorm or :) - College Dorm Reviews",
+                            "full_text": ":) - College Dorm Reviews",
                             "links": [
-                                {
-                                    "name": "RateMyDorm",
-                                    "url": "https://ratemydorm.com"
-                                },
                                 {
                                     "name": ":)",
                                     "url": "https://docs.google.com/document/d/14Mn1CrA-CV5YZAkOZtrMKTmn2O4oL-2EhIXhzXZbO0A/edit#"
@@ -228075,7 +228311,7 @@
                             ]
                         },
                         {
-                            "full_text": "VSCodium or Visual Studio Code , 2 , 3 - Code Editor / Tools / Extensions",
+                            "full_text": "VSCodium or Visual Studio Code , 2 , 3 - Code Editor / Tools / Extensions /",
                             "links": [
                                 {
                                     "name": "VSCodium",
@@ -234448,7 +234684,7 @@
                             ]
                         },
                         {
-                            "full_text": "MyBB / , ⁠Hyperuplink New , FreeFlarum or phpBB / - Forum Hosting",
+                            "full_text": "MyBB / , ⁠Hyperuplink New / , FreeFlarum or phpBB / - Forum Hosting",
                             "links": [
                                 {
                                     "name": "MyBB",
@@ -234461,6 +234697,10 @@
                                 {
                                     "name": "⁠Hyperuplink",
                                     "url": "https://hyperup.link/"
+                                },
+                                {
+                                    "name": "",
+                                    "url": "https://github.com/hyperuplink/hyperuplink"
                                 },
                                 {
                                     "name": "FreeFlarum",
@@ -237559,15 +237799,6 @@
                                     "url": "https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be#diff-70ef219ed39d3a187e87d76c31c6c414448b35e05d608c6723ce469aaba56710L609"
                                 }
                             ]
-                        },
-                        {
-                            "full_text": "DeepLAndroid - Translation Apps · 739c35d",
-                            "links": [
-                                {
-                                    "name": "739c35d",
-                                    "url": "https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991#diff-70ef219ed39d3a187e87d76c31c6c414448b35e05d608c6723ce469aaba56710L650"
-                                }
-                            ]
                         }
                     ]
                 },
@@ -237975,6 +238206,15 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
+                            "full_text": "NovelCool - Online Reading · 17ec258",
+                            "links": [
+                                {
+                                    "name": "17ec258",
+                                    "url": "https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d#diff-ebbfa2400cefcba56833139cdbdd27ca8562c07b38555a9c409e666124636891L213"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "⁠ReChapters - Online Reading · 8eb852a",
                             "links": [
                                 {
@@ -238275,22 +238515,6 @@
                     ]
                 },
                 {
-                    "heading": "Software Sites",
-                    "level": "h3",
-                    "text_explanations": [],
-                    "resource_items": [
-                        {
-                            "full_text": "VETUSWARE - Abandonware / Operating Systems / Games · 739c35d",
-                            "links": [
-                                {
-                                    "name": "739c35d",
-                                    "url": "https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991#diff-e99a29dbd027c863fb08fa8efa6696239b223807b373c3d8f9778e14fc122a1fL73"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
                     "heading": "Usenet",
                     "level": "h3",
                     "text_explanations": [],
@@ -238392,6 +238616,15 @@
                     "level": "h3",
                     "text_explanations": [],
                     "resource_items": [
+                        {
+                            "full_text": "RateMyDorm - College Dorm Reviews · 17ec258",
+                            "links": [
+                                {
+                                    "name": "17ec258",
+                                    "url": "https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d#diff-746b6166ea508f55865eb08106648e1232da9268205e87f0578d081d8d18373dL1859"
+                                }
+                            ]
+                        },
                         {
                             "full_text": "⁠Numla - Live Calculative Notepads · cc0ac5b",
                             "links": [
@@ -238831,15 +239064,6 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
-                            "full_text": "VETUSWARE - Abandonware · 739c35d",
-                            "links": [
-                                {
-                                    "name": "739c35d",
-                                    "url": "https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991#diff-9782aa3f72833c23c2c2ac13638e409c19a8299d8b7f9c3a6d676160714a20baL139"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Game Decomps That Aren't Vibe Coded - Game Decompilations / Ports · 5e710d9",
                             "links": [
                                 {
@@ -239274,6 +239498,15 @@
                     "text_explanations": [],
                     "resource_items": [
                         {
+                            "full_text": "T.LY - t.ly/qqH6 · 17ec258",
+                            "links": [
+                                {
+                                    "name": "17ec258",
+                                    "url": "https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d#diff-b64a22c87e29bacceea9082dfa1587bbb47711c33d8a8e8e392c28aa8ff36be0L382"
+                                }
+                            ]
+                        },
+                        {
                             "full_text": "Bom.so - bom.so/VevMJv · 8eb852a",
                             "links": [
                                 {
@@ -239475,6 +239708,15 @@
                                 {
                                     "name": "b033ec6",
                                     "url": "https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36#diff-06cdd5e1cf37350ee983e13a4661be168e6a4c0244540e78e4c750072eb85f1fL1880"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "⁠GomiTier - Create Custom Anime Tier Lists w/ AniList or Mal Account · 17ec258",
+                            "links": [
+                                {
+                                    "name": "17ec258",
+                                    "url": "https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d#diff-06cdd5e1cf37350ee983e13a4661be168e6a4c0244540e78e4c750072eb85f1fL1838"
                                 }
                             ]
                         }
@@ -239709,38 +239951,11 @@
                             ]
                         },
                         {
-                            "full_text": "Watchott Live - TV / Sports / PW: FREE-MEDIA · 739c35d",
-                            "links": [
-                                {
-                                    "name": "739c35d",
-                                    "url": "https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL513"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "FOOTReplays - Football Replays · 5f82d9e",
                             "links": [
                                 {
                                     "name": "5f82d9e",
                                     "url": "https://github.com/fmhy/edit/commit/5f82d9e7751622f834a89fa35d0b0559db18b925#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL627"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "⁠MySoccerPulse - Football Highlights / Discord · 739c35d",
-                            "links": [
-                                {
-                                    "name": "739c35d",
-                                    "url": "https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL620"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "F1 Live - Motorsports Replays · 739c35d",
-                            "links": [
-                                {
-                                    "name": "739c35d",
-                                    "url": "https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL640"
                                 }
                             ]
                         }
@@ -239802,6 +240017,15 @@
                                 {
                                     "name": "dff3c68",
                                     "url": "https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL438"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "DramaHQ - TV / Movies / Discord · d0bcd49",
+                            "links": [
+                                {
+                                    "name": "d0bcd49",
+                                    "url": "https://github.com/fmhy/edit/commit/d0bcd49fafe9a4638f87bc265cf87325de570c1f#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL425"
                                 }
                             ]
                         },
@@ -240043,13 +240267,20 @@
                                     "url": "https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL75"
                                 }
                             ]
-                        },
+                        }
+                    ]
+                },
+                {
+                    "heading": "Torrent Sites",
+                    "level": "h3",
+                    "text_explanations": [],
+                    "resource_items": [
                         {
-                            "full_text": "67Movies - 4K / Dual Audio / External Subs / Ad-Toggle · 739c35d",
+                            "full_text": "EZTV - TV / Anime · 17ec258",
                             "links": [
                                 {
-                                    "name": "739c35d",
-                                    "url": "https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL21"
+                                    "name": "17ec258",
+                                    "url": "https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d#diff-54ab4b0a8f79b196f629689f4865b9c7621f4f55fc54d5d6af3f0a6cc017810eL920"
                                 }
                             ]
                         }
@@ -240370,6 +240601,31 @@
                     ]
                 },
                 {
+                    "heading": "French / Français",
+                    "level": "h3",
+                    "text_explanations": [],
+                    "resource_items": [
+                        {
+                            "full_text": "⁠FlixVison - Movies / TV / Anime · 17ec258",
+                            "links": [
+                                {
+                                    "name": "17ec258",
+                                    "url": "https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d#diff-6eea4919f81ab0504b7334ce05d6ae08bf3fb4332847bb15871e37b4b05bcf03L467"
+                                }
+                            ]
+                        },
+                        {
+                            "full_text": "yablom - Movies / TV / Anime · 17ec258",
+                            "links": [
+                                {
+                                    "name": "17ec258",
+                                    "url": "https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d#diff-6eea4919f81ab0504b7334ce05d6ae08bf3fb4332847bb15871e37b4b05bcf03L468"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
                     "heading": "German / Deutsch",
                     "level": "h3",
                     "text_explanations": [],
@@ -240414,15 +240670,6 @@
                                 {
                                     "name": "8eb852a",
                                     "url": "https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2#diff-6eea4919f81ab0504b7334ce05d6ae08bf3fb4332847bb15871e37b4b05bcf03L748"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "1Shows - Movies / TV / Anime / Auto-Next / 4K Note · 739c35d",
-                            "links": [
-                                {
-                                    "name": "739c35d",
-                                    "url": "https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991#diff-6eea4919f81ab0504b7334ce05d6ae08bf3fb4332847bb15871e37b4b05bcf03L739"
                                 }
                             ]
                         }
@@ -240825,6 +241072,22 @@
                     "resource_items": []
                 },
                 {
+                    "heading": "Searx Instances",
+                    "level": "h3",
+                    "text_explanations": [],
+                    "resource_items": [
+                        {
+                            "full_text": "searloc · 17ec258",
+                            "links": [
+                                {
+                                    "name": "17ec258",
+                                    "url": "https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d#diff-1e47e7218df597c79a882aa1c109e42c332234bd8c92e1c493a788f8f64bb328L277"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
                     "heading": "SMS Verification Sites",
                     "level": "h3",
                     "text_explanations": [],
@@ -241050,15 +241313,6 @@
                             ]
                         },
                         {
-                            "full_text": "Screen-Sharing - Web-Based Screen Sharing · 739c35d",
-                            "links": [
-                                {
-                                    "name": "739c35d",
-                                    "url": "https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991#diff-4beefdf2c5ab826161d5d11bb50853585bff157b69a9e83e36b6e143ddb744a3L14"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Uguu - 128MB / 3 Hours / GitHub · 8eb852a",
                             "links": [
                                 {
@@ -241073,15 +241327,6 @@
                                 {
                                     "name": "b033ec6",
                                     "url": "https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36#diff-4beefdf2c5ab826161d5d11bb50853585bff157b69a9e83e36b6e143ddb744a3L63"
-                                }
-                            ]
-                        },
-                        {
-                            "full_text": "Vidoza - 15GB / 15 Days / Requires Sign-Up · 739c35d",
-                            "links": [
-                                {
-                                    "name": "739c35d",
-                                    "url": "https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991#diff-4beefdf2c5ab826161d5d11bb50853585bff157b69a9e83e36b6e143ddb744a3L60"
                                 }
                             ]
                         }
@@ -241100,7 +241345,7 @@
                     "heading": "App / Site Mockups",
                     "level": "h2",
                     "text_explanations": [
-                        "PostSpark,Mockup World,DeviceShots,MockMagic,zippypixels,Mockuphone,TheMockupClub,RiseShot,Upmock,LS Graphics,Picasso,mrmockup,mockupnest,Jam Mockup"
+                        "PostSpark,Mockup World,DeviceShots,MockMagic,zippypixels,Mockuphone,TheMockupClub,RiseShot,LS Graphics,Picasso,mrmockup,mockupnest,Jam Mockup"
                     ],
                     "resource_items": [
                         {
@@ -242088,7 +242333,7 @@
                     "heading": "MyAnimeList Tools",
                     "level": "h3",
                     "text_explanations": [
-                        "Profile Extension / Stats/Scripts/Stats / Badges/Search Helper/Hide Seen/Export/Site Sync/MALSync Discord/API/Tier Lists"
+                        "Profile Extension / Stats/Scripts/Stats / Badges/Search Helper/Hide Seen/Export/Site Sync/MALSync Discord/API"
                     ],
                     "resource_items": []
                 },
@@ -242096,7 +242341,7 @@
                     "heading": "AniList Tools",
                     "level": "h3",
                     "text_explanations": [
-                        "Multiple Tools/Extras/List Comparison / Migration/MPV Sync/Tier Lists"
+                        "Multiple Tools/Extras/List Comparison / Migration/MPV Sync"
                     ],
                     "resource_items": []
                 },
@@ -242461,7 +242706,7 @@
                     "heading": "Proxy Lists",
                     "level": "h2",
                     "text_explanations": [
-                        "Free-Proxy-List/Web Proxy,OpenProxyList,ProxyScrape,hide.my proxy list,spys.one,cyber-gateway,geonode,freeproxyupdate,proxydocker,proxyhub,proxydb,advanced.name,monosans list,premiumproxy,Proxynova,⁠GetFreeProxy/GitHub"
+                        "Free-Proxy-List/Web Proxy,OpenProxyList,ProxyScrape,hide.my proxy list,spys.one,cyber-gateway,geonode,freeproxyupdate,proxydocker,proxyhub,proxydb,advanced.name,monosans list,premiumproxy,⁠GetFreeProxy/GitHub"
                     ],
                     "resource_items": [
                         {
@@ -242565,15 +242810,6 @@
                             ]
                         },
                         {
-                            "full_text": "searloc",
-                            "links": [
-                                {
-                                    "name": "searloc",
-                                    "url": "https://searloc.org/"
-                                }
-                            ]
-                        },
-                        {
                             "full_text": "Gruble",
                             "links": [
                                 {
@@ -242596,7 +242832,8 @@
                     "heading": "SMS Verification Sites",
                     "level": "h2",
                     "text_explanations": [
-                        "⁠Google Voice,⁠eSIM Plus,TemporaryNumber,TextNow,GetFreeSMSNUmber,Receive SMS Live,Smser,Receive SMS Online,temporary-phone-number,storytrain,Temp Number,receive-smss,receive-sms-free,quackr,smsnator,anonymsms,receivesmsonline,7sim,yunjiema,yunduanxin,free-sms-receive,receivefreesms,smspinverify,receivefreesms.net,smspool,receivesms,PVAPins,⁠OnlineSim,⁠ReceiveSMSFast,Receive-SMS,⁠Verify SMS,⁠TempSMSOnline,SMSReceiveFree,⁠Sanalonay,⁠Text Verification,⁠Online Sim,⁠FreePhone,⁠FreeReceiveSMS,ZUSMS,PVAcodes,Anosim,⁠Receive SMS,⁠Online Sim,⁠GetSMS,⁠DogeSMS,indiannumber,⁠SMSS,⁠Cloakmobile,⁠asms,⁠Instant SMS,⁠Global Free SMS,⁠Dogrulat"
+                        "[*⁠eSIM Plus",
+                        "⁠Google Voice,TemporaryNumber,TextNow,GetFreeSMSNUmber,Receive SMS Live,Smser,Receive SMS Online,temporary-phone-number,storytrain,Temp Number,receive-smss,receive-sms-free,quackr,smsnator,anonymsms,receivesmsonline,7sim,yunjiema,yunduanxin,free-sms-receive,receivefreesms,smspinverify,receivefreesms.net,smspool,receivesms,PVAPins,⁠OnlineSim,⁠ReceiveSMSFast,Receive-SMS,⁠Verify SMS,⁠TempSMSOnline,SMSReceiveFree,⁠Sanalonay,⁠Text Verification,⁠Online Sim,⁠FreePhone,⁠FreeReceiveSMS,ZUSMS,PVAcodes,Anosim,⁠Receive SMS,⁠Online Sim,⁠GetSMS,⁠DogeSMS,indiannumber,⁠SMSS,⁠Cloakmobile,⁠asms,⁠Instant SMS,⁠Global Free SMS,⁠Dogrulat,⁠SMSPortal"
                     ],
                     "resource_items": [
                         {
