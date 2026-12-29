@@ -5953,6 +5953,31 @@
           }
         },
         {
+          "id": "hentaiguru",
+          "title": "Hentai Guru",
+          "link": "https://hentai.guru/",
+          "icon": "https://static.everythingmoe.com/icons/hentaiguru.png",
+          "tags": [
+            "nsfw"
+          ],
+          "rank": 41,
+          "is_licensed": false,
+          "is_nsfw": true,
+          "has_details": true,
+          "status": "active",
+          "section": "hentai",
+          "details": {
+            "positives": [
+              "Decent track record",
+              "Self-hosted videos"
+            ],
+            "negatives": [
+              "Some old videos are broken",
+              "Basic website"
+            ]
+          }
+        },
+        {
           "id": "hentaiforme",
           "title": "hentai-for.me",
           "link": "https://hentai-for.net/",
@@ -5960,7 +5985,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 41,
+          "rank": 42,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -5988,7 +6013,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 42,
+          "rank": 43,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6011,7 +6036,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 43,
+          "rank": 44,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6042,7 +6067,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 44,
+          "rank": 45,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6066,7 +6091,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 45,
+          "rank": 46,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6084,7 +6109,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 46,
+          "rank": 47,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6110,7 +6135,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 47,
+          "rank": 48,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6136,7 +6161,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 48,
+          "rank": 49,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6169,7 +6194,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 49,
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6192,7 +6217,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 50,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6215,7 +6240,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 51,
+          "rank": 52,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6245,7 +6270,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 52,
+          "rank": 53,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -6267,7 +6292,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 53,
+          "rank": 54,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7822,6 +7847,9 @@
               "Large library",
               "Modern interface",
               "Multi language selection"
+            ],
+            "negatives": [
+              "Have some duplicate entries"
             ],
             "ex-altlinks": [
               {
@@ -14395,12 +14423,34 @@
           }
         },
         {
+          "id": "novelcodexorg",
+          "title": "NovelCodex.org",
+          "link": "https://novelcodex.org/",
+          "icon": "https://static.everythingmoe.com/icons/novelcodexorg.png",
+          "tags": [],
+          "rank": 50,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "novel",
+          "details": {
+            "positives": [
+              "Large library"
+            ],
+            "negatives": [
+              "Paywall some chapters"
+            ],
+            "info": "note: Unrelated with <a href=\"/s/novelcodex\">NovelCodex</a>"
+          }
+        },
+        {
           "id": "boxnovel",
           "title": "Novgo",
           "link": "https://novgo.net/",
           "icon": "https://static.everythingmoe.com/icons/novgoco.png",
           "tags": [],
-          "rank": 50,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14429,7 +14479,7 @@
           "link": "https://ranovel.com/",
           "icon": "https://static.everythingmoe.com/icons/ranovel.png",
           "tags": [],
-          "rank": 51,
+          "rank": 52,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14445,7 +14495,7 @@
           "link": "https://wuxiadreams.com/",
           "icon": "https://static.everythingmoe.com/icons/wuxiadreams.png",
           "tags": [],
-          "rank": 52,
+          "rank": 53,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14467,7 +14517,7 @@
           "link": "https://fullnovels.com/",
           "icon": "https://static.everythingmoe.com/icons/fullnovels.png",
           "tags": [],
-          "rank": 53,
+          "rank": 54,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14507,7 +14557,7 @@
           "tags": [
             "licensed"
           ],
-          "rank": 54,
+          "rank": 55,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -14530,7 +14580,7 @@
           "link": "https://wetriedtls.com/",
           "icon": "https://static.everythingmoe.com/icons/wetriedtls.png",
           "tags": [],
-          "rank": 55,
+          "rank": 56,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14554,7 +14604,7 @@
           "tags": [
             "DDL"
           ],
-          "rank": 56,
+          "rank": 57,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14578,7 +14628,7 @@
           "tags": [
             "Official Rips"
           ],
-          "rank": 57,
+          "rank": 58,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14606,7 +14656,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 58,
+          "rank": 59,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14630,7 +14680,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 59,
+          "rank": 60,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14657,7 +14707,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 60,
+          "rank": 61,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14683,7 +14733,7 @@
             "MTL",
             "login"
           ],
-          "rank": 61,
+          "rank": 62,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14708,7 +14758,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 62,
+          "rank": 63,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14733,7 +14783,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 63,
+          "rank": 64,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14754,7 +14804,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 64,
+          "rank": 65,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -14771,6 +14821,42 @@
           }
         },
         {
+          "id": "goblinshelf",
+          "title": "Goblin Shelf",
+          "link": "https://goblinshelf.com/",
+          "icon": "https://static.everythingmoe.com/icons/goblinshelf.png",
+          "tags": [
+            "MTL"
+          ],
+          "rank": 66,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "novel",
+          "details": {
+            "info": "note: No review yet. MTL mostly of Novelpia novels"
+          }
+        },
+        {
+          "id": "novelfreely",
+          "title": "NovelFreely",
+          "link": "https://novelfreely.com/",
+          "icon": "https://static.everythingmoe.com/icons/novelfreely.png",
+          "tags": [
+            "MTL"
+          ],
+          "rank": 67,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "novel",
+          "details": {
+            "info": "note: No review yet."
+          }
+        },
+        {
           "id": "mtlbooks",
           "title": "MTL Books",
           "link": "https://mtlbooks.com/",
@@ -14778,7 +14864,7 @@
           "tags": [
             "MTL"
           ],
-          "rank": 65,
+          "rank": 68,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -15148,7 +15234,7 @@
         {
           "id": "katdrama",
           "title": "DramaHQ",
-          "link": "https://dramahq.tv/",
+          "link": "https://dramahq.to/",
           "icon": "https://static.everythingmoe.com/icons/katdrama.png",
           "tags": [],
           "rank": 11,
@@ -18309,7 +18395,7 @@
                 "url": "https://github.com/medium-gh/scancore"
               }
             ],
-            "info": "note: Support Mihon, anioymi, cloudstream, stremio, echo extensions"
+            "info": "note: Support Mihon, aniyomi, mana, cloudstream, stremio, echo extensions"
           }
         },
         {
@@ -19016,7 +19102,7 @@
               "Extension installed separately",
               "Not in App store"
             ],
-            "info": "note: Uses same extension with <a href=\"/s/soraios\">Luna</a>, and <a href=\"/s/seanime\">Seanime</a>.",
+            "info": "note: Uses same extension with <a href=\"/s/soraios\">Luna</a>, <a href=\"https://wotaku.wiki/ext/mana\">Mana</a>, and <a href=\"/s/seanime\">Seanime</a>.",
             "altlinks": [
               {
                 "name": "Extensions",
@@ -24629,6 +24715,32 @@
           }
         },
         {
+          "id": "novelcodex",
+          "title": "NovelCodex",
+          "link": "https://www.novelcodex.com/",
+          "icon": "https://static.everythingmoe.com/icons/novelcodex.png",
+          "tags": [
+            "LN"
+          ],
+          "rank": 33,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "database",
+          "details": {
+            "positives": [
+              "Light Novel database + Tracker",
+              "Link to official sources"
+            ],
+            "negatives": [
+              "Short track record",
+              "Minimal information"
+            ],
+            "info": "note: Made by <a href=\"/s/lightnovelpub\">LightNovelWorld</a>, comments are transferred."
+          }
+        },
+        {
           "id": "hoshika",
           "title": "Hoshika",
           "link": "https://hoshika.app/",
@@ -24639,7 +24751,7 @@
             "LN",
             "new"
           ],
-          "rank": 33,
+          "rank": 34,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24671,7 +24783,7 @@
             "Manga",
             "LN"
           ],
-          "rank": 34,
+          "rank": 35,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24689,7 +24801,7 @@
           "tags": [
             "Anime"
           ],
-          "rank": 35,
+          "rank": 36,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24705,31 +24817,6 @@
               "Small library",
               "Barebone features"
             ]
-          }
-        },
-        {
-          "id": "novelcodex",
-          "title": "NovelCodex",
-          "link": "https://www.novelcodex.com/",
-          "icon": "https://static.everythingmoe.com/icons/novelcodex.png",
-          "tags": [
-            "LN"
-          ],
-          "rank": 36,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "database",
-          "details": {
-            "positives": [
-              "Light Novel database + Tracker"
-            ],
-            "negatives": [
-              "Short track record",
-              "Minimal information"
-            ],
-            "info": "note: Made by <a href=\"/s/lightnovelpub\">LightNovelWorld</a>, comments are transferred."
           }
         },
         {
@@ -25058,12 +25145,36 @@
           }
         },
         {
+          "id": "webnovelfinder",
+          "title": "WebNovelFinder",
+          "link": "https://webnovelfinder.com/",
+          "icon": "https://static.everythingmoe.com/icons/webnovelfinder.png",
+          "tags": [
+            "LN"
+          ],
+          "rank": 50,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "database",
+          "details": {
+            "positives": [
+              "Light Novel database + Tracker",
+              "Link to official sources"
+            ],
+            "negatives": [
+              "Short track record"
+            ]
+          }
+        },
+        {
           "id": "asunatracks",
           "title": "AsunaTracks",
           "link": "https://asunatracks.space/",
           "icon": "https://static.everythingmoe.com/icons/asunatracks.png",
           "tags": [],
-          "rank": 50,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25088,7 +25199,7 @@
             "Char",
             "char"
           ],
-          "rank": 51,
+          "rank": 52,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -25104,7 +25215,7 @@
           "link": "https://absoluteterritory.moe/",
           "icon": "https://static.everythingmoe.com/icons/absoluteterritory.png",
           "tags": [],
-          "rank": 52,
+          "rank": 53,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -47751,6 +47862,31 @@
         "info": "note: also provides nsfw manga / doujin"
       }
     },
+    "hentaiguru": {
+      "id": "hentaiguru",
+      "title": "Hentai Guru",
+      "link": "https://hentai.guru/",
+      "icon": "https://static.everythingmoe.com/icons/hentaiguru.png",
+      "tags": [
+        "nsfw"
+      ],
+      "is_licensed": false,
+      "is_nsfw": true,
+      "status": "active",
+      "sections": [
+        "hentai"
+      ],
+      "details": {
+        "positives": [
+          "Decent track record",
+          "Self-hosted videos"
+        ],
+        "negatives": [
+          "Some old videos are broken",
+          "Basic website"
+        ]
+      }
+    },
     "hentaiforme": {
       "id": "hentaiforme",
       "title": "hentai-for.me",
@@ -49603,6 +49739,9 @@
           "Large library",
           "Modern interface",
           "Multi language selection"
+        ],
+        "negatives": [
+          "Have some duplicate entries"
         ],
         "ex-altlinks": [
           {
@@ -56157,6 +56296,28 @@
         ]
       }
     },
+    "novelcodexorg": {
+      "id": "novelcodexorg",
+      "title": "NovelCodex.org",
+      "link": "https://novelcodex.org/",
+      "icon": "https://static.everythingmoe.com/icons/novelcodexorg.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "novel"
+      ],
+      "details": {
+        "positives": [
+          "Large library"
+        ],
+        "negatives": [
+          "Paywall some chapters"
+        ],
+        "info": "note: Unrelated with <a href=\"/s/novelcodex\">NovelCodex</a>"
+      }
+    },
     "boxnovel": {
       "id": "boxnovel",
       "title": "Novgo",
@@ -56533,6 +56694,42 @@
         ]
       }
     },
+    "goblinshelf": {
+      "id": "goblinshelf",
+      "title": "Goblin Shelf",
+      "link": "https://goblinshelf.com/",
+      "icon": "https://static.everythingmoe.com/icons/goblinshelf.png",
+      "tags": [
+        "MTL"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "novel"
+      ],
+      "details": {
+        "info": "note: No review yet. MTL mostly of Novelpia novels"
+      }
+    },
+    "novelfreely": {
+      "id": "novelfreely",
+      "title": "NovelFreely",
+      "link": "https://novelfreely.com/",
+      "icon": "https://static.everythingmoe.com/icons/novelfreely.png",
+      "tags": [
+        "MTL"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "novel"
+      ],
+      "details": {
+        "info": "note: No review yet."
+      }
+    },
     "mtlbooks": {
       "id": "mtlbooks",
       "title": "MTL Books",
@@ -56902,7 +57099,7 @@
     "katdrama": {
       "id": "katdrama",
       "title": "DramaHQ",
-      "link": "https://dramahq.tv/",
+      "link": "https://dramahq.to/",
       "icon": "https://static.everythingmoe.com/icons/katdrama.png",
       "tags": [],
       "is_licensed": false,
@@ -60045,7 +60242,7 @@
             "url": "https://github.com/medium-gh/scancore"
           }
         ],
-        "info": "note: Support Mihon, anioymi, cloudstream, stremio, echo extensions"
+        "info": "note: Support Mihon, aniyomi, mana, cloudstream, stremio, echo extensions"
       }
     },
     "hikari": {
@@ -60752,7 +60949,7 @@
           "Extension installed separately",
           "Not in App store"
         ],
-        "info": "note: Uses same extension with <a href=\"/s/soraios\">Luna</a>, and <a href=\"/s/seanime\">Seanime</a>.",
+        "info": "note: Uses same extension with <a href=\"/s/soraios\">Luna</a>, <a href=\"https://wotaku.wiki/ext/mana\">Mana</a>, and <a href=\"/s/seanime\">Seanime</a>.",
         "altlinks": [
           {
             "name": "Extensions",
@@ -66328,6 +66525,32 @@
         "info": "note: Previously this site link to where you can read, now only tracker & DB."
       }
     },
+    "novelcodex": {
+      "id": "novelcodex",
+      "title": "NovelCodex",
+      "link": "https://www.novelcodex.com/",
+      "icon": "https://static.everythingmoe.com/icons/novelcodex.png",
+      "tags": [
+        "LN"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "database"
+      ],
+      "details": {
+        "positives": [
+          "Light Novel database + Tracker",
+          "Link to official sources"
+        ],
+        "negatives": [
+          "Short track record",
+          "Minimal information"
+        ],
+        "info": "note: Made by <a href=\"/s/lightnovelpub\">LightNovelWorld</a>, comments are transferred."
+      }
+    },
     "hoshika": {
       "id": "hoshika",
       "title": "Hoshika",
@@ -66405,31 +66628,6 @@
           "Small library",
           "Barebone features"
         ]
-      }
-    },
-    "novelcodex": {
-      "id": "novelcodex",
-      "title": "NovelCodex",
-      "link": "https://www.novelcodex.com/",
-      "icon": "https://static.everythingmoe.com/icons/novelcodex.png",
-      "tags": [
-        "LN"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "database"
-      ],
-      "details": {
-        "positives": [
-          "Light Novel database + Tracker"
-        ],
-        "negatives": [
-          "Short track record",
-          "Minimal information"
-        ],
-        "info": "note: Made by <a href=\"/s/lightnovelpub\">LightNovelWorld</a>, comments are transferred."
       }
     },
     "wholesomelist": {
@@ -66754,6 +66952,30 @@
         "negatives": [
           "Only aggregate data",
           "New site"
+        ]
+      }
+    },
+    "webnovelfinder": {
+      "id": "webnovelfinder",
+      "title": "WebNovelFinder",
+      "link": "https://webnovelfinder.com/",
+      "icon": "https://static.everythingmoe.com/icons/webnovelfinder.png",
+      "tags": [
+        "LN"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "database"
+      ],
+      "details": {
+        "positives": [
+          "Light Novel database + Tracker",
+          "Link to official sources"
+        ],
+        "negatives": [
+          "Short track record"
         ]
       }
     },
