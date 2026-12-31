@@ -383,7 +383,7 @@
         {
           "id": "anizone",
           "title": "AniZone",
-          "link": "https://anizone.to/",
+          "link": "https://anizone.st/",
           "icon": "https://static.everythingmoe.com/icons/anizone.png",
           "tags": [
             "Self-host",
@@ -3431,6 +3431,10 @@
               {
                 "name": "Animenova",
                 "url": "https://animenova.buzz/home"
+              },
+              {
+                "name": "AniFugen",
+                "url": "https://anifugen.site/"
               }
             ],
             "info": "note: each made by different people, uses third party embed.",
@@ -3609,6 +3613,10 @@
               {
                 "name": "Allwish",
                 "url": "https://all-wish.me/home"
+              },
+              {
+                "name": "NikaStream",
+                "url": "https://nikastream.blog/"
               }
             ],
             "ex-altlinks": [
@@ -3764,6 +3772,8 @@
           "link": "https://animio.co/",
           "icon": "https://static.everythingmoe.com/icons/animio.png",
           "tags": [
+            "Scraper",
+            "Soft-sub",
             "mult"
           ],
           "rank": 99,
@@ -17938,16 +17948,18 @@
           }
         },
         {
-          "id": "mirujs",
-          "title": "Miru",
-          "link": "https://miru.js.org/en/",
-          "icon": "https://static.everythingmoe.com/icons/miruapp.png",
+          "id": "mangadownloader",
+          "title": "manga downloader",
+          "link": "https://mangadownloader.cat/",
+          "icon": "https://static.everythingmoe.com/icons/mangadownloader.png",
           "tags": [
-            "Android",
             "Windows",
-            "Anime",
+            "MacOS",
+            "iOS",
+            "Linux",
+            "Android",
             "Manga",
-            "Light Novel"
+            "NEW"
           ],
           "rank": 20,
           "is_licensed": false,
@@ -17957,35 +17969,25 @@
           "section": "apps",
           "details": {
             "positives": [
-              "Support anime, manga & novel",
-              "Open extension system",
-              "Support both android & windows",
+              "Manga downloader app",
+              "Cross platform",
+              "Many sources available",
+              "Bulk download supported",
               "Open source"
             ],
             "negatives": [
-              "Need to install an extension to use",
-              "Basic player & reader features",
-              "Not often maintained"
+              "Manga only"
             ],
             "altlinks": [
               {
-                "name": "Release",
-                "url": "https://github.com/miru-project/miru-app/releases/latest"
-              },
-              {
-                "name": "Alpha",
-                "url": "https://github.com/miru-project/miru-alpha"
-              },
-              {
-                "name": "Extensions",
-                "url": "https://miru-repo.0n0.dev/"
-              },
-              {
                 "name": "Git repo",
-                "url": "https://github.com/miru-project/miru-app"
+                "url": "https://github.com/elboletaire/manga-downloader"
+              },
+              {
+                "name": "Release",
+                "url": "https://github.com/elboletaire/manga-downloader/releases/latest"
               }
-            ],
-            "info": "note: Extension already included in the app. Click button on top right of the screen to select extension and enable it. You can edit extension code directly in the app. You can enable NSFW extensions on setting."
+            ]
           }
         },
         {
@@ -18075,44 +18077,6 @@
           }
         },
         {
-          "id": "mangadownloader",
-          "title": "manga downloader",
-          "link": "https://mangadownloader.cat/",
-          "icon": "https://static.everythingmoe.com/icons/mangadownloader.png",
-          "tags": [
-            "DESKTOP",
-            "NEW"
-          ],
-          "rank": 23,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "apps",
-          "details": {
-            "positives": [
-              "Manga downloader app",
-              "Many sources available",
-              "Bulk download supported",
-              "Open source"
-            ],
-            "negatives": [
-              "Windows only",
-              "Manga only"
-            ],
-            "altlinks": [
-              {
-                "name": "Git repo",
-                "url": "https://github.com/elboletaire/manga-downloader"
-              },
-              {
-                "name": "Release",
-                "url": "https://github.com/elboletaire/manga-downloader/releases/latest"
-              }
-            ]
-          }
-        },
-        {
           "id": "fmd2",
           "title": "FMD2",
           "link": "https://github.com/dazedcat19/FMD2",
@@ -18122,7 +18086,7 @@
             "Manga",
             "DESKTOP"
           ],
-          "rank": 24,
+          "rank": 23,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18160,7 +18124,7 @@
             "Linux",
             "Anime"
           ],
-          "rank": 25,
+          "rank": 24,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18206,7 +18170,7 @@
             "Anime",
             "Manga"
           ],
-          "rank": 26,
+          "rank": 25,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18243,7 +18207,7 @@
             "Android",
             "Manga"
           ],
-          "rank": 27,
+          "rank": 26,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18280,7 +18244,7 @@
             "Linux",
             "Light Novel"
           ],
-          "rank": 28,
+          "rank": 27,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18309,7 +18273,7 @@
             "Manga",
             "Light Novel"
           ],
-          "rank": 29,
+          "rank": 28,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18361,7 +18325,7 @@
             "Manga",
             "Light Novel"
           ],
-          "rank": 30,
+          "rank": 29,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18406,7 +18370,7 @@
             "Android",
             "Light Novel"
           ],
-          "rank": 31,
+          "rank": 30,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18449,7 +18413,7 @@
             "Light Novel",
             "new"
           ],
-          "rank": 32,
+          "rank": 31,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18489,7 +18453,7 @@
             "Manga",
             "new"
           ],
-          "rank": 33,
+          "rank": 32,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18515,53 +18479,6 @@
           }
         },
         {
-          "id": "nyora",
-          "title": "Nyora",
-          "link": "https://nyora.xyz/",
-          "icon": "https://static.everythingmoe.com/icons/nyora.png",
-          "tags": [
-            "Android",
-            "Windows",
-            "Manga",
-            "new"
-          ],
-          "rank": 34,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "apps",
-          "details": {
-            "positives": [
-              "Manga reading app",
-              "Cross platform (Android, iOS, Mac, Windows, Linux)",
-              "Open source"
-            ],
-            "negatives": [
-              "Android version need to install an extension to use",
-              "Extension installed separately"
-            ],
-            "altlinks": [
-              {
-                "name": "web",
-                "url": "https://web.nyora.xyz/"
-              },
-              {
-                "name": "cli",
-                "url": "https://github.com/Nyora-Manga/nyora-python"
-              },
-              {
-                "name": "Git repo",
-                "url": "https://github.com/Nyora-Manga"
-              },
-              {
-                "name": "Extensions",
-                "url": "https://nyora.xyz/docs/android-add-sources/"
-              }
-            ]
-          }
-        },
-        {
           "id": "fushimoe",
           "title": "Fushi",
           "link": "https://fushi.moe/",
@@ -18576,7 +18493,7 @@
             "Novel",
             "new"
           ],
-          "rank": 35,
+          "rank": 33,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18605,6 +18522,57 @@
           }
         },
         {
+          "id": "mirujs",
+          "title": "Miru",
+          "link": "https://miru.js.org/en/",
+          "icon": "https://static.everythingmoe.com/icons/miruapp.png",
+          "tags": [
+            "Android",
+            "Windows",
+            "Anime",
+            "Manga",
+            "Light Novel"
+          ],
+          "rank": 34,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Support anime, manga & novel",
+              "Open extension system",
+              "Support both android & windows",
+              "Open source"
+            ],
+            "negatives": [
+              "Need to install an extension to use",
+              "Basic player & reader features",
+              "Rarely maintained"
+            ],
+            "altlinks": [
+              {
+                "name": "Release",
+                "url": "https://github.com/miru-project/miru-app/releases/latest"
+              },
+              {
+                "name": "Alpha",
+                "url": "https://github.com/miru-project/miru-alpha"
+              },
+              {
+                "name": "Extensions",
+                "url": "https://miru-repo.0n0.dev/"
+              },
+              {
+                "name": "Git repo",
+                "url": "https://github.com/miru-project/miru-app"
+              }
+            ],
+            "info": "note: Extension already included in the app. Click button on top right of the screen to select extension and enable it. You can edit extension code directly in the app. You can enable NSFW extensions on setting."
+          }
+        },
+        {
           "id": "kmangaapp",
           "title": "K MANGA",
           "link": "https://kmanga.kodansha.com/",
@@ -18615,7 +18583,7 @@
             "Manga",
             "licensed"
           ],
-          "rank": 36,
+          "rank": 35,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -18655,7 +18623,7 @@
             "Manga",
             "licensed"
           ],
-          "rank": 37,
+          "rank": 36,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -18696,7 +18664,7 @@
             "Manga",
             "licensed"
           ],
-          "rank": 38,
+          "rank": 37,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -18738,7 +18706,7 @@
             "Manga",
             "universal"
           ],
-          "rank": 39,
+          "rank": 38,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18783,7 +18751,7 @@
             "Manga",
             "Novel"
           ],
-          "rank": 40,
+          "rank": 39,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18819,44 +18787,6 @@
           }
         },
         {
-          "id": "shonenx",
-          "title": "ShonenX",
-          "link": "https://shonenx.vercel.app/",
-          "icon": "https://static.everythingmoe.com/icons/shonenx.png",
-          "tags": [
-            "Android",
-            "Windows",
-            "Linux",
-            "Anime"
-          ],
-          "rank": 41,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "apps",
-          "details": {
-            "positives": [
-              "Anime streaming app",
-              "Nice interface",
-              "Works on Windows, Linux, and Android"
-            ],
-            "negatives": [
-              "Few source options"
-            ],
-            "altlinks": [
-              {
-                "name": "Git repo",
-                "url": "https://github.com/Darkx-dev/ShonenX"
-              },
-              {
-                "name": "Release",
-                "url": "https://github.com/roshancodespace/ShonenX/releases/latest"
-              }
-            ]
-          }
-        },
-        {
           "id": "animetvapp",
           "title": "AnimeTV",
           "link": "https://github.com/amarullz/kaicodex/tree/main/generated/bin",
@@ -18868,7 +18798,7 @@
             "Linux",
             "Anime"
           ],
-          "rank": 42,
+          "rank": 40,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18921,7 +18851,7 @@
             "Linux",
             "Light Novel"
           ],
-          "rank": 43,
+          "rank": 41,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18946,6 +18876,44 @@
           }
         },
         {
+          "id": "shonenx",
+          "title": "ShonenX",
+          "link": "https://shonenx.vercel.app/",
+          "icon": "https://static.everythingmoe.com/icons/shonenx.png",
+          "tags": [
+            "Android",
+            "Windows",
+            "Linux",
+            "Anime"
+          ],
+          "rank": 42,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Anime streaming app",
+              "Nice interface",
+              "Works on Windows, Linux, and Android"
+            ],
+            "negatives": [
+              "Few source options"
+            ],
+            "altlinks": [
+              {
+                "name": "Git repo",
+                "url": "https://github.com/Darkx-dev/ShonenX"
+              },
+              {
+                "name": "Release",
+                "url": "https://github.com/roshancodespace/ShonenX/releases/latest"
+              }
+            ]
+          }
+        },
+        {
           "id": "jhentai",
           "title": "JHenTai",
           "link": "https://github.com/jiangtian616/JHenTai",
@@ -18958,7 +18926,7 @@
             "Linux",
             "Manga"
           ],
-          "rank": 44,
+          "rank": 43,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18983,50 +18951,6 @@
           }
         },
         {
-          "id": "tatakai",
-          "title": "Tatakai",
-          "link": "https://tatakai.app/",
-          "icon": "https://static.everythingmoe.com/icons/tatakai.png",
-          "tags": [
-            "Windows",
-            "Android",
-            "iOS",
-            "MacOS",
-            "Anime"
-          ],
-          "rank": 45,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "apps",
-          "details": {
-            "positives": [
-              "Anime watching app",
-              "Support both desktop & mobile",
-              "Nice user interface",
-              "Open source"
-            ],
-            "negatives": [
-              "Need to add an extension to use"
-            ],
-            "altlinks": [
-              {
-                "name": "Release",
-                "url": "https://github.com/snozxyx/tatakai/releases/latest"
-              },
-              {
-                "name": "Git repo",
-                "url": "https://github.com/snozxyx/tatakai"
-              },
-              {
-                "name": "Web",
-                "url": "https://tatakai.me/"
-              }
-            ]
-          }
-        },
-        {
           "id": "ehviewer",
           "title": "Ehviewer",
           "link": "https://github.com/FooIbar/EhViewer",
@@ -19035,7 +18959,7 @@
             "Android",
             "Manga"
           ],
-          "rank": 46,
+          "rank": 44,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19097,7 +19021,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 47,
+          "rank": 45,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19124,7 +19048,7 @@
             "iOS",
             "Manga"
           ],
-          "rank": 48,
+          "rank": 46,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19154,6 +19078,50 @@
           }
         },
         {
+          "id": "tatakai",
+          "title": "Tatakai",
+          "link": "https://tatakai.app/",
+          "icon": "https://static.everythingmoe.com/icons/tatakai.png",
+          "tags": [
+            "Windows",
+            "Android",
+            "iOS",
+            "MacOS",
+            "Anime"
+          ],
+          "rank": 47,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Anime watching app",
+              "Support both desktop & mobile",
+              "Nice user interface",
+              "Open source"
+            ],
+            "negatives": [
+              "Need to add an extension to use"
+            ],
+            "altlinks": [
+              {
+                "name": "Release",
+                "url": "https://github.com/snozxyx/tatakai/releases/latest"
+              },
+              {
+                "name": "Git repo",
+                "url": "https://github.com/snozxyx/tatakai"
+              },
+              {
+                "name": "Web",
+                "url": "https://tatakai.me/"
+              }
+            ]
+          }
+        },
+        {
           "id": "shiroxios",
           "title": "Shirox",
           "link": "https://shiroxapp.github.io/",
@@ -19163,7 +19131,7 @@
             "Anime",
             "Manga"
           ],
-          "rank": 49,
+          "rank": 48,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19204,7 +19172,7 @@
             "iOS",
             "Anime"
           ],
-          "rank": 50,
+          "rank": 49,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19252,7 +19220,7 @@
             "iOS",
             "Anime"
           ],
-          "rank": 51,
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19280,6 +19248,53 @@
               {
                 "name": "Extensions",
                 "url": "https://sora-modules.xdfke.me/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nyora",
+          "title": "Nyora",
+          "link": "https://nyora.xyz/",
+          "icon": "https://static.everythingmoe.com/icons/nyora.png",
+          "tags": [
+            "Android",
+            "Windows",
+            "Manga",
+            "new"
+          ],
+          "rank": 51,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Manga reading app",
+              "Cross platform (Android, iOS, Mac, Windows, Linux)",
+              "Open source"
+            ],
+            "negatives": [
+              "Android version need to install an extension to use",
+              "Extension installed separately"
+            ],
+            "altlinks": [
+              {
+                "name": "web",
+                "url": "https://web.nyora.xyz/"
+              },
+              {
+                "name": "cli",
+                "url": "https://github.com/Nyora-Manga/nyora-python"
+              },
+              {
+                "name": "Git repo",
+                "url": "https://github.com/Nyora-Manga"
+              },
+              {
+                "name": "Extensions",
+                "url": "https://nyora.xyz/docs/android-add-sources/"
               }
             ]
           }
@@ -23976,8 +23991,7 @@
           "icon": "https://static.everythingmoe.com/icons/mangabaka.png",
           "tags": [
             "Manga",
-            "MANGA",
-            "NEW"
+            "MANGA"
           ],
           "rank": 3,
           "is_licensed": false,
@@ -24222,42 +24236,6 @@
           }
         },
         {
-          "id": "vocadb",
-          "title": "VocaDB",
-          "link": "https://vocadb.net/",
-          "icon": "https://static.everythingmoe.com/icons/vocadb.png",
-          "tags": [
-            "Music",
-            "VOCALOID"
-          ],
-          "rank": 12,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "database",
-          "details": {
-            "positives": [
-              "Vocaloid, UTAU and other singing synthesizers Database",
-              "Detailed information & links",
-              "Embed playable MV from YT, niconico, etc"
-            ],
-            "negatives": [
-              "Old user interface"
-            ],
-            "altlinks": [
-              {
-                "name": "touhoudb",
-                "url": "https://touhoudb.com/"
-              },
-              {
-                "name": "utaitedb",
-                "url": "https://utaitedb.net/"
-              }
-            ]
-          }
-        },
-        {
           "id": "aplanet",
           "title": "AnimePlanet",
           "link": "https://www.anime-planet.com/",
@@ -24266,7 +24244,7 @@
             "Anime",
             "Manga"
           ],
-          "rank": 13,
+          "rank": 12,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24294,7 +24272,7 @@
             "Manga",
             "NEW"
           ],
-          "rank": 14,
+          "rank": 13,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24321,7 +24299,7 @@
             "LN",
             "NEW"
           ],
-          "rank": 15,
+          "rank": 14,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24358,7 +24336,7 @@
             "LN",
             "NEW"
           ],
-          "rank": 16,
+          "rank": 15,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24380,7 +24358,7 @@
           "tags": [
             "LN"
           ],
-          "rank": 17,
+          "rank": 16,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24401,7 +24379,7 @@
           "tags": [
             "LN"
           ],
-          "rank": 18,
+          "rank": 17,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24421,6 +24399,42 @@
               {
                 "name": "Recommendations",
                 "url": "https://www.novelupdates.com/recommendation-lists/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "vocadb",
+          "title": "VocaDB",
+          "link": "https://vocadb.net/",
+          "icon": "https://static.everythingmoe.com/icons/vocadb.png",
+          "tags": [
+            "Music",
+            "VOCALOID"
+          ],
+          "rank": 18,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "database",
+          "details": {
+            "positives": [
+              "Vocaloid, UTAU and other singing synthesizers Database",
+              "Detailed information & links",
+              "Embed playable MV from YT, niconico, etc"
+            ],
+            "negatives": [
+              "Old user interface"
+            ],
+            "altlinks": [
+              {
+                "name": "touhoudb",
+                "url": "https://touhoudb.com/"
+              },
+              {
+                "name": "utaitedb",
+                "url": "https://utaitedb.net/"
               }
             ]
           }
@@ -24531,6 +24545,45 @@
           }
         },
         {
+          "id": "konsumr",
+          "title": "konsumr",
+          "link": "https://www.konsumr.com/",
+          "icon": "https://static.everythingmoe.com/icons/konsumr.png",
+          "tags": [
+            "Anime",
+            "Manga",
+            "LN"
+          ],
+          "rank": 23,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "database",
+          "details": {
+            "positives": [
+              "Anime, Manga & LN tracker",
+              "Track volumes & releases versions",
+              "Nice modern interface"
+            ],
+            "negatives": [
+              "Smaller library",
+              "Relatively new"
+            ],
+            "info": "note: Detailed physical manga collection tracking editions, cover variants, etc.",
+            "altlinks": [
+              {
+                "name": "iOS",
+                "url": "https://apps.apple.com/app/id6777552181"
+              },
+              {
+                "name": "Android",
+                "url": "https://play.google.com/store/apps/details?id=com.konsumr.app"
+              }
+            ]
+          }
+        },
+        {
           "id": "vgmdb",
           "title": "VGMdb",
           "link": "https://vgmdb.net/",
@@ -24539,7 +24592,7 @@
             "Music",
             "MUSIC"
           ],
-          "rank": 23,
+          "rank": 24,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24551,33 +24604,6 @@
               "Game albums, composers, tracklists, cover scans, etc"
             ],
             "info": "note: Although general, it mostly only contain japanese / otaku games."
-          }
-        },
-        {
-          "id": "kitsu",
-          "title": "Kitsu",
-          "link": "https://kitsu.app/",
-          "icon": "https://static.everythingmoe.com/icons/kitsu.png",
-          "tags": [
-            "Anime"
-          ],
-          "rank": 24,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "database",
-          "details": {
-            "positives": [
-              "Anime Tracker",
-              "Focus more on Community (like social media)",
-              "Good for finding out overall community reactions for each anime"
-            ],
-            "negatives": [
-              "Less popular",
-              "Lack of detailed anime information",
-              "As a database/tracker, its features are lacking"
-            ]
           }
         },
         {
@@ -24638,13 +24664,12 @@
           }
         },
         {
-          "id": "konsumr",
-          "title": "konsumr",
-          "link": "https://www.konsumr.com/",
-          "icon": "https://static.everythingmoe.com/icons/konsumr.png",
+          "id": "kitsu",
+          "title": "Kitsu",
+          "link": "https://kitsu.app/",
+          "icon": "https://static.everythingmoe.com/icons/kitsu.png",
           "tags": [
-            "Anime",
-            "Manga"
+            "Anime"
           ],
           "rank": 27,
           "is_licensed": false,
@@ -24654,18 +24679,14 @@
           "section": "database",
           "details": {
             "positives": [
-              "Anime & Manga Tracker",
-              "Nice modern interface"
+              "Anime Tracker",
+              "Focus more on Community (like social media)",
+              "Good for finding out overall community reactions for each anime"
             ],
             "negatives": [
-              "Relatively new"
-            ],
-            "info": "note: Detailed physical manga collection tracking editions, cover variants, etc.",
-            "altlinks": [
-              {
-                "name": "iOS",
-                "url": "https://apps.apple.com/app/id6777552181"
-              }
+              "Less popular",
+              "Lack of detailed anime information",
+              "As a database/tracker, its features are lacking"
             ]
           }
         },
@@ -27343,7 +27364,7 @@
         },
         {
           "id": "fmhy",
-          "title": "FMHY Anime Guide",
+          "title": "FMHY Guide",
           "link": "https://fmhy.net/beginners-guide#anime",
           "icon": "https://static.everythingmoe.com/icons/fmhy.png",
           "tags": [],
@@ -27364,6 +27385,10 @@
               "Minimal information"
             ],
             "altlinks": [
+              {
+                "name": "Is It Safe? Guide",
+                "url": "https://rentry.co/is-it-safe-to-download"
+              },
               {
                 "name": "Full Index",
                 "url": "https://fmhy.net/videopiracyguide"
@@ -42391,7 +42416,7 @@
     "anizone": {
       "id": "anizone",
       "title": "AniZone",
-      "link": "https://anizone.to/",
+      "link": "https://anizone.st/",
       "icon": "https://static.everythingmoe.com/icons/anizone.png",
       "tags": [
         "Self-host",
@@ -45439,6 +45464,10 @@
           {
             "name": "Animenova",
             "url": "https://animenova.buzz/home"
+          },
+          {
+            "name": "AniFugen",
+            "url": "https://anifugen.site/"
           }
         ],
         "info": "note: each made by different people, uses third party embed.",
@@ -45617,6 +45646,10 @@
           {
             "name": "Allwish",
             "url": "https://all-wish.me/home"
+          },
+          {
+            "name": "NikaStream",
+            "url": "https://nikastream.blog/"
           }
         ],
         "ex-altlinks": [
@@ -45772,6 +45805,8 @@
       "link": "https://animio.co/",
       "icon": "https://static.everythingmoe.com/icons/animio.png",
       "tags": [
+        "Scraper",
+        "Soft-sub",
         "mult"
       ],
       "is_licensed": false,
@@ -59864,17 +59899,19 @@
         "info": "note: This app forked from <a href=\"/s/mihon\">Mihon</a>. Also support LNReader extensions"
       }
     },
-    "mirujs": {
-      "id": "mirujs",
-      "title": "Miru",
-      "link": "https://miru.js.org/en/",
-      "icon": "https://static.everythingmoe.com/icons/miruapp.png",
+    "mangadownloader": {
+      "id": "mangadownloader",
+      "title": "manga downloader",
+      "link": "https://mangadownloader.cat/",
+      "icon": "https://static.everythingmoe.com/icons/mangadownloader.png",
       "tags": [
-        "Android",
         "Windows",
-        "Anime",
+        "MacOS",
+        "iOS",
+        "Linux",
+        "Android",
         "Manga",
-        "Light Novel"
+        "NEW"
       ],
       "is_licensed": false,
       "is_nsfw": false,
@@ -59884,35 +59921,25 @@
       ],
       "details": {
         "positives": [
-          "Support anime, manga & novel",
-          "Open extension system",
-          "Support both android & windows",
+          "Manga downloader app",
+          "Cross platform",
+          "Many sources available",
+          "Bulk download supported",
           "Open source"
         ],
         "negatives": [
-          "Need to install an extension to use",
-          "Basic player & reader features",
-          "Not often maintained"
+          "Manga only"
         ],
         "altlinks": [
           {
-            "name": "Release",
-            "url": "https://github.com/miru-project/miru-app/releases/latest"
-          },
-          {
-            "name": "Alpha",
-            "url": "https://github.com/miru-project/miru-alpha"
-          },
-          {
-            "name": "Extensions",
-            "url": "https://miru-repo.0n0.dev/"
-          },
-          {
             "name": "Git repo",
-            "url": "https://github.com/miru-project/miru-app"
+            "url": "https://github.com/elboletaire/manga-downloader"
+          },
+          {
+            "name": "Release",
+            "url": "https://github.com/elboletaire/manga-downloader/releases/latest"
           }
-        ],
-        "info": "note: Extension already included in the app. Click button on top right of the screen to select extension and enable it. You can edit extension code directly in the app. You can enable NSFW extensions on setting."
+        ]
       }
     },
     "tachidesk": {
@@ -59997,44 +60024,6 @@
           {
             "name": "Git repo",
             "url": "https://github.com/xgi/houdoku"
-          }
-        ]
-      }
-    },
-    "mangadownloader": {
-      "id": "mangadownloader",
-      "title": "manga downloader",
-      "link": "https://mangadownloader.cat/",
-      "icon": "https://static.everythingmoe.com/icons/mangadownloader.png",
-      "tags": [
-        "DESKTOP",
-        "NEW"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "apps"
-      ],
-      "details": {
-        "positives": [
-          "Manga downloader app",
-          "Many sources available",
-          "Bulk download supported",
-          "Open source"
-        ],
-        "negatives": [
-          "Windows only",
-          "Manga only"
-        ],
-        "altlinks": [
-          {
-            "name": "Git repo",
-            "url": "https://github.com/elboletaire/manga-downloader"
-          },
-          {
-            "name": "Release",
-            "url": "https://github.com/elboletaire/manga-downloader/releases/latest"
           }
         ]
       }
@@ -60441,53 +60430,6 @@
         "info": "note: Support Cloudstream, Aniyomi, Streamio, and custom JSON scraper"
       }
     },
-    "nyora": {
-      "id": "nyora",
-      "title": "Nyora",
-      "link": "https://nyora.xyz/",
-      "icon": "https://static.everythingmoe.com/icons/nyora.png",
-      "tags": [
-        "Android",
-        "Windows",
-        "Manga",
-        "new"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "apps"
-      ],
-      "details": {
-        "positives": [
-          "Manga reading app",
-          "Cross platform (Android, iOS, Mac, Windows, Linux)",
-          "Open source"
-        ],
-        "negatives": [
-          "Android version need to install an extension to use",
-          "Extension installed separately"
-        ],
-        "altlinks": [
-          {
-            "name": "web",
-            "url": "https://web.nyora.xyz/"
-          },
-          {
-            "name": "cli",
-            "url": "https://github.com/Nyora-Manga/nyora-python"
-          },
-          {
-            "name": "Git repo",
-            "url": "https://github.com/Nyora-Manga"
-          },
-          {
-            "name": "Extensions",
-            "url": "https://nyora.xyz/docs/android-add-sources/"
-          }
-        ]
-      }
-    },
     "fushimoe": {
       "id": "fushimoe",
       "title": "Fushi",
@@ -60529,6 +60471,57 @@
             "url": "https://github.com/hajisensai/Fushi/releases/latest"
           }
         ]
+      }
+    },
+    "mirujs": {
+      "id": "mirujs",
+      "title": "Miru",
+      "link": "https://miru.js.org/en/",
+      "icon": "https://static.everythingmoe.com/icons/miruapp.png",
+      "tags": [
+        "Android",
+        "Windows",
+        "Anime",
+        "Manga",
+        "Light Novel"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Support anime, manga & novel",
+          "Open extension system",
+          "Support both android & windows",
+          "Open source"
+        ],
+        "negatives": [
+          "Need to install an extension to use",
+          "Basic player & reader features",
+          "Rarely maintained"
+        ],
+        "altlinks": [
+          {
+            "name": "Release",
+            "url": "https://github.com/miru-project/miru-app/releases/latest"
+          },
+          {
+            "name": "Alpha",
+            "url": "https://github.com/miru-project/miru-alpha"
+          },
+          {
+            "name": "Extensions",
+            "url": "https://miru-repo.0n0.dev/"
+          },
+          {
+            "name": "Git repo",
+            "url": "https://github.com/miru-project/miru-app"
+          }
+        ],
+        "info": "note: Extension already included in the app. Click button on top right of the screen to select extension and enable it. You can edit extension code directly in the app. You can enable NSFW extensions on setting."
       }
     },
     "kmangaapp": {
@@ -60745,44 +60738,6 @@
         "info": "notes: Mostly the same with Suwayomi, but added features such as OCR and more focus as learning tools."
       }
     },
-    "shonenx": {
-      "id": "shonenx",
-      "title": "ShonenX",
-      "link": "https://shonenx.vercel.app/",
-      "icon": "https://static.everythingmoe.com/icons/shonenx.png",
-      "tags": [
-        "Android",
-        "Windows",
-        "Linux",
-        "Anime"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "apps"
-      ],
-      "details": {
-        "positives": [
-          "Anime streaming app",
-          "Nice interface",
-          "Works on Windows, Linux, and Android"
-        ],
-        "negatives": [
-          "Few source options"
-        ],
-        "altlinks": [
-          {
-            "name": "Git repo",
-            "url": "https://github.com/Darkx-dev/ShonenX"
-          },
-          {
-            "name": "Release",
-            "url": "https://github.com/roshancodespace/ShonenX/releases/latest"
-          }
-        ]
-      }
-    },
     "animetvapp": {
       "id": "animetvapp",
       "title": "AnimeTV",
@@ -60872,6 +60827,44 @@
         ]
       }
     },
+    "shonenx": {
+      "id": "shonenx",
+      "title": "ShonenX",
+      "link": "https://shonenx.vercel.app/",
+      "icon": "https://static.everythingmoe.com/icons/shonenx.png",
+      "tags": [
+        "Android",
+        "Windows",
+        "Linux",
+        "Anime"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Anime streaming app",
+          "Nice interface",
+          "Works on Windows, Linux, and Android"
+        ],
+        "negatives": [
+          "Few source options"
+        ],
+        "altlinks": [
+          {
+            "name": "Git repo",
+            "url": "https://github.com/Darkx-dev/ShonenX"
+          },
+          {
+            "name": "Release",
+            "url": "https://github.com/roshancodespace/ShonenX/releases/latest"
+          }
+        ]
+      }
+    },
     "jhentai": {
       "id": "jhentai",
       "title": "JHenTai",
@@ -60905,50 +60898,6 @@
           {
             "name": "Release",
             "url": "https://github.com/jiangtian616/JHenTai/releases/latest"
-          }
-        ]
-      }
-    },
-    "tatakai": {
-      "id": "tatakai",
-      "title": "Tatakai",
-      "link": "https://tatakai.app/",
-      "icon": "https://static.everythingmoe.com/icons/tatakai.png",
-      "tags": [
-        "Windows",
-        "Android",
-        "iOS",
-        "MacOS",
-        "Anime"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "apps"
-      ],
-      "details": {
-        "positives": [
-          "Anime watching app",
-          "Support both desktop & mobile",
-          "Nice user interface",
-          "Open source"
-        ],
-        "negatives": [
-          "Need to add an extension to use"
-        ],
-        "altlinks": [
-          {
-            "name": "Release",
-            "url": "https://github.com/snozxyx/tatakai/releases/latest"
-          },
-          {
-            "name": "Git repo",
-            "url": "https://github.com/snozxyx/tatakai"
-          },
-          {
-            "name": "Web",
-            "url": "https://tatakai.me/"
           }
         ]
       }
@@ -61080,6 +61029,50 @@
         ]
       }
     },
+    "tatakai": {
+      "id": "tatakai",
+      "title": "Tatakai",
+      "link": "https://tatakai.app/",
+      "icon": "https://static.everythingmoe.com/icons/tatakai.png",
+      "tags": [
+        "Windows",
+        "Android",
+        "iOS",
+        "MacOS",
+        "Anime"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Anime watching app",
+          "Support both desktop & mobile",
+          "Nice user interface",
+          "Open source"
+        ],
+        "negatives": [
+          "Need to add an extension to use"
+        ],
+        "altlinks": [
+          {
+            "name": "Release",
+            "url": "https://github.com/snozxyx/tatakai/releases/latest"
+          },
+          {
+            "name": "Git repo",
+            "url": "https://github.com/snozxyx/tatakai"
+          },
+          {
+            "name": "Web",
+            "url": "https://tatakai.me/"
+          }
+        ]
+      }
+    },
     "shiroxios": {
       "id": "shiroxios",
       "title": "Shirox",
@@ -61207,6 +61200,53 @@
           {
             "name": "Extensions",
             "url": "https://sora-modules.xdfke.me/"
+          }
+        ]
+      }
+    },
+    "nyora": {
+      "id": "nyora",
+      "title": "Nyora",
+      "link": "https://nyora.xyz/",
+      "icon": "https://static.everythingmoe.com/icons/nyora.png",
+      "tags": [
+        "Android",
+        "Windows",
+        "Manga",
+        "new"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Manga reading app",
+          "Cross platform (Android, iOS, Mac, Windows, Linux)",
+          "Open source"
+        ],
+        "negatives": [
+          "Android version need to install an extension to use",
+          "Extension installed separately"
+        ],
+        "altlinks": [
+          {
+            "name": "web",
+            "url": "https://web.nyora.xyz/"
+          },
+          {
+            "name": "cli",
+            "url": "https://github.com/Nyora-Manga/nyora-python"
+          },
+          {
+            "name": "Git repo",
+            "url": "https://github.com/Nyora-Manga"
+          },
+          {
+            "name": "Extensions",
+            "url": "https://nyora.xyz/docs/android-add-sources/"
           }
         ]
       }
@@ -65867,8 +65907,7 @@
       "icon": "https://static.everythingmoe.com/icons/mangabaka.png",
       "tags": [
         "Manga",
-        "MANGA",
-        "NEW"
+        "MANGA"
       ],
       "is_licensed": false,
       "is_nsfw": false,
@@ -66112,42 +66151,6 @@
         ]
       }
     },
-    "vocadb": {
-      "id": "vocadb",
-      "title": "VocaDB",
-      "link": "https://vocadb.net/",
-      "icon": "https://static.everythingmoe.com/icons/vocadb.png",
-      "tags": [
-        "Music",
-        "VOCALOID"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "database"
-      ],
-      "details": {
-        "positives": [
-          "Vocaloid, UTAU and other singing synthesizers Database",
-          "Detailed information & links",
-          "Embed playable MV from YT, niconico, etc"
-        ],
-        "negatives": [
-          "Old user interface"
-        ],
-        "altlinks": [
-          {
-            "name": "touhoudb",
-            "url": "https://touhoudb.com/"
-          },
-          {
-            "name": "utaitedb",
-            "url": "https://utaitedb.net/"
-          }
-        ]
-      }
-    },
     "aplanet": {
       "id": "aplanet",
       "title": "AnimePlanet",
@@ -66316,6 +66319,42 @@
         ]
       }
     },
+    "vocadb": {
+      "id": "vocadb",
+      "title": "VocaDB",
+      "link": "https://vocadb.net/",
+      "icon": "https://static.everythingmoe.com/icons/vocadb.png",
+      "tags": [
+        "Music",
+        "VOCALOID"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "database"
+      ],
+      "details": {
+        "positives": [
+          "Vocaloid, UTAU and other singing synthesizers Database",
+          "Detailed information & links",
+          "Embed playable MV from YT, niconico, etc"
+        ],
+        "negatives": [
+          "Old user interface"
+        ],
+        "altlinks": [
+          {
+            "name": "touhoudb",
+            "url": "https://touhoudb.com/"
+          },
+          {
+            "name": "utaitedb",
+            "url": "https://utaitedb.net/"
+          }
+        ]
+      }
+    },
     "simkl": {
       "id": "simkl",
       "title": "SIMKL",
@@ -66421,6 +66460,45 @@
         ]
       }
     },
+    "konsumr": {
+      "id": "konsumr",
+      "title": "konsumr",
+      "link": "https://www.konsumr.com/",
+      "icon": "https://static.everythingmoe.com/icons/konsumr.png",
+      "tags": [
+        "Anime",
+        "Manga",
+        "LN"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "database"
+      ],
+      "details": {
+        "positives": [
+          "Anime, Manga & LN tracker",
+          "Track volumes & releases versions",
+          "Nice modern interface"
+        ],
+        "negatives": [
+          "Smaller library",
+          "Relatively new"
+        ],
+        "info": "note: Detailed physical manga collection tracking editions, cover variants, etc.",
+        "altlinks": [
+          {
+            "name": "iOS",
+            "url": "https://apps.apple.com/app/id6777552181"
+          },
+          {
+            "name": "Android",
+            "url": "https://play.google.com/store/apps/details?id=com.konsumr.app"
+          }
+        ]
+      }
+    },
     "vgmdb": {
       "id": "vgmdb",
       "title": "VGMdb",
@@ -66442,33 +66520,6 @@
           "Game albums, composers, tracklists, cover scans, etc"
         ],
         "info": "note: Although general, it mostly only contain japanese / otaku games."
-      }
-    },
-    "kitsu": {
-      "id": "kitsu",
-      "title": "Kitsu",
-      "link": "https://kitsu.app/",
-      "icon": "https://static.everythingmoe.com/icons/kitsu.png",
-      "tags": [
-        "Anime"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "database"
-      ],
-      "details": {
-        "positives": [
-          "Anime Tracker",
-          "Focus more on Community (like social media)",
-          "Good for finding out overall community reactions for each anime"
-        ],
-        "negatives": [
-          "Less popular",
-          "Lack of detailed anime information",
-          "As a database/tracker, its features are lacking"
-        ]
       }
     },
     "pornhwadb": {
@@ -66528,14 +66579,13 @@
         ]
       }
     },
-    "konsumr": {
-      "id": "konsumr",
-      "title": "konsumr",
-      "link": "https://www.konsumr.com/",
-      "icon": "https://static.everythingmoe.com/icons/konsumr.png",
+    "kitsu": {
+      "id": "kitsu",
+      "title": "Kitsu",
+      "link": "https://kitsu.app/",
+      "icon": "https://static.everythingmoe.com/icons/kitsu.png",
       "tags": [
-        "Anime",
-        "Manga"
+        "Anime"
       ],
       "is_licensed": false,
       "is_nsfw": false,
@@ -66545,18 +66595,14 @@
       ],
       "details": {
         "positives": [
-          "Anime & Manga Tracker",
-          "Nice modern interface"
+          "Anime Tracker",
+          "Focus more on Community (like social media)",
+          "Good for finding out overall community reactions for each anime"
         ],
         "negatives": [
-          "Relatively new"
-        ],
-        "info": "note: Detailed physical manga collection tracking editions, cover variants, etc.",
-        "altlinks": [
-          {
-            "name": "iOS",
-            "url": "https://apps.apple.com/app/id6777552181"
-          }
+          "Less popular",
+          "Lack of detailed anime information",
+          "As a database/tracker, its features are lacking"
         ]
       }
     },
@@ -69180,7 +69226,7 @@
     },
     "fmhy": {
       "id": "fmhy",
-      "title": "FMHY Anime Guide",
+      "title": "FMHY Guide",
       "link": "https://fmhy.net/beginners-guide#anime",
       "icon": "https://static.everythingmoe.com/icons/fmhy.png",
       "tags": [],
@@ -69201,6 +69247,10 @@
           "Minimal information"
         ],
         "altlinks": [
+          {
+            "name": "Is It Safe? Guide",
+            "url": "https://rentry.co/is-it-safe-to-download"
+          },
           {
             "name": "Full Index",
             "url": "https://fmhy.net/videopiracyguide"
