@@ -1060,8 +1060,8 @@
         },
         {
           "id": "animotvslash",
-          "title": "Animotvslash",
-          "link": "https://www.animotvslash.org/",
+          "title": "Animotv+",
+          "link": "https://animotv.to/",
           "icon": "https://static.everythingmoe.com/icons/animotvslash.png",
           "tags": [
             "Self-host",
@@ -1086,6 +1086,12 @@
             ],
             "ex-positive": "Upload to multiple host#Provides both soft & hard subs#Multi languages multi audio",
             "ex-negative": "Medium-small library",
+            "ex-altlinks": [
+              {
+                "name": ".org",
+                "url": "https://www.animotvslash.org/"
+              }
+            ],
             "altlinks": [
               {
                 "name": ".to",
@@ -1105,7 +1111,7 @@
               },
               {
                 "name": "TV app",
-                "url": "https://animotvslash.org/app/"
+                "url": "https://animotv.to/app/"
               }
             ],
             "info": "note: site often changes. Each domain also have different layout.",
@@ -18693,51 +18699,6 @@
           }
         },
         {
-          "id": "venera",
-          "title": "venera",
-          "link": "https://github.com/venera-app/venera",
-          "icon": "https://static.everythingmoe.com/icons/venera.png",
-          "tags": [
-            "Android",
-            "iOS",
-            "Windows",
-            "MacOS",
-            "Linux",
-            "Manga",
-            "universal"
-          ],
-          "rank": 38,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "apps",
-          "details": {
-            "positives": [
-              "Manga reading app",
-              "Cross platform (Android, iOS, Mac, Windows, Linux)",
-              "Open extension system",
-              "Open source"
-            ],
-            "negatives": [
-              "Few english manga source",
-              "Not in iOS App store",
-              "No longer maintained"
-            ],
-            "info": "note: Extension source already included in the app. You can edit extension code directly in the app.",
-            "altlinks": [
-              {
-                "name": "Release",
-                "url": "https://github.com/venera-app/venera/releases/latest"
-              },
-              {
-                "name": "F-Droid",
-                "url": "https://f-droid.org/packages/com.github.wgh136.venera/"
-              }
-            ]
-          }
-        },
-        {
           "id": "manatan",
           "title": "Manatan",
           "link": "https://manatan.com/",
@@ -18751,7 +18712,7 @@
             "Manga",
             "Novel"
           ],
-          "rank": 39,
+          "rank": 38,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18798,7 +18759,7 @@
             "Linux",
             "Anime"
           ],
-          "rank": 40,
+          "rank": 39,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18851,7 +18812,7 @@
             "Linux",
             "Light Novel"
           ],
-          "rank": 41,
+          "rank": 40,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18886,7 +18847,7 @@
             "Linux",
             "Anime"
           ],
-          "rank": 42,
+          "rank": 41,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18926,7 +18887,7 @@
             "Linux",
             "Manga"
           ],
-          "rank": 43,
+          "rank": 42,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -18959,7 +18920,7 @@
             "Android",
             "Manga"
           ],
-          "rank": 44,
+          "rank": 43,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19021,7 +18982,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 45,
+          "rank": 44,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19048,7 +19009,7 @@
             "iOS",
             "Manga"
           ],
-          "rank": 46,
+          "rank": 45,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19089,7 +19050,7 @@
             "MacOS",
             "Anime"
           ],
-          "rank": 47,
+          "rank": 46,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19131,7 +19092,7 @@
             "Anime",
             "Manga"
           ],
-          "rank": 48,
+          "rank": 47,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19164,95 +19125,6 @@
           }
         },
         {
-          "id": "soraios",
-          "title": "Luna",
-          "link": "https://github.com/cranci1/Luna",
-          "icon": "https://static.everythingmoe.com/icons/luna.png",
-          "tags": [
-            "iOS",
-            "Anime"
-          ],
-          "rank": 49,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "apps",
-          "details": {
-            "positives": [
-              "Support Anime & Novel",
-              "Support iOS && macOS",
-              "Open source"
-            ],
-            "negatives": [
-              "iOS/MacOS only",
-              "Need to install an extension to use",
-              "Extension installed separately",
-              "Not in App store"
-            ],
-            "info": "note: Luna is newer version of Sora. Made by same developer as Ryu iOS app.",
-            "altlinks": [
-              {
-                "name": "Sora",
-                "url": "https://github.com/cranci1/Sora"
-              },
-              {
-                "name": "IPA",
-                "url": "https://github.com/cranci1/Luna/releases"
-              },
-              {
-                "name": "Extensions",
-                "url": "https://sora-modules.xdfke.me/"
-              },
-              {
-                "name": "Fork",
-                "url": "https://github.com/Soupy-dev/Eclipse"
-              }
-            ]
-          }
-        },
-        {
-          "id": "mojuru",
-          "title": "Mojuru",
-          "link": "https://www.mojuru.app/",
-          "icon": "https://static.everythingmoe.com/icons/mojuru.png",
-          "tags": [
-            "iOS",
-            "Anime"
-          ],
-          "rank": 50,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "apps",
-          "details": {
-            "positives": [
-              "Support Anime & Novel",
-              "Support iOS && macOS",
-              "Actively developed",
-              "Open source"
-            ],
-            "negatives": [
-              "iOS/MacOS only",
-              "Need to install an extension to use",
-              "Extension installed separately",
-              "Not in App store"
-            ],
-            "info": "note: Uses same extension with <a href=\"/s/soraios\">Sora</a> (now Luna).",
-            "altlinks": [
-              {
-                "name": "Git repo",
-                "url": "https://github.com/mojuru-app/mojuru"
-              },
-              {
-                "name": "Extensions",
-                "url": "https://sora-modules.xdfke.me/"
-              }
-            ]
-          }
-        },
-        {
           "id": "nyora",
           "title": "Nyora",
           "link": "https://nyora.xyz/",
@@ -19263,7 +19135,7 @@
             "Manga",
             "new"
           ],
-          "rank": 51,
+          "rank": 48,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19308,7 +19180,7 @@
             "Andoid",
             "Manga"
           ],
-          "rank": 52,
+          "rank": 49,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19350,7 +19222,7 @@
             "Andoid",
             "Manga"
           ],
-          "rank": 53,
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19395,7 +19267,7 @@
             "Light Novel",
             "universal"
           ],
-          "rank": 54,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19440,7 +19312,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 55,
+          "rank": 52,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19485,7 +19357,7 @@
             "Android",
             "Manga"
           ],
-          "rank": 56,
+          "rank": 53,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19523,6 +19395,49 @@
           }
         },
         {
+          "id": "paperback",
+          "title": "Paperback",
+          "link": "https://paperback.moe/",
+          "icon": "https://static.everythingmoe.com/icons/paperback.png",
+          "tags": [
+            "iOS",
+            "Manga"
+          ],
+          "rank": 54,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Manga reading app",
+              "Work on iOS",
+              "Exist in iOS App Store"
+            ],
+            "negatives": [
+              "Closed source",
+              "Require third party extension for work",
+              "Complicated to setup",
+              "iOS only"
+            ],
+            "altlinks": [
+              {
+                "name": "Extensions",
+                "url": "https://paperbackextensionrepo.xyz/"
+              },
+              {
+                "name": "Guide",
+                "url": "https://www.youtube.com/watch?v=GU9prPNmRt8"
+              },
+              {
+                "name": "App Store",
+                "url": "https://apps.apple.com/app/id1626613373"
+              }
+            ]
+          }
+        },
+        {
           "id": "noveldokusha",
           "title": "NovelDokusha",
           "link": "https://github.com/nanihadesuka/NovelDokusha",
@@ -19531,7 +19446,7 @@
             "Android",
             "Light Novel"
           ],
-          "rank": 57,
+          "rank": 55,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19565,7 +19480,7 @@
             "Manga",
             "licensed"
           ],
-          "rank": 58,
+          "rank": 56,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -19605,7 +19520,7 @@
             "Manga",
             "licensed"
           ],
-          "rank": 59,
+          "rank": 57,
           "is_licensed": true,
           "is_nsfw": false,
           "has_details": true,
@@ -19644,7 +19559,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 60,
+          "rank": 58,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19679,7 +19594,7 @@
             "Anime",
             "desktop"
           ],
-          "rank": 61,
+          "rank": 59,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19704,6 +19619,87 @@
               }
             ],
             "info": "note: This app may uses a torrent connection; beware of potential issues with your ISP."
+          }
+        },
+        {
+          "id": "aidoku",
+          "title": "Aidoku",
+          "link": "https://aidoku.app/",
+          "icon": "https://static.everythingmoe.com/icons/aidoku.png",
+          "tags": [
+            "iOS",
+            "Manga"
+          ],
+          "rank": 60,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Manga reading app",
+              "Works on iOS",
+              "Open source"
+            ],
+            "negatives": [
+              "Not in iOS App store",
+              "iOS only"
+            ],
+            "altlinks": [
+              {
+                "name": "Extensions",
+                "url": "https://aidoku-community.github.io/sources/"
+              },
+              {
+                "name": "IPA",
+                "url": "https://github.com/Aidoku/Aidoku/releases/latest"
+              },
+              {
+                "name": "Git repo",
+                "url": "https://github.com/Aidoku/Aidoku"
+              }
+            ]
+          }
+        },
+        {
+          "id": "suwatte",
+          "title": "Suwatte",
+          "link": "https://www.suwatte.app/",
+          "icon": "https://static.everythingmoe.com/icons/suwatte.png",
+          "tags": [
+            "iOS",
+            "Manga"
+          ],
+          "rank": 61,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Manga reading app",
+              "Exist in iOS App Store"
+            ],
+            "negatives": [
+              "iOS only",
+              "Closed source"
+            ],
+            "altlinks": [
+              {
+                "name": "App Store",
+                "url": "https://apps.apple.com/app/suwatte/id6448855813"
+              },
+              {
+                "name": "Extensions",
+                "url": "https://bergelmir.mantton.com/"
+              },
+              {
+                "name": "Git repo",
+                "url": "https://github.com/Suwatte/Suwatte"
+              }
+            ]
           }
         },
         {
@@ -19743,126 +19739,6 @@
           }
         },
         {
-          "id": "paperback",
-          "title": "Paperback",
-          "link": "https://paperback.moe/",
-          "icon": "https://static.everythingmoe.com/icons/paperback.png",
-          "tags": [
-            "iOS",
-            "Manga"
-          ],
-          "rank": 63,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "apps",
-          "details": {
-            "positives": [
-              "Manga reading app",
-              "Work on iOS",
-              "Exist in iOS App Store"
-            ],
-            "negatives": [
-              "Closed source",
-              "Require third party extension for work",
-              "Complicated to setup",
-              "iOS only"
-            ],
-            "altlinks": [
-              {
-                "name": "Extensions",
-                "url": "https://paperbackextensionrepo.xyz/"
-              },
-              {
-                "name": "Guide",
-                "url": "https://www.youtube.com/watch?v=GU9prPNmRt8"
-              },
-              {
-                "name": "App Store",
-                "url": "https://apps.apple.com/app/id1626613373"
-              }
-            ]
-          }
-        },
-        {
-          "id": "suwatte",
-          "title": "Suwatte",
-          "link": "https://www.suwatte.app/",
-          "icon": "https://static.everythingmoe.com/icons/suwatte.png",
-          "tags": [
-            "iOS",
-            "Manga"
-          ],
-          "rank": 64,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "apps",
-          "details": {
-            "positives": [
-              "Manga reading app",
-              "Exist in iOS App Store",
-              "Open source"
-            ],
-            "negatives": [
-              "iOS only"
-            ],
-            "altlinks": [
-              {
-                "name": "App Store",
-                "url": "https://apps.apple.com/app/suwatte/id6448855813"
-              },
-              {
-                "name": "Extensions",
-                "url": "https://bergelmir.mantton.com/"
-              },
-              {
-                "name": "Git repo",
-                "url": "https://github.com/Suwatte/Suwatte"
-              }
-            ]
-          }
-        },
-        {
-          "id": "ketsuapp",
-          "title": "Ketsu",
-          "link": "https://ketsu.app/",
-          "icon": "https://static.everythingmoe.com/icons/ketsuapp.png",
-          "tags": [
-            "iOS",
-            "Anime"
-          ],
-          "rank": 65,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "apps",
-          "details": {
-            "positives": [
-              "Anime watching app",
-              "Work on iOS & Mac",
-              "Multiple sources available",
-              "Open extension support"
-            ],
-            "negatives": [
-              "Not in iOS App store",
-              "Closed source",
-              "Require third party extension for work",
-              "Streaming anime only",
-              "iOS only"
-            ],
-            "altlinks": [
-              {
-                "name": "Modules",
-                "url": "https://mprotmod.github.io/Modules-KETSU/"
-              }
-            ]
-          }
-        },
-        {
           "id": "animestreamapp",
           "title": "animestream",
           "link": "https://github.com/frostnova721/animestream",
@@ -19872,7 +19748,7 @@
             "Windows",
             "Anime"
           ],
-          "rank": 66,
+          "rank": 63,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19911,7 +19787,7 @@
             "Light Novel",
             "universal"
           ],
-          "rank": 67,
+          "rank": 64,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19951,7 +19827,7 @@
             "Android",
             "Light Novel"
           ],
-          "rank": 68,
+          "rank": 65,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -19986,7 +19862,7 @@
             "Anime",
             "Manga"
           ],
-          "rank": 69,
+          "rank": 66,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20026,7 +19902,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 70,
+          "rank": 67,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20054,7 +19930,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 71,
+          "rank": 68,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20089,7 +19965,7 @@
             "Linux",
             "desktop"
           ],
-          "rank": 72,
+          "rank": 69,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20112,47 +19988,6 @@
           }
         },
         {
-          "id": "aidoku",
-          "title": "Aidoku",
-          "link": "https://aidoku.app/",
-          "icon": "https://static.everythingmoe.com/icons/aidoku.png",
-          "tags": [
-            "iOS",
-            "Manga"
-          ],
-          "rank": 73,
-          "is_licensed": false,
-          "is_nsfw": false,
-          "has_details": true,
-          "status": "active",
-          "section": "apps",
-          "details": {
-            "positives": [
-              "Manga reading app",
-              "Works on iOS",
-              "Open source"
-            ],
-            "negatives": [
-              "Not in iOS App store",
-              "iOS only"
-            ],
-            "altlinks": [
-              {
-                "name": "Extensions",
-                "url": "https://aidoku-community.github.io/sources/"
-              },
-              {
-                "name": "IPA",
-                "url": "https://github.com/Aidoku/Aidoku/releases/latest"
-              },
-              {
-                "name": "Git repo",
-                "url": "https://github.com/Aidoku/Aidoku"
-              }
-            ]
-          }
-        },
-        {
           "id": "otakuworld",
           "title": "OtakuWorld",
           "link": "https://github.com/jakepurple13/OtakuWorld",
@@ -20163,7 +19998,7 @@
             "Manga",
             "Light Novel"
           ],
-          "rank": 74,
+          "rank": 70,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20197,7 +20032,7 @@
             "Linux",
             "Anime"
           ],
-          "rank": 75,
+          "rank": 71,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20241,7 +20076,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 76,
+          "rank": 72,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20276,7 +20111,7 @@
             "Manga",
             "desktop"
           ],
-          "rank": 77,
+          "rank": 73,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20317,7 +20152,7 @@
             "desktop",
             "abandoned"
           ],
-          "rank": 78,
+          "rank": 74,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20355,7 +20190,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 79,
+          "rank": 75,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20401,7 +20236,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 80,
+          "rank": 76,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20435,7 +20270,7 @@
             "Android",
             "Imageboard"
           ],
-          "rank": 81,
+          "rank": 77,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20468,7 +20303,7 @@
             "Anime",
             "abandoned"
           ],
-          "rank": 82,
+          "rank": 78,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20508,7 +20343,7 @@
             "iOS",
             "Anime"
           ],
-          "rank": 83,
+          "rank": 79,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20548,7 +20383,7 @@
             "iOS",
             "Manga"
           ],
-          "rank": 84,
+          "rank": 80,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20584,7 +20419,7 @@
             "Anime",
             "Manga"
           ],
-          "rank": 85,
+          "rank": 81,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20628,7 +20463,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 86,
+          "rank": 82,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20669,7 +20504,7 @@
             "Anime",
             "desktop"
           ],
-          "rank": 87,
+          "rank": 83,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20704,7 +20539,7 @@
             "Android",
             "Light Novel"
           ],
-          "rank": 88,
+          "rank": 84,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20740,7 +20575,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 89,
+          "rank": 85,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20769,6 +20604,130 @@
           }
         },
         {
+          "id": "venera",
+          "title": "venera",
+          "link": "https://github.com/venera-app/venera",
+          "icon": "https://static.everythingmoe.com/icons/venera.png",
+          "tags": [
+            "Android",
+            "iOS",
+            "Windows",
+            "MacOS",
+            "Linux",
+            "Manga",
+            "universal",
+            "abandoned"
+          ],
+          "rank": 86,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Manga reading app",
+              "Cross platform (Android, iOS, Mac, Windows, Linux)",
+              "Open extension system",
+              "Open source"
+            ],
+            "negatives": [
+              "Few english manga source",
+              "Not in iOS App store",
+              "No longer maintained"
+            ],
+            "info": "note: Extension source already included in the app. You can edit extension code directly in the app.",
+            "altlinks": [
+              {
+                "name": "Release",
+                "url": "https://github.com/venera-app/venera/releases/latest"
+              },
+              {
+                "name": "F-Droid",
+                "url": "https://f-droid.org/packages/com.github.wgh136.venera/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mojuru",
+          "title": "Mojuru",
+          "link": "https://www.mojuru.app/",
+          "icon": "https://static.everythingmoe.com/icons/mojuru.png",
+          "tags": [
+            "iOS",
+            "Anime"
+          ],
+          "rank": 87,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Support Anime & Novel",
+              "Support iOS && macOS",
+              "Open source"
+            ],
+            "negatives": [
+              "iOS/MacOS only",
+              "Need to install an extension to use",
+              "Extension installed separately",
+              "Not in App store",
+              "Not maintained"
+            ],
+            "info": "note: Uses same extension with <a href=\"/s/soraios\">Sora</a> (now Luna).",
+            "altlinks": [
+              {
+                "name": "Git repo",
+                "url": "https://github.com/mojuru-app/mojuru"
+              },
+              {
+                "name": "Extensions",
+                "url": "https://sora-modules.xdfke.me/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ketsuapp",
+          "title": "Ketsu",
+          "link": "https://ketsu.app/",
+          "icon": "https://static.everythingmoe.com/icons/ketsuapp.png",
+          "tags": [
+            "iOS",
+            "Anime"
+          ],
+          "rank": 88,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Anime watching app",
+              "Work on iOS & Mac",
+              "Multiple sources available",
+              "Open extension support"
+            ],
+            "negatives": [
+              "Not in iOS App store",
+              "Closed source",
+              "Require third party extension for work",
+              "Streaming anime only",
+              "iOS only"
+            ],
+            "altlinks": [
+              {
+                "name": "Modules",
+                "url": "https://mprotmod.github.io/Modules-KETSU/"
+              }
+            ]
+          }
+        },
+        {
           "id": "saikou",
           "title": "Saikou",
           "link": "https://github.com/middlegear/Saikou",
@@ -20779,7 +20738,7 @@
             "Manga",
             "Light Novel"
           ],
-          "rank": 90,
+          "rank": 89,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20825,7 +20784,7 @@
             "Anime",
             "abandoned"
           ],
-          "rank": 91,
+          "rank": 90,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20862,7 +20821,7 @@
             "Android",
             "Anime"
           ],
-          "rank": 92,
+          "rank": 91,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -20933,7 +20892,9 @@
               {
                 "name": ".ink",
                 "url": "https://nyaa.iss.ink/"
-              },
+              }
+            ],
+            "ex-altlinks": [
               {
                 "name": ".land",
                 "url": "https://nyaa.land/"
@@ -40470,12 +40431,59 @@
           }
         },
         {
+          "id": "soraios",
+          "title": "Luna",
+          "link": "https://github.com/cranci1/Luna",
+          "icon": "https://static.everythingmoe.com/icons/luna.png",
+          "tags": [
+            "IOS"
+          ],
+          "rank": 5,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "graveyard",
+          "section": "apps",
+          "details": {
+            "positives": [
+              "Support Anime & Novel",
+              "Support iOS && macOS",
+              "Open source"
+            ],
+            "negatives": [
+              "iOS/MacOS only",
+              "Need to install an extension to use",
+              "Extension installed separately",
+              "Not in App store"
+            ],
+            "info": "note: Luna is newer version of Sora. Made by same developer as Ryu iOS app.",
+            "altlinks": [
+              {
+                "name": "Sora",
+                "url": "https://github.com/cranci1/Sora"
+              },
+              {
+                "name": "IPA",
+                "url": "https://github.com/cranci1/Luna/releases"
+              },
+              {
+                "name": "Extensions",
+                "url": "https://sora-modules.xdfke.me/"
+              },
+              {
+                "name": "Fork",
+                "url": "https://github.com/Soupy-dev/Eclipse"
+              }
+            ]
+          }
+        },
+        {
           "id": "kuukiyomi",
           "title": "Kuukiyomi",
           "link": "https://aniyomi.org/forks/Kuukiyomi/",
           "icon": "https://static.everythingmoe.com/icons/kuukiyomi.png",
           "tags": [],
-          "rank": 5,
+          "rank": 6,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -40514,7 +40522,7 @@
           "tags": [
             "IOS"
           ],
-          "rank": 6,
+          "rank": 7,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -40546,7 +40554,7 @@
           "link": "https://github.com/Kylart/Anikki",
           "icon": "https://static.everythingmoe.com/icons/anikki.png",
           "tags": [],
-          "rank": 7,
+          "rank": 8,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -40578,7 +40586,7 @@
           "link": "https://github.com/kl3jvi/animity",
           "icon": "https://static.everythingmoe.com/icons/animity.png",
           "tags": [],
-          "rank": 8,
+          "rank": 9,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -40608,7 +40616,7 @@
           "link": "https://github.com/fakeyatogod/AnimeScrap",
           "icon": "https://static.everythingmoe.com/icons/animescrap.png",
           "tags": [],
-          "rank": 9,
+          "rank": 10,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -40643,7 +40651,7 @@
           "link": "https://github.com/Chouten-App",
           "icon": "https://static.everythingmoe.com/icons/choutenapp.png",
           "tags": [],
-          "rank": 10,
+          "rank": 11,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -40680,7 +40688,7 @@
           "link": "https://nekoflix-landing-page.vercel.app/",
           "icon": "https://static.everythingmoe.com/icons/nekoflixapp.png",
           "tags": [],
-          "rank": 11,
+          "rank": 12,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -40718,7 +40726,7 @@
           "tags": [
             "IOS"
           ],
-          "rank": 12,
+          "rank": 13,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -40755,7 +40763,7 @@
           "link": "https://wiwiianime.online/",
           "icon": "https://static.everythingmoe.com/icons/giiliapp.png",
           "tags": [],
-          "rank": 13,
+          "rank": 14,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -40785,7 +40793,7 @@
           "link": "https://anilab.to/",
           "icon": "https://static.everythingmoe.com/icons/anilabto.png",
           "tags": [],
-          "rank": 14,
+          "rank": 15,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -40812,7 +40820,7 @@
           "tags": [
             "DESKTOP"
           ],
-          "rank": 15,
+          "rank": 16,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -43093,8 +43101,8 @@
     },
     "animotvslash": {
       "id": "animotvslash",
-      "title": "Animotvslash",
-      "link": "https://www.animotvslash.org/",
+      "title": "Animotv+",
+      "link": "https://animotv.to/",
       "icon": "https://static.everythingmoe.com/icons/animotvslash.png",
       "tags": [
         "Self-host",
@@ -43119,6 +43127,12 @@
         ],
         "ex-positive": "Upload to multiple host#Provides both soft & hard subs#Multi languages multi audio",
         "ex-negative": "Medium-small library",
+        "ex-altlinks": [
+          {
+            "name": ".org",
+            "url": "https://www.animotvslash.org/"
+          }
+        ],
         "altlinks": [
           {
             "name": ".to",
@@ -43138,7 +43152,7 @@
           },
           {
             "name": "TV app",
-            "url": "https://animotvslash.org/app/"
+            "url": "https://animotv.to/app/"
           }
         ],
         "info": "note: site often changes. Each domain also have different layout.",
@@ -60644,51 +60658,6 @@
         ]
       }
     },
-    "venera": {
-      "id": "venera",
-      "title": "venera",
-      "link": "https://github.com/venera-app/venera",
-      "icon": "https://static.everythingmoe.com/icons/venera.png",
-      "tags": [
-        "Android",
-        "iOS",
-        "Windows",
-        "MacOS",
-        "Linux",
-        "Manga",
-        "universal"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "apps"
-      ],
-      "details": {
-        "positives": [
-          "Manga reading app",
-          "Cross platform (Android, iOS, Mac, Windows, Linux)",
-          "Open extension system",
-          "Open source"
-        ],
-        "negatives": [
-          "Few english manga source",
-          "Not in iOS App store",
-          "No longer maintained"
-        ],
-        "info": "note: Extension source already included in the app. You can edit extension code directly in the app.",
-        "altlinks": [
-          {
-            "name": "Release",
-            "url": "https://github.com/venera-app/venera/releases/latest"
-          },
-          {
-            "name": "F-Droid",
-            "url": "https://f-droid.org/packages/com.github.wgh136.venera/"
-          }
-        ]
-      }
-    },
     "manatan": {
       "id": "manatan",
       "title": "Manatan",
@@ -61115,95 +61084,6 @@
         ]
       }
     },
-    "soraios": {
-      "id": "soraios",
-      "title": "Luna",
-      "link": "https://github.com/cranci1/Luna",
-      "icon": "https://static.everythingmoe.com/icons/luna.png",
-      "tags": [
-        "iOS",
-        "Anime"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "apps"
-      ],
-      "details": {
-        "positives": [
-          "Support Anime & Novel",
-          "Support iOS && macOS",
-          "Open source"
-        ],
-        "negatives": [
-          "iOS/MacOS only",
-          "Need to install an extension to use",
-          "Extension installed separately",
-          "Not in App store"
-        ],
-        "info": "note: Luna is newer version of Sora. Made by same developer as Ryu iOS app.",
-        "altlinks": [
-          {
-            "name": "Sora",
-            "url": "https://github.com/cranci1/Sora"
-          },
-          {
-            "name": "IPA",
-            "url": "https://github.com/cranci1/Luna/releases"
-          },
-          {
-            "name": "Extensions",
-            "url": "https://sora-modules.xdfke.me/"
-          },
-          {
-            "name": "Fork",
-            "url": "https://github.com/Soupy-dev/Eclipse"
-          }
-        ]
-      }
-    },
-    "mojuru": {
-      "id": "mojuru",
-      "title": "Mojuru",
-      "link": "https://www.mojuru.app/",
-      "icon": "https://static.everythingmoe.com/icons/mojuru.png",
-      "tags": [
-        "iOS",
-        "Anime"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "apps"
-      ],
-      "details": {
-        "positives": [
-          "Support Anime & Novel",
-          "Support iOS && macOS",
-          "Actively developed",
-          "Open source"
-        ],
-        "negatives": [
-          "iOS/MacOS only",
-          "Need to install an extension to use",
-          "Extension installed separately",
-          "Not in App store"
-        ],
-        "info": "note: Uses same extension with <a href=\"/s/soraios\">Sora</a> (now Luna).",
-        "altlinks": [
-          {
-            "name": "Git repo",
-            "url": "https://github.com/mojuru-app/mojuru"
-          },
-          {
-            "name": "Extensions",
-            "url": "https://sora-modules.xdfke.me/"
-          }
-        ]
-      }
-    },
     "nyora": {
       "id": "nyora",
       "title": "Nyora",
@@ -61474,6 +61354,49 @@
         "info": "note: This app forked from Tachiyomi (<a href=\"/s/mihon\">Mihon</a>)"
       }
     },
+    "paperback": {
+      "id": "paperback",
+      "title": "Paperback",
+      "link": "https://paperback.moe/",
+      "icon": "https://static.everythingmoe.com/icons/paperback.png",
+      "tags": [
+        "iOS",
+        "Manga"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Manga reading app",
+          "Work on iOS",
+          "Exist in iOS App Store"
+        ],
+        "negatives": [
+          "Closed source",
+          "Require third party extension for work",
+          "Complicated to setup",
+          "iOS only"
+        ],
+        "altlinks": [
+          {
+            "name": "Extensions",
+            "url": "https://paperbackextensionrepo.xyz/"
+          },
+          {
+            "name": "Guide",
+            "url": "https://www.youtube.com/watch?v=GU9prPNmRt8"
+          },
+          {
+            "name": "App Store",
+            "url": "https://apps.apple.com/app/id1626613373"
+          }
+        ]
+      }
+    },
     "noveldokusha": {
       "id": "noveldokusha",
       "title": "NovelDokusha",
@@ -61658,6 +61581,87 @@
         "info": "note: This app may uses a torrent connection; beware of potential issues with your ISP."
       }
     },
+    "aidoku": {
+      "id": "aidoku",
+      "title": "Aidoku",
+      "link": "https://aidoku.app/",
+      "icon": "https://static.everythingmoe.com/icons/aidoku.png",
+      "tags": [
+        "iOS",
+        "Manga"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Manga reading app",
+          "Works on iOS",
+          "Open source"
+        ],
+        "negatives": [
+          "Not in iOS App store",
+          "iOS only"
+        ],
+        "altlinks": [
+          {
+            "name": "Extensions",
+            "url": "https://aidoku-community.github.io/sources/"
+          },
+          {
+            "name": "IPA",
+            "url": "https://github.com/Aidoku/Aidoku/releases/latest"
+          },
+          {
+            "name": "Git repo",
+            "url": "https://github.com/Aidoku/Aidoku"
+          }
+        ]
+      }
+    },
+    "suwatte": {
+      "id": "suwatte",
+      "title": "Suwatte",
+      "link": "https://www.suwatte.app/",
+      "icon": "https://static.everythingmoe.com/icons/suwatte.png",
+      "tags": [
+        "iOS",
+        "Manga"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Manga reading app",
+          "Exist in iOS App Store"
+        ],
+        "negatives": [
+          "iOS only",
+          "Closed source"
+        ],
+        "altlinks": [
+          {
+            "name": "App Store",
+            "url": "https://apps.apple.com/app/suwatte/id6448855813"
+          },
+          {
+            "name": "Extensions",
+            "url": "https://bergelmir.mantton.com/"
+          },
+          {
+            "name": "Git repo",
+            "url": "https://github.com/Suwatte/Suwatte"
+          }
+        ]
+      }
+    },
     "tachimanga": {
       "id": "tachimanga",
       "title": "Tachimanga",
@@ -61692,126 +61696,6 @@
           }
         ],
         "info": "note: Uses same extension with <a href=\"/s/mihon\">Mihon</a>."
-      }
-    },
-    "paperback": {
-      "id": "paperback",
-      "title": "Paperback",
-      "link": "https://paperback.moe/",
-      "icon": "https://static.everythingmoe.com/icons/paperback.png",
-      "tags": [
-        "iOS",
-        "Manga"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "apps"
-      ],
-      "details": {
-        "positives": [
-          "Manga reading app",
-          "Work on iOS",
-          "Exist in iOS App Store"
-        ],
-        "negatives": [
-          "Closed source",
-          "Require third party extension for work",
-          "Complicated to setup",
-          "iOS only"
-        ],
-        "altlinks": [
-          {
-            "name": "Extensions",
-            "url": "https://paperbackextensionrepo.xyz/"
-          },
-          {
-            "name": "Guide",
-            "url": "https://www.youtube.com/watch?v=GU9prPNmRt8"
-          },
-          {
-            "name": "App Store",
-            "url": "https://apps.apple.com/app/id1626613373"
-          }
-        ]
-      }
-    },
-    "suwatte": {
-      "id": "suwatte",
-      "title": "Suwatte",
-      "link": "https://www.suwatte.app/",
-      "icon": "https://static.everythingmoe.com/icons/suwatte.png",
-      "tags": [
-        "iOS",
-        "Manga"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "apps"
-      ],
-      "details": {
-        "positives": [
-          "Manga reading app",
-          "Exist in iOS App Store",
-          "Open source"
-        ],
-        "negatives": [
-          "iOS only"
-        ],
-        "altlinks": [
-          {
-            "name": "App Store",
-            "url": "https://apps.apple.com/app/suwatte/id6448855813"
-          },
-          {
-            "name": "Extensions",
-            "url": "https://bergelmir.mantton.com/"
-          },
-          {
-            "name": "Git repo",
-            "url": "https://github.com/Suwatte/Suwatte"
-          }
-        ]
-      }
-    },
-    "ketsuapp": {
-      "id": "ketsuapp",
-      "title": "Ketsu",
-      "link": "https://ketsu.app/",
-      "icon": "https://static.everythingmoe.com/icons/ketsuapp.png",
-      "tags": [
-        "iOS",
-        "Anime"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "apps"
-      ],
-      "details": {
-        "positives": [
-          "Anime watching app",
-          "Work on iOS & Mac",
-          "Multiple sources available",
-          "Open extension support"
-        ],
-        "negatives": [
-          "Not in iOS App store",
-          "Closed source",
-          "Require third party extension for work",
-          "Streaming anime only",
-          "iOS only"
-        ],
-        "altlinks": [
-          {
-            "name": "Modules",
-            "url": "https://mprotmod.github.io/Modules-KETSU/"
-          }
-        ]
       }
     },
     "animestreamapp": {
@@ -62059,47 +61943,6 @@
           {
             "name": "Release",
             "url": "https://github.com/abdullahkhfb/pahebatcher/releases/latest"
-          }
-        ]
-      }
-    },
-    "aidoku": {
-      "id": "aidoku",
-      "title": "Aidoku",
-      "link": "https://aidoku.app/",
-      "icon": "https://static.everythingmoe.com/icons/aidoku.png",
-      "tags": [
-        "iOS",
-        "Manga"
-      ],
-      "is_licensed": false,
-      "is_nsfw": false,
-      "status": "active",
-      "sections": [
-        "apps"
-      ],
-      "details": {
-        "positives": [
-          "Manga reading app",
-          "Works on iOS",
-          "Open source"
-        ],
-        "negatives": [
-          "Not in iOS App store",
-          "iOS only"
-        ],
-        "altlinks": [
-          {
-            "name": "Extensions",
-            "url": "https://aidoku-community.github.io/sources/"
-          },
-          {
-            "name": "IPA",
-            "url": "https://github.com/Aidoku/Aidoku/releases/latest"
-          },
-          {
-            "name": "Git repo",
-            "url": "https://github.com/Aidoku/Aidoku"
           }
         ]
       }
@@ -62720,6 +62563,130 @@
         ]
       }
     },
+    "venera": {
+      "id": "venera",
+      "title": "venera",
+      "link": "https://github.com/venera-app/venera",
+      "icon": "https://static.everythingmoe.com/icons/venera.png",
+      "tags": [
+        "Android",
+        "iOS",
+        "Windows",
+        "MacOS",
+        "Linux",
+        "Manga",
+        "universal",
+        "abandoned"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Manga reading app",
+          "Cross platform (Android, iOS, Mac, Windows, Linux)",
+          "Open extension system",
+          "Open source"
+        ],
+        "negatives": [
+          "Few english manga source",
+          "Not in iOS App store",
+          "No longer maintained"
+        ],
+        "info": "note: Extension source already included in the app. You can edit extension code directly in the app.",
+        "altlinks": [
+          {
+            "name": "Release",
+            "url": "https://github.com/venera-app/venera/releases/latest"
+          },
+          {
+            "name": "F-Droid",
+            "url": "https://f-droid.org/packages/com.github.wgh136.venera/"
+          }
+        ]
+      }
+    },
+    "mojuru": {
+      "id": "mojuru",
+      "title": "Mojuru",
+      "link": "https://www.mojuru.app/",
+      "icon": "https://static.everythingmoe.com/icons/mojuru.png",
+      "tags": [
+        "iOS",
+        "Anime"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Support Anime & Novel",
+          "Support iOS && macOS",
+          "Open source"
+        ],
+        "negatives": [
+          "iOS/MacOS only",
+          "Need to install an extension to use",
+          "Extension installed separately",
+          "Not in App store",
+          "Not maintained"
+        ],
+        "info": "note: Uses same extension with <a href=\"/s/soraios\">Sora</a> (now Luna).",
+        "altlinks": [
+          {
+            "name": "Git repo",
+            "url": "https://github.com/mojuru-app/mojuru"
+          },
+          {
+            "name": "Extensions",
+            "url": "https://sora-modules.xdfke.me/"
+          }
+        ]
+      }
+    },
+    "ketsuapp": {
+      "id": "ketsuapp",
+      "title": "Ketsu",
+      "link": "https://ketsu.app/",
+      "icon": "https://static.everythingmoe.com/icons/ketsuapp.png",
+      "tags": [
+        "iOS",
+        "Anime"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Anime watching app",
+          "Work on iOS & Mac",
+          "Multiple sources available",
+          "Open extension support"
+        ],
+        "negatives": [
+          "Not in iOS App store",
+          "Closed source",
+          "Require third party extension for work",
+          "Streaming anime only",
+          "iOS only"
+        ],
+        "altlinks": [
+          {
+            "name": "Modules",
+            "url": "https://mprotmod.github.io/Modules-KETSU/"
+          }
+        ]
+      }
+    },
     "saikou": {
       "id": "saikou",
       "title": "Saikou",
@@ -62876,7 +62843,9 @@
           {
             "name": ".ink",
             "url": "https://nyaa.iss.ink/"
-          },
+          }
+        ],
+        "ex-altlinks": [
           {
             "name": ".land",
             "url": "https://nyaa.land/"
@@ -82190,6 +82159,53 @@
           {
             "name": "Manga Extensions",
             "url": "https://keiyoushi.github.io/"
+          }
+        ]
+      }
+    },
+    "soraios": {
+      "id": "soraios",
+      "title": "Luna",
+      "link": "https://github.com/cranci1/Luna",
+      "icon": "https://static.everythingmoe.com/icons/luna.png",
+      "tags": [
+        "IOS"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "graveyard",
+      "sections": [
+        "apps"
+      ],
+      "details": {
+        "positives": [
+          "Support Anime & Novel",
+          "Support iOS && macOS",
+          "Open source"
+        ],
+        "negatives": [
+          "iOS/MacOS only",
+          "Need to install an extension to use",
+          "Extension installed separately",
+          "Not in App store"
+        ],
+        "info": "note: Luna is newer version of Sora. Made by same developer as Ryu iOS app.",
+        "altlinks": [
+          {
+            "name": "Sora",
+            "url": "https://github.com/cranci1/Sora"
+          },
+          {
+            "name": "IPA",
+            "url": "https://github.com/cranci1/Luna/releases"
+          },
+          {
+            "name": "Extensions",
+            "url": "https://sora-modules.xdfke.me/"
+          },
+          {
+            "name": "Fork",
+            "url": "https://github.com/Soupy-dev/Eclipse"
           }
         ]
       }
